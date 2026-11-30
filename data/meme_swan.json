@@ -12,7 +12,9 @@
     "2026-11-19": "155 qualifying captured alerts; partial session window.",
     "2026-11-23": "130 qualifying captured alerts; partial session window.",
     "2026-11-24": "110 qualifying captured alerts; partial session window.",
-    "2026-11-25": "111 qualifying captured alerts; partial session window."
+    "2026-11-25": "111 qualifying captured alerts; partial session window.",
+    "2026-11-30": "58 qualifying captured alerts; partial session window.",
+    "2026-11-27": "80 qualifying captured alerts; partial session window."
   },
   "capture_history": [
     {
@@ -106,10 +108,20 @@
       "newest": "2026-11-25 08:55:11",
       "oldest": "2026-11-24 07:07:36",
       "complete_session": false
+    },
+    {
+      "filter": "meme",
+      "rows": 250,
+      "accepted": 246,
+      "excluded": 4,
+      "captured_at": "2026-11-30T17:16:34.858598+00:00",
+      "newest": "2026-11-30 09:11:00",
+      "oldest": "2026-11-25 07:09:16",
+      "complete_session": false
     }
   ],
-  "captured_at": "2026-11-25T16:58:39.246965+00:00",
-  "source_time": "2026/11/25 08:55:11",
+  "captured_at": "2026-11-30T17:16:34.858598+00:00",
+  "source_time": "2026/11/30 09:11:00",
   "summary": [
     {
       "date": "2026-11-02",
@@ -1298,6 +1310,123 @@
       "calls": 19,
       "puts": 23,
       "put_premium": 1406000.0
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "AMC",
+      "call_premium": 64000.0,
+      "observations": 2,
+      "calls": 2,
+      "puts": 0,
+      "put_premium": 0.0
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "CRWV",
+      "call_premium": 364000.0,
+      "observations": 6,
+      "calls": 6,
+      "puts": 0,
+      "put_premium": 0.0
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "GME",
+      "call_premium": 38000.0,
+      "observations": 1,
+      "calls": 1,
+      "puts": 0,
+      "put_premium": 0.0
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "IREN",
+      "call_premium": 98000.0,
+      "observations": 2,
+      "calls": 2,
+      "puts": 0,
+      "put_premium": 0.0
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "IWM",
+      "call_premium": 437000.0,
+      "observations": 9,
+      "calls": 4,
+      "puts": 5,
+      "put_premium": 347000.0
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "QQQ",
+      "call_premium": 1658000.0,
+      "observations": 31,
+      "calls": 11,
+      "puts": 20,
+      "put_premium": 2990000.0
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "SPY",
+      "call_premium": 1005000.0,
+      "observations": 31,
+      "calls": 7,
+      "puts": 24,
+      "put_premium": 2883000.0
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "AMC",
+      "call_premium": 0.0,
+      "observations": 1,
+      "calls": 0,
+      "puts": 1,
+      "put_premium": 32000.0
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "CRWV",
+      "call_premium": 162000.0,
+      "observations": 7,
+      "calls": 5,
+      "puts": 2,
+      "put_premium": 64000.0
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "HOOD",
+      "call_premium": 145000.0,
+      "observations": 2,
+      "calls": 1,
+      "puts": 1,
+      "put_premium": 41000.0
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "IWM",
+      "call_premium": 0.0,
+      "observations": 5,
+      "calls": 0,
+      "puts": 5,
+      "put_premium": 275000.0
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "QQQ",
+      "call_premium": 538000.0,
+      "observations": 17,
+      "calls": 3,
+      "puts": 14,
+      "put_premium": 1622000.0
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "SPY",
+      "call_premium": 433000.0,
+      "observations": 26,
+      "calls": 9,
+      "puts": 17,
+      "put_premium": 6887000.0
     }
   ],
   "publication_mode": "dashboard_summaries"
