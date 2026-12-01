@@ -1,8 +1,8 @@
 {
   "https://www.semtech.com/company/press/semtech-corporation-to-host-data-center-analyst-day-on-october-15-2026": {
     "ticker": "SMTC",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "65f0de5b962a2a64d9c557e19d858a12973aaaa61e2aed4f7e006e8bfd69851e",
     "changed": false,
     "status": "Page fetched",
@@ -10,8 +10,8 @@
   },
   "https://ir.navitassemi.com/events-presentations": {
     "ticker": "NVTS",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "bced4c6fdcf1d0a97a186fd3d739fe588d508c7068bcbf6c62e7d21efa74a955",
     "changed": false,
     "status": "Page fetched",
@@ -25,8 +25,8 @@
   },
   "https://www.cloudflare.com/events/": {
     "ticker": "NET",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "017f97124e41f1ed63d4976db1b9857d714f9a09dfb74c53a15caab09d05213b",
     "changed": false,
     "status": "Page fetched",
@@ -34,8 +34,8 @@
   },
   "https://www.oracle.com/ai-world/": {
     "ticker": "ORCL",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "a7762231af933837b159ca8a96e61df3aa3c487320d0b558fd420357a5987647",
     "changed": false,
     "status": "Page fetched",
@@ -43,8 +43,8 @@
   },
   "https://ir.atimaterials.com/news-events/news-details/2026/ATI-to-host-Investor-Day-on-November-12-2026/default.aspx": {
     "ticker": "ATI",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "7bda7c72591f019e130c0c7583ca01d121c39d1b9540eb0bac63b90ca8045736",
     "changed": false,
     "status": "Page fetched",
@@ -52,8 +52,8 @@
   },
   "https://towersemi.com/2026/09/23/09232026/": {
     "ticker": "COHR",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "b051c7090437adcc45e6aad8e75486332dc6eabbdd24c56043ce532d19539047",
     "changed": false,
     "status": "Page fetched",
@@ -61,8 +61,8 @@
   },
   "https://immunitybio.com/immunitybio-to-participate-in-the-piper-sandler-virtual-oncology-symposium/": {
     "ticker": "IBRX",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "34341f2d29237feb992072c29af73b8907d3e84204d9689c484b9af90ec6160c",
     "changed": false,
     "status": "Page fetched",
@@ -70,8 +70,8 @@
   },
   "https://investors.bldr.com/news/news-details/2026/Builders-FirstSource-to-Host-2026-Investor-Day/default.aspx": {
     "ticker": "BLDR",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "0fb28afb384c644dbee58d2a1e3df9f4128bc86241628ee036dc40953cf94af8",
     "changed": false,
     "status": "Page fetched",
@@ -79,8 +79,8 @@
   },
   "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Opens-Registration-for-December-2026-Analyst-Event/default.aspx": {
     "ticker": "ONTO",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "6eef8f578d6ff756a28f1cd60052c5a3276c231184c1cdddef5d20bb0ad92aec",
     "changed": false,
     "status": "Page fetched",
@@ -88,8 +88,8 @@
   },
   "https://ir.abivax.com/news-releases/news-release-details/abivax-present-data-obefazimod-united-european-gastroenterology": {
     "ticker": "ABVX",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "d28671816d36a6491d6c842259d00c6a58444b14b0f63aadc2f71ad38304d2bc",
     "changed": false,
     "status": "Page fetched",
@@ -97,7 +97,7 @@
   },
   "https://max.adobe.com/": {
     "ticker": "ADBE",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
     "last_success": "2026-11-09T22:58:43.617980+00:00",
     "hash": "d76a7c66e6be309e150e4aecaf08cd6228f6266447a1304b58e188c0cca804d2",
     "changed": false,
@@ -107,8 +107,8 @@
   },
   "https://ir.crisprtx.com/news-releases/news-release-details/crispr-therapeutics-present-clinical-data-zugocabtagene-geleucel": {
     "ticker": "CRSP",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "12a83be45dee74122e5640e4d969adff7f307f760d44d01c1a680487a18fb03d",
     "changed": false,
     "status": "Page fetched",
@@ -116,8 +116,8 @@
   },
   "https://ir.crisprtx.com/news-releases/news-release-details/crispr-therapeutics-present-late-breaking-data-american-heart-0": {
     "ticker": "CRSP",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "57026b408819554607493dbe15f8364f7954194ef8b9436ec09121869d69de0d",
     "changed": false,
     "status": "Page fetched",
@@ -125,8 +125,8 @@
   },
   "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-to-host-qubits-asia-2026-in-seoul/": {
     "ticker": "QBTS",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "3231119b3d1f02a5c3912f80a39765eb88cdbb3660421db91c51023a85d4b98c",
     "changed": false,
     "status": "Page fetched",
@@ -134,14 +134,14 @@
   },
   "https://www.servicenow.com/events/nowdev.html": {
     "ticker": "NOW",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
     "status": "Fetch failed",
     "error": "HTTPSConnectionPool(host='www.servicenow.com', port=443): Read timed out. (read timeout=25)"
   },
   "https://www.elastic.co/events/elasticon": {
     "ticker": "ESTC",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "b782d31b04135c33fb7503cf8d14aa28c05caf116610d3e62d7f423f723504a0",
     "changed": false,
     "status": "Page fetched",
@@ -149,20 +149,20 @@
   },
   "https://www.strategy.com/mstr/vote": {
     "ticker": "MSTR",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
     "status": "Fetch failed",
     "error": "403 Client Error: Forbidden for url: https://www.strategy.com/mstr/vote"
   },
   "https://www.sec.gov/Archives/edgar/data/912093/000162828026064524/viav-20261002.htm": {
     "ticker": "VIAV",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
     "status": "Fetch failed",
     "error": "403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/912093/000162828026064524/viav-20261002.htm"
   },
   "https://investor.tsmc.com/english/financial-calendar": {
     "ticker": "TSM",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "9bd9361c33ab635f9069b4dbdb596d594f6b5bb5e7ce7c7740c2ed212478881e",
     "changed": false,
     "status": "Page fetched",
@@ -170,8 +170,8 @@
   },
   "https://www.nvidia.com/en-eu/gtc/faq/": {
     "ticker": "NVDA",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "86803adaf0154d5e700effe40764b439a305259c84f7ac24d228409207687e13",
     "changed": false,
     "status": "Page fetched",
@@ -179,8 +179,8 @@
   },
   "https://www.nvidia.com/en-us/events/supercomputing/": {
     "ticker": "NVDA",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "5d436640bd83f62de104811fc33b1c9339ef1075502e0a564bee7b13482b69a0",
     "changed": false,
     "status": "Page fetched",
@@ -188,16 +188,16 @@
   },
   "https://investor.accenture.com/news-and-events/events-calendar": {
     "ticker": "ACN",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
-    "hash": "53106b220355b5c86fd78a0058a4883fcc757f67f0b0810930ee751965b29038",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
+    "hash": "95217a00e0ee6b20b8fbee20f599859affc7780530532640b0235712686412a8",
     "changed": false,
     "status": "Page fetched",
-    "text_excerpt": "Events Calendar \u2013 Accenture skip to main content Regulatory Careers Investors Suppliers Media Contact EN Open Device Menu Close Device Menu Link to Homepage Accenture Open Search Investor Relations Events Calendar Main Content Previous Upcoming Events Past Events Next 02 December, 2026 AWS re:Invent 2026 Las Vegas, NV Speaker: Andy Tay - Digital Core Lead, Americas Download AWS re:Invent 2026 event and add into your calendar Add to calendar 17 December, 2026, 08:00 AM ET Q1 2027 Accenture Earnings Conference Call Location Teleconference Dial-In Number: United States: 1-877-883-0383 International: 1-412-317-6061 Access Code: 3765739 Description If experiencing issues accessing the webcast, please click here . Download Q1 2027 Accenture Earnings Conference Call event and add into your calendar Add to calendar loading... Contact Investor Relations United States 1 (703) 948-5150 Ireland +353 1 407-8203 Email [email protected] Register for Investor Alerts More contact options"
+    "text_excerpt": "Events Calendar \u2013 Accenture skip to main content Regulatory Careers Investors Suppliers Media Contact EN Open Device Menu Close Device Menu Link to Homepage Accenture Open Search Investor Relations Events Calendar Main Content Previous Upcoming Events Past Events Next 02 December, 2026 AWS re:Invent 2026 Las Vegas, NV Speaker: Andy Tay - Digital Core Lead, Americas Download AWS re:Invent 2026 event and add into your calendar Add to calendar 17 December, 2026, 08:00 AM ET Q1 2027 Accenture Earnings Conference Call Location Teleconference Dial-In Number: United States: 1-877-883-0383 International: 1-412-317-6061 Access Code: 3765739 Description If experiencing issues accessing the webcast, please click here . Download Q1 2027 Accenture Earnings Conference Call event and add into your calendar Add to calendar Webcast loading... Contact Investor Relations United States 1 (703) 948-5150 Ireland +353 1 407-8203 Email [email protected] Register for Investor Alerts More contact options"
   },
   "https://www.supermicro.com/en/newsroom": {
     "ticker": "SMCI",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
     "last_success": "2026-11-23T16:35:21.822187+00:00",
     "status": "Fetch failed",
     "hash": "c99d72ec9b610fca5d931cbdfbb3fd48fb0a7d3dc3095e30c5739626fbc46e7d",
@@ -207,8 +207,8 @@
   },
   "https://www.amd.com/en/corporate/events.html": {
     "ticker": "AMD",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "9b43c35508ee1944509efc9c7af432e82c9a4829f81b53731777cb3f71dbcf7b",
     "changed": false,
     "status": "Page fetched",
@@ -216,7 +216,7 @@
   },
   "https://www.sec.gov/Archives/edgar/data/2023554/000130817926000423/sndk-20261005.htm": {
     "ticker": "SNDK",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
     "last_success": "2026-11-23T16:35:21.822187+00:00",
     "status": "Fetch failed",
     "hash": "9b7b9084395e6e0daed330302d1e6f45e38fe3590b7083b21fc1c9d541dece63",
@@ -226,7 +226,7 @@
   },
   "https://www.sec.gov/Archives/edgar/data/1878848/000114036126039451/ny20078226x1_def14a.htm": {
     "ticker": "IREN",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
     "last_success": "2026-11-23T16:35:21.822187+00:00",
     "status": "Fetch failed",
     "hash": "e947020b6e8d1a5546b7860d6269ba7c73b811f579edde6acf0c713a4edfe159",
@@ -236,8 +236,8 @@
   },
   "https://www.soundhound.com/newsroom/soundhound-ai-to-showcase-ai-agents-for-banking-and-financial-services-at-money20-20-usa-2026": {
     "ticker": "SOUN",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "66bfa2eafc601761780dba7094740d3f7cd12ec3bd23fb222b5192dea9fe4946",
     "changed": false,
     "status": "Page fetched",
@@ -245,8 +245,8 @@
   },
   "https://rocketlabcorp.com/missions/launches/index.jsp": {
     "ticker": "RKLB",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "ea01a1439706d7efd0edfbb0f6a3e628707c6a9c77532a060a2bf55ff3cd9ec3",
     "changed": false,
     "status": "Page fetched",
@@ -254,8 +254,8 @@
   },
   "https://www.nasdaq.com/press-release/moderna-announces-late-breaking-data-be-presented-esmo-congress-2026-2026-09-21": {
     "ticker": "MRNA",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "0f96897ddac9cb07d200f49ae090806e1099cfdb0c06e5941c4094ad9108ea12",
     "changed": false,
     "status": "Page fetched",
@@ -263,13 +263,13 @@
   },
   "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000147/exhibit9912026q2pressrelea.htm": {
     "ticker": "MRNA",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
     "status": "Fetch failed",
     "error": "403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1682852/000168285226000147/exhibit9912026q2pressrelea.htm"
   },
   "https://www.marvell.com/company/events.html": {
     "ticker": "MRVL",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
     "last_success": "2026-11-27T21:56:56.852422+00:00",
     "hash": "3c33e76a554c8d74ddb0e3d57d3e2b9b34901aff1067d2fc8055f9ed3fc38390",
     "changed": false,
@@ -279,7 +279,7 @@
   },
   "https://www.prnewswire.com/news-releases/vertiv-to-participate-in-upcoming-investor-conference-302917163.html": {
     "ticker": "VRT",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
     "last_success": "2026-11-27T21:56:56.852422+00:00",
     "hash": "a889048a0fdb62047d84a71896149136919ed30b37d5c454cc9e97c41768ec94",
     "changed": false,
@@ -289,8 +289,8 @@
   },
   "https://www.coherent.com/events": {
     "ticker": "COHR",
-    "last_attempt": "2026-11-28T03:53:58.097180+00:00",
-    "last_success": "2026-11-28T03:53:58.097180+00:00",
+    "last_attempt": "2026-12-01T03:49:43.578817+00:00",
+    "last_success": "2026-12-01T03:49:43.578817+00:00",
     "hash": "340fc45642097a63e9d8cee69ae3040601162a9d1687bcbd1a6e16ea511cf2f1",
     "changed": false,
     "status": "Page fetched",
