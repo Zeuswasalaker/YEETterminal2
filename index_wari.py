@@ -133,7 +133,8 @@ def render_wari10():
     color='#b9ef76' if value>5 else '#ff9b9b' if value<5 else '#efd58a'
     label='CALL-WEIGHTED' if value>5 else 'PUT-WEIGHTED' if value<5 else 'BALANCED'
     st.markdown(f'<div style="padding:28px;border-radius:24px;background:#15323a;border:1px solid {color}"><div style="color:#b9ef76;font-weight:900;letter-spacing:.12em">WARI-10 · WHALE ALERT RISK INDICATOR</div><div style="font-size:66px;font-weight:900;color:{color}">{value:.1f}<span style="font-size:25px"> / 10</span></div><strong style="font-size:24px;color:{color}">{label}</strong><p style="color:#dce7d6">DTE urgency · strike-to-stock distance · premium conviction · call/put pressure</p><div style="height:16px;border-radius:10px;background:linear-gradient(90deg,#a73a48,#e4b966,#8ac95d);position:relative"><span style="position:absolute;left:{value*10:.1f}%;top:-10px;color:white">▼</span></div><p style="color:#bdcfc4">0 · put pressure &nbsp;&nbsp; 5 · balanced &nbsp;&nbsp; 10 · call pressure</p></div>',unsafe_allow_html=True)
-    st.caption(f"Captured {day} through {r['flow_as_of'][11:]} Pacific · {r['alerts']} alerts · {r['unique_contracts']} contracts · partial window")
+    contract_count = f"{r['unique_contracts']}{'+' if r.get('unique_contracts_is_lower_bound') else ''}"
+    st.caption(f"Captured {day} through {r['flow_as_of'][11:]} Pacific · {r['alerts']} alerts · {contract_count} contracts · partial window")
     a,b,c=st.columns(3)
     a.metric('Weighted call pressure',f'{share:.1%}')
     b.metric('Weighted put pressure',f'{1-share:.1%}')

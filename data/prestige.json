@@ -1,10 +1,10 @@
 {
   "source": "Saved Unusual Whales SPY Magic alerts and Yahoo Finance SPY 1-minute prices including extended hours",
-  "captured_at": "2026-11-30T17:16:37.371695+00:00",
-  "source_time": "2026/11/30 09:14:17",
-  "spot": 733.08,
+  "captured_at": "2026-12-01T10:24:47.697871+00:00",
+  "source_time": "2026/11/30 16:59:59",
+  "spot": 733.7924,
   "coverage_start": "2026/10/12 10:47:23",
-  "alert_count": 3009,
+  "alert_count": 3017,
   "cards": [
     {
       "contract": "770c 10/15/2026",
@@ -23411,6 +23411,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 10:19:59",
+      "retired_spot": 735.0999755859375,
+      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 07:23:26",
       "away": "2026/11/30 07:23:59",
       "returned": "2026/11/30 07:37:42",
@@ -23471,7 +23474,7 @@
       "strike": 729.0,
       "type": "put",
       "expiry": "12/02/2026",
-      "status": "Approaching",
+      "status": "Current Prestige",
       "alerts": 1,
       "first": "2026/11/30 09:05:25",
       "last": "2026/11/30 09:05:25",
@@ -23486,6 +23489,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 09:05:25",
       "away": "2026/11/30 09:10:46",
       "returned": "2026/11/30 09:11:59",
@@ -23496,7 +23502,7 @@
       "strike": 728.0,
       "type": "put",
       "expiry": "12/01/2026",
-      "status": "Approaching",
+      "status": "Current Prestige",
       "alerts": 1,
       "first": "2026/11/30 07:27:33",
       "last": "2026/11/30 09:02:15",
@@ -23511,6 +23517,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 07:27:33",
       "away": "2026/11/30 07:49:59",
       "returned": "2026/11/30 07:59:59",
@@ -23536,6 +23545,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 09:53:59",
+      "retired_spot": 734.155029296875,
+      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 07:10:14",
       "away": "2026/11/30 07:14:10",
       "returned": "2026/11/30 07:15:59",
@@ -23571,7 +23583,7 @@
       "strike": 729.0,
       "type": "put",
       "expiry": "12/01/2026",
-      "status": "Approaching",
+      "status": "Current Prestige",
       "alerts": 1,
       "first": "2026/11/30 06:38:51",
       "last": "2026/11/30 08:55:22",
@@ -23586,6 +23598,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 06:38:51",
       "away": "2026/11/30 06:47:59",
       "returned": "2026/11/30 06:48:59",
@@ -23792,6 +23807,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 10:19:59",
+      "retired_spot": 735.0999755859375,
+      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 06:58:59",
       "away": "2026/11/30 06:59:30",
       "returned": "2026/11/30 07:01:59",
@@ -23802,7 +23820,7 @@
       "strike": 730.0,
       "type": "put",
       "expiry": "12/02/2026",
-      "status": "On Deck",
+      "status": "Current Prestige",
       "alerts": 1,
       "first": "2026/11/30 07:37:28",
       "last": "2026/11/30 07:37:28",
@@ -23817,7 +23835,13 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "initial_near_at": "2026/11/30 07:37:28"
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after verified OTM comeback",
+      "initial_near_at": "2026/11/30 07:37:28",
+      "away": "2026/11/30 09:51:59",
+      "returned": "2026/11/30 09:52:59",
+      "prestige_at": "2026/11/30 09:52:59"
     },
     {
       "contract": "730c 12/01/2026",
@@ -23849,7 +23873,7 @@
       "strike": 726.0,
       "type": "put",
       "expiry": "12/01/2026",
-      "status": "Approaching",
+      "status": "Current Prestige",
       "alerts": 1,
       "first": "2026/11/30 07:32:11",
       "last": "2026/11/30 07:32:11",
@@ -23864,6 +23888,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 07:32:11",
       "away": "2026/11/30 07:34:59",
       "returned": "2026/11/30 07:36:02",
@@ -23874,7 +23901,7 @@
       "strike": 727.0,
       "type": "put",
       "expiry": "12/01/2026",
-      "status": "Approaching",
+      "status": "Current Prestige",
       "alerts": 1,
       "first": "2026/11/30 07:26:36",
       "last": "2026/11/30 07:26:36",
@@ -23889,6 +23916,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 07:26:36",
       "away": "2026/11/30 07:36:59",
       "returned": "2026/11/30 08:01:22",
@@ -23925,12 +23955,12 @@
       "type": "put",
       "expiry": "12/02/2026",
       "status": "Watching",
-      "alerts": 1,
+      "alerts": 2,
       "first": "2026/11/30 06:52:13",
-      "last": "2026/11/30 06:52:13",
+      "last": "2026/11/30 13:13:32",
       "last_side": "ASK",
-      "last_premium": "$52,000",
-      "last_price": 4.91,
+      "last_premium": "$34,000",
+      "last_price": 3.39,
       "classification_audit": [
         {
           "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
@@ -24077,7 +24107,7 @@
       "strike": 725.0,
       "type": "put",
       "expiry": "12/02/2026",
-      "status": "Approaching",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/27 09:07:32",
       "last": "2026/11/27 09:07:32",
@@ -24092,6 +24122,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after first captured alert; no verified Prestige outcome",
       "initial_near_at": "2026/11/27 09:07:32",
       "away": "2026/11/27 11:16:59"
     },
@@ -24100,7 +24133,7 @@
       "strike": 725.0,
       "type": "put",
       "expiry": "12/04/2026",
-      "status": "Approaching",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/27 08:51:51",
       "last": "2026/11/27 08:53:03",
@@ -24115,6 +24148,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after first captured alert; no verified Prestige outcome",
       "initial_near_at": "2026/11/27 08:51:51",
       "away": "2026/11/27 11:16:59"
     },
@@ -24148,7 +24184,7 @@
       "strike": 724.0,
       "type": "put",
       "expiry": "12/04/2026",
-      "status": "Approaching",
+      "status": "Current Prestige",
       "alerts": 1,
       "first": "2026/11/27 08:35:26",
       "last": "2026/11/27 08:35:26",
@@ -24163,6 +24199,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/27 08:35:26",
       "away": "2026/11/27 08:53:59",
       "returned": "2026/11/27 08:55:59",
@@ -24173,7 +24212,7 @@
       "strike": 724.0,
       "type": "put",
       "expiry": "12/02/2026",
-      "status": "Approaching",
+      "status": "Current Prestige",
       "alerts": 1,
       "first": "2026/11/27 08:12:36",
       "last": "2026/11/27 08:12:36",
@@ -24188,6 +24227,9 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/27 08:12:36",
       "away": "2026/11/27 08:53:59",
       "returned": "2026/11/27 08:55:59",
@@ -24529,10 +24571,191 @@
       "away": "2026/11/25 09:23:59",
       "returned": "2026/11/25 09:25:59",
       "prestige_at": "2026/11/25 09:25:59"
+    },
+    {
+      "contract": "734c 12/02/2026",
+      "strike": 734.0,
+      "type": "call",
+      "expiry": "12/02/2026",
+      "status": "Watching",
+      "alerts": 1,
+      "first": "2026/11/30 11:12:35",
+      "last": "2026/11/30 12:59:33",
+      "last_side": "-",
+      "last_premium": "$67,000",
+      "last_price": 3.79,
+      "classification_audit": [
+        {
+          "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
+          "previous_status": "Watching",
+          "previous_fields": {}
+        }
+      ],
+      "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 12:24:59",
+      "retired_spot": 734.1099853515625,
+      "retired_reason": "Observed in the money after first captured alert; no verified Prestige outcome",
+      "initial_near_at": "2026/11/30 11:12:35"
+    },
+    {
+      "contract": "735c 12/10/2026",
+      "strike": 735.0,
+      "type": "call",
+      "expiry": "12/10/2026",
+      "status": "Watching",
+      "alerts": 1,
+      "first": "2026/11/30 11:06:15",
+      "last": "2026/11/30 12:43:56",
+      "last_side": "ASK",
+      "last_premium": "$115,000",
+      "last_price": 9.6,
+      "classification_audit": [
+        {
+          "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
+          "previous_status": "Watching",
+          "previous_fields": {}
+        }
+      ],
+      "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 12:50:59",
+      "retired_spot": 735.2899780273438,
+      "retired_reason": "Observed in the money after first captured alert; no verified Prestige outcome",
+      "initial_near_at": "2026/11/30 11:06:15"
+    },
+    {
+      "contract": "734p 12/04/2026",
+      "strike": 734.0,
+      "type": "put",
+      "expiry": "12/04/2026",
+      "status": "Watching",
+      "alerts": 1,
+      "first": "2026/11/30 12:38:53",
+      "last": "2026/11/30 12:38:54",
+      "last_side": "ASK",
+      "last_premium": "$102,000",
+      "last_price": 6.02,
+      "classification_audit": [
+        {
+          "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
+          "previous_status": "Watching",
+          "previous_fields": {}
+        }
+      ],
+      "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 12:49:59",
+      "retired_spot": 733.6900024414062,
+      "retired_reason": "Observed in the money after first captured alert; no verified Prestige outcome",
+      "initial_near_at": "2026/11/30 12:38:53"
+    },
+    {
+      "contract": "733p 12/02/2026",
+      "strike": 733.0,
+      "type": "put",
+      "expiry": "12/02/2026",
+      "status": "Watching",
+      "alerts": 1,
+      "first": "2026/11/30 12:38:22",
+      "last": "2026/11/30 12:38:22",
+      "last_side": "ASK",
+      "last_premium": "$37,000",
+      "last_price": 3.7,
+      "classification_audit": [
+        {
+          "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
+          "previous_status": "Watching",
+          "previous_fields": {}
+        }
+      ],
+      "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 12:58:59",
+      "retired_spot": 732.9000244140625,
+      "retired_reason": "Observed in the money after first captured alert; no verified Prestige outcome",
+      "initial_near_at": "2026/11/30 12:38:22"
+    },
+    {
+      "contract": "734c 12/31/2026",
+      "strike": 734.0,
+      "type": "call",
+      "expiry": "12/31/2026",
+      "status": "Watching",
+      "alerts": 1,
+      "first": "2026/11/30 12:13:50",
+      "last": "2026/11/30 12:13:50",
+      "last_side": "ASK",
+      "last_premium": "$300,000",
+      "last_price": 14.86,
+      "classification_audit": [
+        {
+          "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
+          "previous_status": "Watching",
+          "previous_fields": {}
+        }
+      ],
+      "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 12:24:59",
+      "retired_spot": 734.1099853515625,
+      "retired_reason": "Observed in the money after first captured alert; no verified Prestige outcome",
+      "initial_near_at": "2026/11/30 12:13:50"
+    },
+    {
+      "contract": "730p 12/14/2026",
+      "strike": 730.0,
+      "type": "put",
+      "expiry": "12/14/2026",
+      "status": "Current Prestige",
+      "alerts": 1,
+      "first": "2026/11/30 12:12:07",
+      "last": "2026/11/30 12:12:07",
+      "last_side": "ASK",
+      "last_premium": "$109,000",
+      "last_price": 9.05,
+      "classification_audit": [
+        {
+          "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
+          "previous_status": "Watching",
+          "previous_fields": {}
+        }
+      ],
+      "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after verified OTM comeback",
+      "initial_near_at": "2026/11/30 12:12:07",
+      "away": "2026/11/30 12:22:59",
+      "returned": "2026/11/30 12:29:59",
+      "prestige_at": "2026/11/30 12:29:59"
+    },
+    {
+      "contract": "730p 12/04/2026",
+      "strike": 730.0,
+      "type": "put",
+      "expiry": "12/04/2026",
+      "status": "Current Prestige",
+      "alerts": 1,
+      "first": "2026/11/30 12:01:30",
+      "last": "2026/11/30 12:01:30",
+      "last_side": "ASK",
+      "last_premium": "$120,000",
+      "last_price": 4.67,
+      "classification_audit": [
+        {
+          "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
+          "previous_status": "Watching",
+          "previous_fields": {}
+        }
+      ],
+      "classification_version": "otm-sequence-v2",
+      "retired_at": "2026/11/30 14:10:59",
+      "retired_spot": 697.8058,
+      "retired_reason": "Observed in the money after verified OTM comeback",
+      "initial_near_at": "2026/11/30 12:01:30",
+      "away": "2026/11/30 12:22:59",
+      "returned": "2026/11/30 12:29:59",
+      "prestige_at": "2026/11/30 12:29:59"
     }
   ],
   "source_timezone": "America/Los_Angeles",
-  "checked_at": "2026-11-30T17:16:37.371695+00:00",
+  "checked_at": "2026-12-01T10:24:47.697871+00:00",
   "price_observations": [
     {
       "time": "2026/09/24 08:47:27",
@@ -100251,6 +100474,11 @@
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
+      "time": "2026/11/30 09:00:59",
+      "spot": 731.9000244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
       "time": "2026/11/30 09:01:59",
       "spot": 731.5899047851562,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
@@ -100263,6 +100491,11 @@
     {
       "time": "2026/11/30 09:02:59",
       "spot": 731.5100708007812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:02:59",
+      "spot": 731.530029296875,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -100311,6 +100544,11 @@
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
+      "time": "2026/11/30 09:08:59",
+      "spot": 732.3200073242188,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
       "time": "2026/11/30 09:09:51",
       "spot": 732.52,
       "source": "Authenticated SPY Magic underlying quote"
@@ -100336,6 +100574,11 @@
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
+      "time": "2026/11/30 09:10:59",
+      "spot": 732.9299926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
       "time": "2026/11/30 09:11:59",
       "spot": 732.6300048828125,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
@@ -100351,6 +100594,11 @@
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
+      "time": "2026/11/30 09:13:59",
+      "spot": 733.1199951171875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
       "time": "2026/11/30 09:14:12",
       "spot": 733.17,
       "source": "Authenticated SPY Magic underlying quote"
@@ -100363,19 +100611,2353 @@
     {
       "time": "2026/11/30 09:14:17",
       "spot": 733.08
+    },
+    {
+      "time": "2026/11/30 09:14:59",
+      "spot": 733.0700073242188,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:15:59",
+      "spot": 733.1300048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:16:59",
+      "spot": 732.9400024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:17:59",
+      "spot": 732.8300170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:18:59",
+      "spot": 732.9400024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:19:59",
+      "spot": 732.8200073242188,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:20:59",
+      "spot": 732.3499755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:21:59",
+      "spot": 732.6400146484375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:22:59",
+      "spot": 732.969970703125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:23:59",
+      "spot": 732.8900146484375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:24:59",
+      "spot": 733.0900268554688,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:25:59",
+      "spot": 733.2152099609375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:26:59",
+      "spot": 732.77001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:27:59",
+      "spot": 732.719970703125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:28:59",
+      "spot": 732.3699951171875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:29:59",
+      "spot": 732.47998046875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:30:59",
+      "spot": 732.2100219726562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:31:59",
+      "spot": 732.1649780273438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:32:59",
+      "spot": 732.2750244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:33:59",
+      "spot": 732.2999877929688,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:34:59",
+      "spot": 732.1400146484375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:35:59",
+      "spot": 732.1300048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:36:59",
+      "spot": 731.97998046875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:37:59",
+      "spot": 732.25,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:38:59",
+      "spot": 732.3099975585938,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:39:59",
+      "spot": 732.7332763671875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:40:59",
+      "spot": 732.8900146484375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:41:59",
+      "spot": 732.6500244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:42:59",
+      "spot": 732.7750244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:43:59",
+      "spot": 732.780029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:44:59",
+      "spot": 732.9099731445312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:45:59",
+      "spot": 732.9000244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:46:59",
+      "spot": 732.77001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:47:59",
+      "spot": 732.75,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:48:59",
+      "spot": 732.6900024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:49:59",
+      "spot": 732.77001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:50:59",
+      "spot": 733.52001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:51:59",
+      "spot": 733.8350219726562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:52:59",
+      "spot": 733.6414184570312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:53:59",
+      "spot": 734.155029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:54:59",
+      "spot": 734.5010986328125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:55:59",
+      "spot": 734.4199829101562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:56:59",
+      "spot": 734.27001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:57:59",
+      "spot": 734.2449951171875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:58:59",
+      "spot": 734.7899780273438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 09:59:59",
+      "spot": 734.405029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:00:59",
+      "spot": 734.4400024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:01:59",
+      "spot": 734.4299926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:02:59",
+      "spot": 734.4299926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:03:59",
+      "spot": 734.3099975585938,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:04:59",
+      "spot": 734.1199951171875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:05:59",
+      "spot": 734.02001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:06:59",
+      "spot": 734.3699951171875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:07:59",
+      "spot": 734.3099975585938,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:08:59",
+      "spot": 734.72998046875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:09:59",
+      "spot": 734.5899047851562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:10:59",
+      "spot": 734.2949829101562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:11:59",
+      "spot": 734.1599731445312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:12:59",
+      "spot": 733.989990234375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:13:59",
+      "spot": 733.8250122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:14:59",
+      "spot": 733.7700805664062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:15:59",
+      "spot": 733.7899780273438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:16:59",
+      "spot": 733.9089965820312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:17:59",
+      "spot": 734.5599975585938,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:18:59",
+      "spot": 734.9199829101562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:19:59",
+      "spot": 735.0999755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:20:59",
+      "spot": 734.9500122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:21:59",
+      "spot": 734.7999877929688,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:22:59",
+      "spot": 734.760009765625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:23:59",
+      "spot": 734.4000244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:24:59",
+      "spot": 734.530029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:25:59",
+      "spot": 734.7307739257812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:26:59",
+      "spot": 734.6799926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:27:59",
+      "spot": 734.4099731445312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:28:59",
+      "spot": 734.1400146484375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:29:59",
+      "spot": 734.0999755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:30:59",
+      "spot": 733.875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:31:59",
+      "spot": 733.530029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:32:59",
+      "spot": 733.3499755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:33:59",
+      "spot": 733.1799926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:34:59",
+      "spot": 733.3099975585938,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:35:59",
+      "spot": 732.9600219726562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:36:59",
+      "spot": 732.969970703125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:37:59",
+      "spot": 733.5900268554688,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:38:59",
+      "spot": 733.2899780273438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:39:59",
+      "spot": 733.3200073242188,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:40:59",
+      "spot": 733.6300048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:41:59",
+      "spot": 733.8250122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:42:59",
+      "spot": 733.6300048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:43:59",
+      "spot": 733.5050048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:44:59",
+      "spot": 733.6199951171875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:45:59",
+      "spot": 733.4299926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:46:59",
+      "spot": 733.1799926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:47:59",
+      "spot": 733.4199829101562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:48:59",
+      "spot": 733.510009765625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:49:59",
+      "spot": 733.3800048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:50:59",
+      "spot": 733.780029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:51:59",
+      "spot": 734.0673828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:52:59",
+      "spot": 733.8300170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:53:59",
+      "spot": 733.6400146484375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:54:59",
+      "spot": 733.6043701171875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:55:59",
+      "spot": 733.5999755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:56:59",
+      "spot": 733.4400024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:57:59",
+      "spot": 733.392822265625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:58:59",
+      "spot": 733.1900024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 10:59:59",
+      "spot": 732.6900024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:00:59",
+      "spot": 733.3900756835938,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:01:59",
+      "spot": 733.47998046875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:02:59",
+      "spot": 733.3200073242188,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:03:59",
+      "spot": 733.5800170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:04:59",
+      "spot": 733.8499755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:05:59",
+      "spot": 733.594970703125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:06:15",
+      "spot": 733.55,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 11:06:59",
+      "spot": 733.52001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:07:59",
+      "spot": 733.5999755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:08:59",
+      "spot": 733.3800048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:09:59",
+      "spot": 733.4949951171875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:10:59",
+      "spot": 733.6799926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:11:59",
+      "spot": 733.739990234375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:12:35",
+      "spot": 733.8,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 11:12:59",
+      "spot": 733.77001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:13:59",
+      "spot": 733.7000122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:14:59",
+      "spot": 733.5499877929688,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:15:59",
+      "spot": 733.530029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:16:59",
+      "spot": 733.9299926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:17:59",
+      "spot": 733.4299926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:18:59",
+      "spot": 733.3300170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:19:59",
+      "spot": 733.3499755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:20:59",
+      "spot": 733.25,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:21:59",
+      "spot": 733.4500122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:22:59",
+      "spot": 733.3300170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:23:59",
+      "spot": 733.1799926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:24:59",
+      "spot": 733.02001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:25:59",
+      "spot": 733.1900024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:26:59",
+      "spot": 733.2000122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:27:59",
+      "spot": 733.25,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:28:59",
+      "spot": 733.3400268554688,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:29:59",
+      "spot": 733.47998046875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:30:08",
+      "spot": 733.48,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 11:30:59",
+      "spot": 733.75,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:31:59",
+      "spot": 733.6799926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:32:59",
+      "spot": 733.54052734375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:33:59",
+      "spot": 733.4600219726562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:34:59",
+      "spot": 733.780029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:35:59",
+      "spot": 733.6400146484375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:36:59",
+      "spot": 733.030029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:37:59",
+      "spot": 733.0549926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:38:59",
+      "spot": 733.2000122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:39:59",
+      "spot": 733.260009765625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:40:59",
+      "spot": 733.4849853515625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:41:59",
+      "spot": 733.1900024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:42:59",
+      "spot": 733.0800170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:43:59",
+      "spot": 732.9550170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:44:59",
+      "spot": 732.9299926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:45:59",
+      "spot": 732.8699951171875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:46:59",
+      "spot": 732.6199951171875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:47:59",
+      "spot": 732.77001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:48:59",
+      "spot": 733.0800170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:49:59",
+      "spot": 733.0,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:50:59",
+      "spot": 732.9099731445312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:51:59",
+      "spot": 733.0999755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:52:59",
+      "spot": 733.52001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:53:59",
+      "spot": 733.2750244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:54:59",
+      "spot": 733.3200073242188,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:55:59",
+      "spot": 733.4099731445312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:56:59",
+      "spot": 733.5449829101562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:57:59",
+      "spot": 733.4600219726562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:58:59",
+      "spot": 733.0399780273438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 11:59:59",
+      "spot": 732.89501953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:00:59",
+      "spot": 733.469970703125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:01:30",
+      "spot": 733.46,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 12:01:59",
+      "spot": 733.3900146484375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:02:59",
+      "spot": 733.530029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:03:59",
+      "spot": 733.510009765625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:04:59",
+      "spot": 733.510009765625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:05:59",
+      "spot": 733.4199829101562,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:06:59",
+      "spot": 733.219970703125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:07:59",
+      "spot": 733.1500244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:08:59",
+      "spot": 732.97998046875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:09:59",
+      "spot": 732.8300170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:10:59",
+      "spot": 732.864990234375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:11:59",
+      "spot": 732.8300170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:12:07",
+      "spot": 732.84,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 12:12:59",
+      "spot": 732.739990234375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:13:50",
+      "spot": 732.89,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 12:13:59",
+      "spot": 732.9400024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:14:59",
+      "spot": 733.1300048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:15:59",
+      "spot": 733.1300048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:16:59",
+      "spot": 733.0999755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:17:59",
+      "spot": 733.2999877929688,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:18:59",
+      "spot": 733.4500122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:19:59",
+      "spot": 733.3800048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:20:59",
+      "spot": 733.4552001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:21:59",
+      "spot": 733.6300048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:22:59",
+      "spot": 733.8300170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:23:59",
+      "spot": 733.7899780273438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:24:59",
+      "spot": 734.1099853515625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:25:59",
+      "spot": 733.9500122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:26:59",
+      "spot": 733.9500122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:27:59",
+      "spot": 733.9000244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:28:59",
+      "spot": 733.7000122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:29:59",
+      "spot": 733.4500122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:30:59",
+      "spot": 733.8499755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:31:59",
+      "spot": 733.9000244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:32:59",
+      "spot": 734.0,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:33:59",
+      "spot": 734.1199951171875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:34:59",
+      "spot": 734.1900024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:35:59",
+      "spot": 734.239990234375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:36:59",
+      "spot": 734.1500244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:37:59",
+      "spot": 734.239990234375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:38:22",
+      "spot": 734.1,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 12:38:53",
+      "spot": 734.05,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 12:38:54",
+      "spot": 734.05,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 12:38:59",
+      "spot": 734.010009765625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:39:59",
+      "spot": 734.02001953125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:40:59",
+      "spot": 734.010009765625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:41:59",
+      "spot": 734.3499755859375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:42:59",
+      "spot": 734.8099975585938,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:43:56",
+      "spot": 734.76,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 12:43:59",
+      "spot": 734.8300170898438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:44:59",
+      "spot": 734.7846069335938,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:45:59",
+      "spot": 734.7000122070312,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:46:59",
+      "spot": 734.6400146484375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:47:59",
+      "spot": 734.1900024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:48:59",
+      "spot": 734.280029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:49:59",
+      "spot": 733.6900024414062,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:50:59",
+      "spot": 735.2899780273438,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:51:59",
+      "spot": 735.5700073242188,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:52:59",
+      "spot": 735.1400146484375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:53:59",
+      "spot": 735.280029296875,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:54:59",
+      "spot": 734.969970703125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:55:59",
+      "spot": 734.6300048828125,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:56:59",
+      "spot": 734.6500244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:57:41",
+      "spot": 733.84,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 12:57:59",
+      "spot": 733.739990234375,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:58:47",
+      "spot": 733.16,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 12:58:59",
+      "spot": 732.9000244140625,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 12:59:07",
+      "spot": 732.9,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 12:59:33",
+      "spot": 733.14,
+      "source": "Authenticated SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/11/30 12:59:59",
+      "spot": 732.0549926757812,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:00:59",
+      "spot": 732.36,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:01:59",
+      "spot": 732.32,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:02:59",
+      "spot": 732.32,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:03:59",
+      "spot": 732.76,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:04:59",
+      "spot": 732.57,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:05:59",
+      "spot": 732.54,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:06:59",
+      "spot": 732.78,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:07:59",
+      "spot": 733.0042,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:08:59",
+      "spot": 732.85,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:09:59",
+      "spot": 732.69,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:10:59",
+      "spot": 732.85,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:11:59",
+      "spot": 732.99,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:12:59",
+      "spot": 733.03,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:13:32",
+      "spot": 733.0
+    },
+    {
+      "time": "2026/11/30 13:13:59",
+      "spot": 732.87,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:14:59",
+      "spot": 732.4,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:15:59",
+      "spot": 732.619,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:16:59",
+      "spot": 732.71,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:17:59",
+      "spot": 732.99,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:18:59",
+      "spot": 733.02,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:19:59",
+      "spot": 733.15,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:20:59",
+      "spot": 733.25,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:21:59",
+      "spot": 733.16,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:22:59",
+      "spot": 733.31,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:23:59",
+      "spot": 733.18,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:24:59",
+      "spot": 733.15,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:25:59",
+      "spot": 733.12,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:26:59",
+      "spot": 733.16,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:27:59",
+      "spot": 733.25,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:28:59",
+      "spot": 733.19,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:29:59",
+      "spot": 733.04,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:30:59",
+      "spot": 732.95,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:31:59",
+      "spot": 732.95,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:32:59",
+      "spot": 732.84,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:33:59",
+      "spot": 732.79,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:34:59",
+      "spot": 732.77,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:35:59",
+      "spot": 732.84,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:36:59",
+      "spot": 732.95,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:37:59",
+      "spot": 733.0,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:38:59",
+      "spot": 733.03,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:39:59",
+      "spot": 732.97,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:40:59",
+      "spot": 732.87,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:41:59",
+      "spot": 732.93,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:42:59",
+      "spot": 732.9,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:43:59",
+      "spot": 732.9,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:44:59",
+      "spot": 732.78,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:45:59",
+      "spot": 732.9,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:46:59",
+      "spot": 732.9138,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:47:59",
+      "spot": 732.96,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:48:59",
+      "spot": 732.89,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:49:59",
+      "spot": 732.87,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:50:59",
+      "spot": 733.01,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:51:59",
+      "spot": 733.07,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:52:59",
+      "spot": 733.14,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:53:59",
+      "spot": 733.15,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:54:59",
+      "spot": 732.92,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:55:59",
+      "spot": 733.24,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:56:59",
+      "spot": 733.15,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:57:59",
+      "spot": 733.2,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:58:59",
+      "spot": 733.151,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 13:59:59",
+      "spot": 733.14,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:00:59",
+      "spot": 733.2,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:01:59",
+      "spot": 732.92,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:02:59",
+      "spot": 733.06,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:03:59",
+      "spot": 733.16,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:04:59",
+      "spot": 733.12,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:05:59",
+      "spot": 733.12,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:07:59",
+      "spot": 733.12,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:08:59",
+      "spot": 733.04,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:09:59",
+      "spot": 733.1792,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:10:59",
+      "spot": 697.8058,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:11:59",
+      "spot": 733.02,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:12:59",
+      "spot": 733.05,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:14:59",
+      "spot": 684.8166,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:15:59",
+      "spot": 733.17,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:18:59",
+      "spot": 733.17,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:19:59",
+      "spot": 733.18,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:20:59",
+      "spot": 733.17,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:21:59",
+      "spot": 732.9,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:22:59",
+      "spot": 732.89,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:23:59",
+      "spot": 732.9,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:24:59",
+      "spot": 732.92,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:25:59",
+      "spot": 732.9,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:26:59",
+      "spot": 732.78,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:27:59",
+      "spot": 732.9,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:28:59",
+      "spot": 732.92,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:29:59",
+      "spot": 732.7977,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:30:59",
+      "spot": 732.94,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:32:59",
+      "spot": 732.92,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:33:59",
+      "spot": 732.93,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:34:59",
+      "spot": 732.9587,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:35:59",
+      "spot": 732.92,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:37:59",
+      "spot": 732.85,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:38:59",
+      "spot": 732.8,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:39:59",
+      "spot": 732.7,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:40:59",
+      "spot": 732.6,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:41:59",
+      "spot": 732.55,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:42:59",
+      "spot": 732.58,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:43:59",
+      "spot": 732.45,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:44:59",
+      "spot": 732.3,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:45:59",
+      "spot": 732.2,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:46:59",
+      "spot": 732.31,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:47:59",
+      "spot": 732.32,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:48:59",
+      "spot": 732.38,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:49:59",
+      "spot": 732.3,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:50:59",
+      "spot": 732.3,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:51:59",
+      "spot": 732.34,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:52:59",
+      "spot": 732.3518,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:53:59",
+      "spot": 732.53,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:54:59",
+      "spot": 732.59,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:55:59",
+      "spot": 732.66,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:56:59",
+      "spot": 732.72,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:57:59",
+      "spot": 732.68,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:58:59",
+      "spot": 732.77,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 14:59:59",
+      "spot": 732.7,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:00:59",
+      "spot": 732.17,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:01:59",
+      "spot": 731.98,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:02:59",
+      "spot": 732.88,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:03:59",
+      "spot": 733.77,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:04:59",
+      "spot": 733.8,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:05:59",
+      "spot": 733.96,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:06:59",
+      "spot": 734.57,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:07:59",
+      "spot": 735.09,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:08:59",
+      "spot": 734.66,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:09:59",
+      "spot": 734.59,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:10:59",
+      "spot": 734.44,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:11:59",
+      "spot": 734.65,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:12:59",
+      "spot": 734.5382,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:13:59",
+      "spot": 734.32,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:14:59",
+      "spot": 734.13,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:16:59",
+      "spot": 734.27,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:17:59",
+      "spot": 734.18,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:18:59",
+      "spot": 734.6381,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:19:59",
+      "spot": 734.57,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:20:59",
+      "spot": 734.52,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:21:59",
+      "spot": 734.31,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:22:59",
+      "spot": 734.42,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:23:59",
+      "spot": 734.33,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:24:59",
+      "spot": 734.31,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:25:59",
+      "spot": 734.06,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:26:59",
+      "spot": 733.8707,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:27:59",
+      "spot": 734.03,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:28:59",
+      "spot": 734.366,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:29:59",
+      "spot": 733.8427,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:30:59",
+      "spot": 734.0,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:31:59",
+      "spot": 734.07,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:32:59",
+      "spot": 734.1,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:33:59",
+      "spot": 734.0,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:34:59",
+      "spot": 733.96,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:35:59",
+      "spot": 734.0,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:36:59",
+      "spot": 734.5,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:37:59",
+      "spot": 734.56,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:40:59",
+      "spot": 734.0,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:41:59",
+      "spot": 734.0,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:42:59",
+      "spot": 734.2,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:43:59",
+      "spot": 734.19,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:44:59",
+      "spot": 734.2,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:45:59",
+      "spot": 734.12,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:46:59",
+      "spot": 734.31,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:47:59",
+      "spot": 734.51,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:48:59",
+      "spot": 734.46,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:49:59",
+      "spot": 734.46,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:50:59",
+      "spot": 734.47,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:51:59",
+      "spot": 734.57,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:52:59",
+      "spot": 734.6395,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:53:59",
+      "spot": 734.69,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:54:59",
+      "spot": 734.47,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:55:59",
+      "spot": 734.59,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:56:59",
+      "spot": 734.6,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:57:59",
+      "spot": 734.43,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:58:59",
+      "spot": 734.33,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 15:59:59",
+      "spot": 734.43,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:00:59",
+      "spot": 734.16,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:01:59",
+      "spot": 734.2,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:02:59",
+      "spot": 734.257,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:03:59",
+      "spot": 734.2942,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:04:59",
+      "spot": 734.5,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:05:59",
+      "spot": 734.46,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:06:59",
+      "spot": 734.26,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:07:59",
+      "spot": 734.4,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:08:59",
+      "spot": 734.41,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:09:59",
+      "spot": 734.3,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:10:59",
+      "spot": 734.085,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:11:59",
+      "spot": 734.17,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:12:59",
+      "spot": 734.21,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:13:59",
+      "spot": 734.34,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:14:59",
+      "spot": 734.14,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:15:59",
+      "spot": 734.02,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:16:59",
+      "spot": 733.921,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:18:59",
+      "spot": 733.61,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:19:59",
+      "spot": 733.4492,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:20:59",
+      "spot": 733.66,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:21:59",
+      "spot": 733.67,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:22:59",
+      "spot": 733.42,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:23:59",
+      "spot": 733.5,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:24:59",
+      "spot": 733.24,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:25:59",
+      "spot": 732.9727,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:26:59",
+      "spot": 733.2223,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:27:59",
+      "spot": 733.26,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:28:59",
+      "spot": 733.23,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:29:59",
+      "spot": 733.32,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:30:59",
+      "spot": 733.8728,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:31:59",
+      "spot": 734.0,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:32:59",
+      "spot": 733.73,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:33:59",
+      "spot": 734.1087,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:34:59",
+      "spot": 734.04,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:35:59",
+      "spot": 734.1192,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:36:59",
+      "spot": 733.72,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:37:59",
+      "spot": 733.67,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:38:59",
+      "spot": 733.7,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:39:59",
+      "spot": 733.93,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:41:59",
+      "spot": 733.85,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:43:59",
+      "spot": 733.87,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:45:59",
+      "spot": 733.74,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:46:59",
+      "spot": 733.27,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:47:59",
+      "spot": 733.32,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:48:59",
+      "spot": 733.43,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:49:59",
+      "spot": 733.33,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:50:59",
+      "spot": 733.3885,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:51:59",
+      "spot": 733.43,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:52:59",
+      "spot": 733.45,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:53:59",
+      "spot": 733.6,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:54:59",
+      "spot": 733.64,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:55:59",
+      "spot": 733.2776,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:56:59",
+      "spot": 733.4076,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:57:59",
+      "spot": 733.6507,
+      "source": "Yahoo SPY completed 1-minute close including extended hours"
+    },
+    {
+      "time": "2026/11/30 16:59:59",
+      "spot": 733.7924
     }
   ],
-  "latest_session_alert_count": 122,
+  "latest_session_alert_count": 137,
   "coverage_note": "November 30 daily calculation. Authenticated Magic alerts plus completed Yahoo one-minute closes including extended hours. Earlier price exclusions preserved. Brief intraminute crossings may be missed; partial source alert window.",
   "classification_version": "otm-sequence-v2",
-  "latest_alert_time": "2026/11/30 09:14:17",
+  "latest_alert_time": "2026/11/30 13:13:32",
   "latest_capture_summary": {
     "date": "2026-11-30",
-    "alerts": 220,
-    "new_alerts": 45,
-    "complete_session": false
+    "alerts": 137,
+    "new_alerts": 8,
+    "complete_session": false,
+    "added_since_morning": 15
   },
-  "evaluated_at": "2026/11/30 09:14:17",
+  "evaluated_at": "2026/11/30 16:59:59",
   "capture_history": [
     {
       "date": "2026-10-30",
@@ -100437,6 +103019,6 @@
   ],
   "publication_mode": "approved_signals",
   "public_price_evidence_note": "Retained price observations supporting qualification timestamps, first observed crossings, expiration checks, and the latest board price. Full collection history remains private.",
-  "publication_revision": 10,
-  "published_at": "2026-11-30T17:16:37.371695+00:00"
+  "publication_revision": 11,
+  "published_at": "2026-12-01T10:24:47.697871+00:00"
 }

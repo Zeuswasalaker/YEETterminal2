@@ -927,19 +927,20 @@
       "source_url": "https://github.com/Zeuswasalaker/YEETterminal2/blob/main/data/prestige.json"
     }
   ],
-  "checked_at": "2026-11-30T17:16:37.371695+00:00",
+  "checked_at": "2026-12-01T10:24:47.697871+00:00",
   "price_as_of": {
-    "time": "2026/11/30 09:14:17",
-    "spot": 733.08
+    "time": "2026/11/30 16:59:59",
+    "spot": 733.7924,
+    "source": "Yahoo SPY completed 1-minute close including extended hours"
   },
   "after": {
-    "total": 430,
-    "itm": 340,
+    "total": 433,
+    "itm": 353,
     "expired_otm": 79,
-    "open": 11,
+    "open": 1,
     "plays_open": 49,
-    "open_itm_hits": 38,
+    "open_itm_hits": 48,
     "unverified": 0,
-    "win_percent": 81.14558472553699
+    "win_percent": 81.71296296296296
   }
 }

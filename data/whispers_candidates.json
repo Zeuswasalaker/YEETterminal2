@@ -1,6 +1,6 @@
 {
   "as_of": "2026-11-30",
-  "captured_at": "2026-11-30T17:16:34.858598+00:00",
+  "captured_at": "2026-12-01T10:24:45.128731+00:00",
   "min_dte": 7,
   "qualified": [
     {
@@ -77,6 +77,78 @@
           "volume": 500.0,
           "open_interest": 150.0,
           "record_id": "uw-exact-60561e56c93ae41f9706375ab1d16be9780df40b0d1c080adef8b47990a91f6c"
+        },
+        {
+          "underlying_symbol": "ATEX",
+          "option_chain_id": "ATEX270115C00120000",
+          "type": "C",
+          "expiry": "2027-01-15",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-10",
+          "date": "2026-11-30",
+          "time": "09:17:55",
+          "filters": "WF PSU",
+          "is_agg": false,
+          "strike": 120.0,
+          "size": 100.0,
+          "premium": 28900.0,
+          "volume": 600.0,
+          "open_interest": 150.0,
+          "record_id": "uw-exact-0fc362d9ca61b677c5d6cf85c24339976c9a332765d8441b75f700a521c4b0dc"
+        },
+        {
+          "underlying_symbol": "ATEX",
+          "option_chain_id": "ATEX270115C00120000",
+          "type": "C",
+          "expiry": "2027-01-15",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-10",
+          "date": "2026-11-30",
+          "time": "09:19:05",
+          "filters": "WF PSU",
+          "is_agg": true,
+          "strike": 120.0,
+          "size": 100.0,
+          "premium": 30000.0,
+          "volume": 700.0,
+          "open_interest": 150.0,
+          "record_id": "uw-exact-7906f59814d4a32f9b9664f89655cf6181c1bffe42089ff0098af8f5b29bd24f"
+        },
+        {
+          "underlying_symbol": "ATEX",
+          "option_chain_id": "ATEX270115C00120000",
+          "type": "C",
+          "expiry": "2027-01-15",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-10",
+          "date": "2026-11-30",
+          "time": "09:26:18",
+          "filters": "WF PSU",
+          "is_agg": true,
+          "strike": 120.0,
+          "size": 100.0,
+          "premium": 30600.0,
+          "volume": 800.0,
+          "open_interest": 150.0,
+          "record_id": "uw-exact-2a155d56a3839e5c1519f5430e9de34915db849072e5e8490101e47681577638"
+        },
+        {
+          "underlying_symbol": "ATEX",
+          "option_chain_id": "ATEX270115C00120000",
+          "type": "C",
+          "expiry": "2027-01-15",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-10",
+          "date": "2026-11-30",
+          "time": "09:28:30",
+          "filters": "WF PSU",
+          "is_agg": false,
+          "strike": 120.0,
+          "size": 100.0,
+          "premium": 31500.0,
+          "volume": 900.0,
+          "open_interest": 150.0,
+          "record_id": "uw-exact-cb1833607fa09c6624a20467c8cc945a7a0a204309d5e31c851c36a589171c8a"
         }
       ],
       "events": [],
@@ -160,7 +232,7 @@
         }
       ],
       "events": [],
-      "marketcap": 4071788014.0,
+      "marketcap": 4226066793.0,
       "status": "Qualified"
     },
     {
@@ -233,7 +305,7 @@
         }
       ],
       "events": [],
-      "marketcap": 435267543.0,
+      "marketcap": 446069219.0,
       "status": "Qualified"
     },
     {
@@ -295,7 +367,7 @@
         }
       ],
       "events": [],
-      "marketcap": 5284732970.0,
+      "marketcap": 5256267452.0,
       "status": "Qualified"
     },
     {
@@ -387,7 +459,7 @@
         }
       ],
       "events": [],
-      "marketcap": 5832407725.0,
+      "marketcap": 6316938976.0,
       "status": "Qualified"
     },
     {
@@ -1060,7 +1132,7 @@
         }
       ],
       "events": [],
-      "marketcap": 10170697545.0,
+      "marketcap": 10045565932.0,
       "status": "Verification pending"
     },
     {
@@ -1122,7 +1194,7 @@
         }
       ],
       "events": [],
-      "marketcap": 1933499787.0,
+      "marketcap": 1964417116.0,
       "status": "Verification pending"
     },
     {
@@ -1246,7 +1318,7 @@
         }
       ],
       "events": [],
-      "marketcap": 3055757993.0,
+      "marketcap": 2950030833.0,
       "status": "Verification pending"
     },
     {
@@ -1308,7 +1380,7 @@
         }
       ],
       "events": [],
-      "marketcap": 7697876535.0,
+      "marketcap": 7820785396.0,
       "status": "Verification pending"
     },
     {
