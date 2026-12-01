@@ -413,23 +413,30 @@ def _render(admin):
         board=st.pills('Pick a board',boards,default=boards[0],selection_mode='single') or boards[0]
     i=boards.index(board)
     descriptions=[
-        'SPY moved away and came back near the strike in our saved observations. It was still nearby at the last check. That’s the sequence we’re looking for.',
+        'SPY moved away and came back near the strike in our saved observations. Bricks under Qualified and still open show earlier comebacks that are still awaiting a verified ITM crossing.',
         'Close to the strike, but no full comeback is established in this saved window. Next up: watch for the move away and return before expiration.',
         'SPY was outside the nearby area but moving closer across our last few observations. Watch for it to come back in. The earlier move-away story still matters.',
         'These contracts need another look. Watch for a fresh approach and return before expiration.'
     ]
     st.markdown(f'<div class="bricks-heading">{boards[i]}</div>',unsafe_allow_html=True)
-    wanted=[STATUSES[i]] if i<3 else ['Watching']
-    selected=[x for x in cards if x['status'] in wanted and (side=='🎩 Everything' or x['type']==('call' if side=='📞 Calls' else 'put'))]
-    selected.sort(key=lambda x:(datetime.strptime(x['expiry'],'%m/%d/%Y'),abs(x['strike']-snapshot['spot'])))
+    filtered=[c for c in cards if side=='🎩 Everything' or c['type']==('call' if side=='📞 Calls' else 'put')]
+    filtered.sort(key=lambda c:(datetime.strptime(c['expiry'],'%m/%d/%Y'),abs(c['strike']-snapshot['spot'])))
+    selected=[c for c in filtered if c['status']==STATUSES[i]]
+    qualified_open=[c for c in filtered if c.get('prestige_at') and c['status'] not in ('Current Prestige','Expired')] if i==0 else []
 
-    if not selected:
+    if selected:
+        st.markdown('<div class="gold-grid">'+''.join(gold_tile(item,snapshot['spot']) for item in selected)+'</div>',unsafe_allow_html=True)
+    if qualified_open:
+        st.markdown('<div class="bricks-heading">🥇 Qualified and still open</div>',unsafe_allow_html=True)
+        st.caption('These contracts completed a Prestige comeback and are still waiting for a verified in-the-money price check. The status on each brick reflects the latest saved SPY price.')
+        st.markdown('<div class="gold-grid">'+''.join(gold_tile(item,snapshot['spot']) for item in qualified_open)+'</div>',unsafe_allow_html=True)
+    if not selected and not qualified_open:
         st.info('No bricks on this board for that choice. Try Everything or another board.')
     else:
-        st.markdown('<div class="gold-grid">'+''.join(gold_tile(item,snapshot['spot']) for item in selected)+'</div>',unsafe_allow_html=True)
         with st.expander('🔎 Take a closer look at a contract'):
-            chosen=st.selectbox('Which contract?',[item['contract'] for item in selected],key=f'prestige_details_{i}')
-            contract=next(item for item in selected if item['contract']==chosen)
+            bricks={item['contract']:item for item in selected+qualified_open}
+            chosen=st.selectbox('Which contract?',list(bricks),key=f'prestige_details_{i}')
+            contract=bricks[chosen]
             st.write(f"First saved appearance: {contract['first']}")
             st.write(f"Last saved alert: {contract['last']} · {contract['last_side']} · {contract['last_premium']} option premium")
             st.write(f"Option price at that alert: {contract['last_price']}. This is a past price, not a quote for buying now.")
