@@ -234,5 +234,28 @@
       "spot": 735.0999755859375
     }
   ],
-  "prestige_after_hours_last_spot": 733.7924
+  "prestige_after_hours_last_spot": 733.7924,
+  "prestige_new_qualifications": [
+    {
+      "contract": "730p 12/02/2026",
+      "first": "2026/11/30 07:37:28",
+      "prestige_at": "2026/11/30 09:52:59",
+      "status": "Watching",
+      "retired_at": null
+    },
+    {
+      "contract": "730p 12/14/2026",
+      "first": "2026/11/30 12:12:07",
+      "prestige_at": "2026/11/30 12:29:59",
+      "status": "Watching",
+      "retired_at": null
+    },
+    {
+      "contract": "730p 12/04/2026",
+      "first": "2026/11/30 12:01:30",
+      "prestige_at": "2026/11/30 12:29:59",
+      "status": "Watching",
+      "retired_at": null
+    }
+  ]
 }

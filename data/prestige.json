@@ -23474,7 +23474,7 @@
       "strike": 729.0,
       "type": "put",
       "expiry": "12/02/2026",
-      "status": "Current Prestige",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/30 09:05:25",
       "last": "2026/11/30 09:05:25",
@@ -23489,9 +23489,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 09:05:25",
       "away": "2026/11/30 09:10:46",
       "returned": "2026/11/30 09:11:59",
@@ -23502,7 +23499,7 @@
       "strike": 728.0,
       "type": "put",
       "expiry": "12/01/2026",
-      "status": "Current Prestige",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/30 07:27:33",
       "last": "2026/11/30 09:02:15",
@@ -23517,9 +23514,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 07:27:33",
       "away": "2026/11/30 07:49:59",
       "returned": "2026/11/30 07:59:59",
@@ -23583,7 +23577,7 @@
       "strike": 729.0,
       "type": "put",
       "expiry": "12/01/2026",
-      "status": "Current Prestige",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/30 06:38:51",
       "last": "2026/11/30 08:55:22",
@@ -23598,9 +23592,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 06:38:51",
       "away": "2026/11/30 06:47:59",
       "returned": "2026/11/30 06:48:59",
@@ -23820,7 +23811,7 @@
       "strike": 730.0,
       "type": "put",
       "expiry": "12/02/2026",
-      "status": "Current Prestige",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/30 07:37:28",
       "last": "2026/11/30 07:37:28",
@@ -23835,9 +23826,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 07:37:28",
       "away": "2026/11/30 09:51:59",
       "returned": "2026/11/30 09:52:59",
@@ -23873,7 +23861,7 @@
       "strike": 726.0,
       "type": "put",
       "expiry": "12/01/2026",
-      "status": "Current Prestige",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/30 07:32:11",
       "last": "2026/11/30 07:32:11",
@@ -23888,9 +23876,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 07:32:11",
       "away": "2026/11/30 07:34:59",
       "returned": "2026/11/30 07:36:02",
@@ -23901,7 +23886,7 @@
       "strike": 727.0,
       "type": "put",
       "expiry": "12/01/2026",
-      "status": "Current Prestige",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/30 07:26:36",
       "last": "2026/11/30 07:26:36",
@@ -23916,9 +23901,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 07:26:36",
       "away": "2026/11/30 07:36:59",
       "returned": "2026/11/30 08:01:22",
@@ -24122,9 +24104,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after first captured alert; no verified Prestige outcome",
       "initial_near_at": "2026/11/27 09:07:32",
       "away": "2026/11/27 11:16:59"
     },
@@ -24148,9 +24127,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after first captured alert; no verified Prestige outcome",
       "initial_near_at": "2026/11/27 08:51:51",
       "away": "2026/11/27 11:16:59"
     },
@@ -24184,7 +24160,7 @@
       "strike": 724.0,
       "type": "put",
       "expiry": "12/04/2026",
-      "status": "Current Prestige",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/27 08:35:26",
       "last": "2026/11/27 08:35:26",
@@ -24199,9 +24175,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/27 08:35:26",
       "away": "2026/11/27 08:53:59",
       "returned": "2026/11/27 08:55:59",
@@ -24212,7 +24185,7 @@
       "strike": 724.0,
       "type": "put",
       "expiry": "12/02/2026",
-      "status": "Current Prestige",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/27 08:12:36",
       "last": "2026/11/27 08:12:36",
@@ -24227,9 +24200,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/27 08:12:36",
       "away": "2026/11/27 08:53:59",
       "returned": "2026/11/27 08:55:59",
@@ -24702,7 +24672,7 @@
       "strike": 730.0,
       "type": "put",
       "expiry": "12/14/2026",
-      "status": "Current Prestige",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/30 12:12:07",
       "last": "2026/11/30 12:12:07",
@@ -24717,9 +24687,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 12:12:07",
       "away": "2026/11/30 12:22:59",
       "returned": "2026/11/30 12:29:59",
@@ -24730,7 +24697,7 @@
       "strike": 730.0,
       "type": "put",
       "expiry": "12/04/2026",
-      "status": "Current Prestige",
+      "status": "Watching",
       "alerts": 1,
       "first": "2026/11/30 12:01:30",
       "last": "2026/11/30 12:01:30",
@@ -24745,9 +24712,6 @@
         }
       ],
       "classification_version": "otm-sequence-v2",
-      "retired_at": "2026/11/30 14:10:59",
-      "retired_spot": 697.8058,
-      "retired_reason": "Observed in the money after verified OTM comeback",
       "initial_near_at": "2026/11/30 12:01:30",
       "away": "2026/11/30 12:22:59",
       "returned": "2026/11/30 12:29:59",
@@ -24755,7 +24719,7 @@
     }
   ],
   "source_timezone": "America/Los_Angeles",
-  "checked_at": "2026-12-01T10:24:47.697871+00:00",
+  "checked_at": "2026-12-01T10:29:18.836938+00:00",
   "price_observations": [
     {
       "time": "2026/09/24 08:47:27",
@@ -102162,11 +102126,6 @@
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
-      "time": "2026/11/30 14:10:59",
-      "spot": 697.8058,
-      "source": "Yahoo SPY completed 1-minute close including extended hours"
-    },
-    {
       "time": "2026/11/30 14:11:59",
       "spot": 733.02,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
@@ -102174,11 +102133,6 @@
     {
       "time": "2026/11/30 14:12:59",
       "spot": 733.05,
-      "source": "Yahoo SPY completed 1-minute close including extended hours"
-    },
-    {
-      "time": "2026/11/30 14:14:59",
-      "spot": 684.8166,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -103015,10 +102969,20 @@
       "time": "2026/11/09 13:51:59",
       "spot": 723.4619,
       "reason": "Uncorroborated isolated zero-volume close 723.4619; adjacent minute closes 753.22 and 753.17. Excluded from outcomes pending independent corroboration."
+    },
+    {
+      "time": "2026/11/30 14:10:59",
+      "spot": 697.8058,
+      "reason": "Isolated after-hours minute close. Surrounding minute closes of 733.1792 and 733.02 do not corroborate 697.8058. Excluded from outcomes pending independent corroboration."
+    },
+    {
+      "time": "2026/11/30 14:14:59",
+      "spot": 684.8166,
+      "reason": "Isolated after-hours minute close. Surrounding minute closes of 733.05 and 733.17 do not corroborate 684.8166. Excluded from outcomes pending independent corroboration."
     }
   ],
   "publication_mode": "approved_signals",
   "public_price_evidence_note": "Retained price observations supporting qualification timestamps, first observed crossings, expiration checks, and the latest board price. Full collection history remains private.",
-  "publication_revision": 11,
-  "published_at": "2026-12-01T10:24:47.697871+00:00"
+  "publication_revision": 12,
+  "published_at": "2026-12-01T10:29:18.836938+00:00"
 }
