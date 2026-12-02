@@ -1,6 +1,6 @@
 {
   "research_as_of": "2026-11-13",
-  "flow_imported_at": "2026-12-01T10:24:45.128731+00:00",
+  "flow_imported_at": "2026-12-02T15:39:19.097435+00:00",
   "events_checked_at": "2026-11-13T16:21:49.004860+00:00",
   "events": [
     {
@@ -1216,144 +1216,183 @@
   ],
   "flow_scope": "Latest authenticated capture merged with available local history; summary-only publication. Raw flow is excluded except Whispers candidates.",
   "scan_coverage": {
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "filters": [
       {
         "filter": "orange",
         "rows": 250,
-        "accepted": 243,
-        "excluded": 7,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 13:04:11",
-        "oldest": "2026-11-24 09:39:39",
-        "complete_session": false
+        "accepted": 238,
+        "excluded": 12,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 07:28:59",
+        "oldest": "2026-11-27 08:51:31",
+        "complete_session": false,
+        "dec02_rows": 14
       },
       {
         "filter": "meme",
         "rows": 250,
-        "accepted": 244,
-        "excluded": 6,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 13:03:52",
-        "oldest": "2026-11-25 07:21:55",
-        "complete_session": false
+        "accepted": 239,
+        "excluded": 11,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 07:27:11",
+        "oldest": "2026-11-30 06:39:28",
+        "complete_session": false,
+        "dec02_rows": 16
       },
       {
         "filter": "news",
-        "rows": 79,
-        "accepted": 79,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 12:31:09",
-        "oldest": "2026-10-01 07:23:40",
-        "complete_session": false
+        "rows": 75,
+        "accepted": 75,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-01 11:56:24",
+        "oldest": "2026-10-05 07:14:29",
+        "complete_session": false,
+        "dec02_rows": 0,
+        "excluded": 0
       },
       {
         "filter": "nautilus",
-        "rows": 127,
-        "accepted": 126,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 12:31:56",
+        "rows": 132,
+        "accepted": 131,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 07:30:08",
         "oldest": "2026-11-16 07:11:41",
-        "complete_session": false
+        "complete_session": false,
+        "dec02_rows": 3,
+        "excluded": 1
       },
       {
         "filter": "farcry",
         "rows": 250,
-        "accepted": 250,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 12:48:00",
-        "oldest": "2026-11-20 06:32:14",
-        "complete_session": false
+        "accepted": 247,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 07:37:50",
+        "oldest": "2026-11-23 09:17:14",
+        "complete_session": false,
+        "dec02_rows": 13,
+        "excluded": 3
       },
       {
         "filter": "psu",
         "rows": 250,
-        "accepted": 248,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 12:50:12",
-        "oldest": "2026-11-24 08:20:42",
-        "complete_session": false
+        "accepted": 247,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 07:35:03",
+        "oldest": "2026-11-24 11:01:39",
+        "complete_session": false,
+        "dec02_rows": 10,
+        "excluded": 3
       },
       {
         "filter": "wf",
         "rows": 250,
-        "accepted": 250,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 12:59:46",
-        "oldest": "2026-11-27 08:22:44",
-        "complete_session": false
+        "accepted": 249,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 07:36:21",
+        "oldest": "2026-11-30 12:52:38",
+        "complete_session": false,
+        "dec02_rows": 29,
+        "excluded": 1
       },
       {
         "filter": "bat",
         "rows": 250,
-        "accepted": 250,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 12:31:56",
-        "oldest": "2026-11-19 07:46:44",
-        "complete_session": false
+        "accepted": 248,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 07:08:34",
+        "oldest": "2026-11-20 07:34:59",
+        "complete_session": false,
+        "dec02_rows": 2,
+        "excluded": 2
       },
       {
         "filter": "freelance",
-        "rows": 210,
-        "accepted": 210,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 11:02:19",
-        "oldest": "2026-11-16 07:32:44",
-        "complete_session": false
+        "rows": 250,
+        "accepted": 250,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 07:30:08",
+        "oldest": "2026-11-19 07:31:02",
+        "complete_session": false,
+        "dec02_rows": 4,
+        "excluded": 0
       },
       {
         "filter": "Founder NAUTILUS",
-        "rows": 19,
-        "accepted": 19,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 12:11:46",
+        "rows": 18,
+        "accepted": 18,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-01 07:19:25",
         "oldest": "2026-11-16 07:11:41",
-        "complete_session": false
+        "complete_session": false,
+        "dec02_rows": 0,
+        "excluded": 0
       },
       {
         "filter": "Founder FARCRY ULTRA",
-        "rows": 15,
-        "accepted": 15,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 08:24:00",
+        "rows": 19,
+        "accepted": 19,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 07:18:17",
         "oldest": "2026-11-16 07:48:46",
-        "complete_session": false
+        "complete_session": false,
+        "dec02_rows": 2,
+        "excluded": 0
       },
       {
         "filter": "Founder PSU",
-        "rows": 32,
-        "accepted": 32,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 07:35:42",
+        "rows": 34,
+        "accepted": 34,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 06:44:03",
         "oldest": "2026-11-16 07:11:41",
-        "complete_session": false
+        "complete_session": false,
+        "dec02_rows": 1,
+        "excluded": 0
       },
       {
         "filter": "Founder WF PSU",
-        "rows": 244,
-        "accepted": 244,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 12:11:46",
+        "rows": 240,
+        "accepted": 240,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 06:32:53",
         "oldest": "2026-11-16 06:37:57",
-        "complete_session": false
+        "complete_session": false,
+        "dec02_rows": 1,
+        "excluded": 0
       },
       {
         "filter": "Founder BAT",
-        "rows": 39,
-        "accepted": 39,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-25 08:14:21",
-        "oldest": "2026-11-16 07:11:41",
-        "complete_session": false
+        "rows": 65,
+        "accepted": 65,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-01 09:28:34",
+        "oldest": "2026-11-16 10:18:18",
+        "complete_session": false,
+        "dec02_rows": 0,
+        "excluded": 0
       },
       {
         "filter": "Founder Freelance Ultra",
-        "rows": 20,
-        "accepted": 20,
-        "captured_at": "2026-12-01T10:24:45.128731+00:00",
-        "newest": "2026-11-30 07:35:42",
+        "rows": 65,
+        "accepted": 65,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-01 10:47:55",
         "oldest": "2026-11-19 06:35:28",
-        "complete_session": false
+        "complete_session": false,
+        "dec02_rows": 0,
+        "excluded": 0
+      },
+      {
+        "filter": "magic",
+        "rows": 235,
+        "accepted": 235,
+        "captured_at": "2026-12-02T15:39:19.097435+00:00",
+        "newest": "2026-12-02 07:37:06",
+        "oldest": "2026-10-05 07:18:56",
+        "complete_session": false,
+        "dec02_rows": 76,
+        "excluded": 0
       }
     ],
     "method": "Exact CSV export and rendered alert capture"
@@ -3079,6 +3118,189 @@
         }
       ],
       "complete_session": false
+    },
+    {
+      "date": "2026-12-02",
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "filters": [
+        {
+          "filter": "orange",
+          "rows": 250,
+          "accepted": 238,
+          "excluded": 12,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:28:59",
+          "oldest": "2026-11-27 08:51:31",
+          "complete_session": false,
+          "dec02_rows": 14
+        },
+        {
+          "filter": "meme",
+          "rows": 250,
+          "accepted": 239,
+          "excluded": 11,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:27:11",
+          "oldest": "2026-11-30 06:39:28",
+          "complete_session": false,
+          "dec02_rows": 16
+        },
+        {
+          "filter": "news",
+          "rows": 75,
+          "accepted": 75,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-01 11:56:24",
+          "oldest": "2026-10-05 07:14:29",
+          "complete_session": false,
+          "dec02_rows": 0,
+          "excluded": 0
+        },
+        {
+          "filter": "nautilus",
+          "rows": 132,
+          "accepted": 131,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:30:08",
+          "oldest": "2026-11-16 07:11:41",
+          "complete_session": false,
+          "dec02_rows": 3,
+          "excluded": 1
+        },
+        {
+          "filter": "farcry",
+          "rows": 250,
+          "accepted": 247,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:37:50",
+          "oldest": "2026-11-23 09:17:14",
+          "complete_session": false,
+          "dec02_rows": 13,
+          "excluded": 3
+        },
+        {
+          "filter": "psu",
+          "rows": 250,
+          "accepted": 247,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:35:03",
+          "oldest": "2026-11-24 11:01:39",
+          "complete_session": false,
+          "dec02_rows": 10,
+          "excluded": 3
+        },
+        {
+          "filter": "wf",
+          "rows": 250,
+          "accepted": 249,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:36:21",
+          "oldest": "2026-11-30 12:52:38",
+          "complete_session": false,
+          "dec02_rows": 29,
+          "excluded": 1
+        },
+        {
+          "filter": "bat",
+          "rows": 250,
+          "accepted": 248,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:08:34",
+          "oldest": "2026-11-20 07:34:59",
+          "complete_session": false,
+          "dec02_rows": 2,
+          "excluded": 2
+        },
+        {
+          "filter": "freelance",
+          "rows": 250,
+          "accepted": 250,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:30:08",
+          "oldest": "2026-11-19 07:31:02",
+          "complete_session": false,
+          "dec02_rows": 4,
+          "excluded": 0
+        },
+        {
+          "filter": "Founder NAUTILUS",
+          "rows": 18,
+          "accepted": 18,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-01 07:19:25",
+          "oldest": "2026-11-16 07:11:41",
+          "complete_session": false,
+          "dec02_rows": 0,
+          "excluded": 0
+        },
+        {
+          "filter": "Founder FARCRY ULTRA",
+          "rows": 19,
+          "accepted": 19,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:18:17",
+          "oldest": "2026-11-16 07:48:46",
+          "complete_session": false,
+          "dec02_rows": 2,
+          "excluded": 0
+        },
+        {
+          "filter": "Founder PSU",
+          "rows": 34,
+          "accepted": 34,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 06:44:03",
+          "oldest": "2026-11-16 07:11:41",
+          "complete_session": false,
+          "dec02_rows": 1,
+          "excluded": 0
+        },
+        {
+          "filter": "Founder WF PSU",
+          "rows": 240,
+          "accepted": 240,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 06:32:53",
+          "oldest": "2026-11-16 06:37:57",
+          "complete_session": false,
+          "dec02_rows": 1,
+          "excluded": 0
+        },
+        {
+          "filter": "Founder BAT",
+          "rows": 65,
+          "accepted": 65,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-01 09:28:34",
+          "oldest": "2026-11-16 10:18:18",
+          "complete_session": false,
+          "dec02_rows": 0,
+          "excluded": 0
+        },
+        {
+          "filter": "Founder Freelance Ultra",
+          "rows": 65,
+          "accepted": 65,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-01 10:47:55",
+          "oldest": "2026-11-19 06:35:28",
+          "complete_session": false,
+          "dec02_rows": 0,
+          "excluded": 0
+        },
+        {
+          "filter": "magic",
+          "rows": 235,
+          "accepted": 235,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:37:06",
+          "oldest": "2026-10-05 07:18:56",
+          "complete_session": false,
+          "dec02_rows": 76,
+          "excluded": 0
+        }
+      ],
+      "complete_session": false
     }
   ],
   "publication_mode": "dashboard_summaries",
@@ -3114,22 +3336,22 @@
         "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
       },
       "flow_summary": {
+        "observations": 104,
+        "calls": 52,
+        "puts": 52,
+        "call_premium": 14512475.0,
+        "put_premium": 12169310.0
+      },
+      "contracts": 75,
+      "days_until": -1,
+      "direction": "Mixed",
+      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
+      "previous_capture_flow_summary": {
         "observations": 95,
         "calls": 47,
         "puts": 48,
         "call_premium": 12997100.0,
         "put_premium": 10797247.0
-      },
-      "contracts": 67,
-      "days_until": 1,
-      "direction": "Mixed",
-      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
-      "previous_capture_flow_summary": {
-        "observations": 92,
-        "calls": 45,
-        "puts": 47,
-        "call_premium": 12850230.0,
-        "put_premium": 10767416.0
       }
     },
     {
@@ -3163,22 +3385,22 @@
         "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
       },
       "flow_summary": {
+        "observations": 120,
+        "calls": 55,
+        "puts": 65,
+        "call_premium": 15087970.0,
+        "put_premium": 15372246.0
+      },
+      "contracts": 89,
+      "days_until": 1,
+      "direction": "Mixed",
+      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
+      "previous_capture_flow_summary": {
         "observations": 111,
         "calls": 50,
         "puts": 61,
         "call_premium": 13572595.0,
         "put_premium": 14000183.0
-      },
-      "contracts": 81,
-      "days_until": 3,
-      "direction": "Mixed",
-      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
-      "previous_capture_flow_summary": {
-        "observations": 108,
-        "calls": 48,
-        "puts": 60,
-        "call_premium": 13425725.0,
-        "put_premium": 13970352.0
       }
     },
     {
@@ -3212,21 +3434,21 @@
         "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
       },
       "flow_summary": {
+        "observations": 81,
+        "calls": 41,
+        "puts": 40,
+        "call_premium": 13312702.0,
+        "put_premium": 7274396.0
+      },
+      "contracts": 55,
+      "days_until": 4,
+      "direction": "Mixed",
+      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
+      "previous_capture_flow_summary": {
         "observations": 77,
         "calls": 39,
         "puts": 38,
         "call_premium": 12155712.0,
-        "put_premium": 6390251.0
-      },
-      "contracts": 52,
-      "days_until": 6,
-      "direction": "Mixed",
-      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
-      "previous_capture_flow_summary": {
-        "observations": 76,
-        "calls": 38,
-        "puts": 38,
-        "call_premium": 12039712.0,
         "put_premium": 6390251.0
       }
     },
@@ -3244,21 +3466,21 @@
       "earnings_related": false,
       "verified_on": "2026-10-21",
       "flow_summary": {
+        "observations": 11,
+        "calls": 6,
+        "puts": 5,
+        "call_premium": 845040.0,
+        "put_premium": 1024262.0
+      },
+      "contracts": 7,
+      "days_until": 5,
+      "direction": "Mixed",
+      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
+      "previous_capture_flow_summary": {
         "observations": 7,
         "calls": 2,
         "puts": 5,
         "call_premium": 357300.0,
-        "put_premium": 1024262.0
-      },
-      "contracts": 6,
-      "days_until": 7,
-      "direction": "Mixed",
-      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
-      "previous_capture_flow_summary": {
-        "observations": 6,
-        "calls": 1,
-        "puts": 5,
-        "call_premium": 323000,
         "put_premium": 1024262.0
       }
     },
@@ -3293,22 +3515,22 @@
         "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
       },
       "flow_summary": {
+        "observations": 98,
+        "calls": 47,
+        "puts": 51,
+        "call_premium": 13610490.0,
+        "put_premium": 12138620.0
+      },
+      "contracts": 69,
+      "days_until": 6,
+      "direction": "Mixed",
+      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
+      "previous_capture_flow_summary": {
         "observations": 92,
         "calls": 45,
         "puts": 47,
         "call_premium": 12453500.0,
         "put_premium": 10766557.0
-      },
-      "contracts": 64,
-      "days_until": 8,
-      "direction": "Mixed",
-      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
-      "previous_capture_flow_summary": {
-        "observations": 89,
-        "calls": 43,
-        "puts": 46,
-        "call_premium": 12306630.0,
-        "put_premium": 10736726.0
       }
     },
     {
@@ -3332,22 +3554,22 @@
         }
       ],
       "flow_summary": {
+        "observations": 66,
+        "calls": 28,
+        "puts": 38,
+        "call_premium": 6373603.0,
+        "put_premium": 4874170.0
+      },
+      "contracts": 42,
+      "days_until": 8,
+      "direction": "Mixed",
+      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
+      "previous_capture_flow_summary": {
         "observations": 63,
         "calls": 26,
         "puts": 37,
         "call_premium": 6236878.0,
         "put_premium": 4788670.0
-      },
-      "contracts": 40,
-      "days_until": 10,
-      "direction": "Mixed",
-      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
-      "previous_capture_flow_summary": {
-        "observations": 59,
-        "calls": 26,
-        "puts": 33,
-        "call_premium": 6236878.0,
-        "put_premium": 3968545.0
       }
     },
     {
@@ -3371,7 +3593,7 @@
         "put_premium": 1291000
       },
       "contracts": 4,
-      "days_until": 17,
+      "days_until": 15,
       "direction": "Mixed",
       "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
       "previous_capture_flow_summary": {
@@ -3413,14 +3635,14 @@
         "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
       },
       "flow_summary": {
-        "observations": 32,
-        "calls": 29,
+        "observations": 33,
+        "calls": 30,
         "puts": 3,
-        "call_premium": 11397042.0,
+        "call_premium": 11605932.0,
         "put_premium": 888610.0
       },
-      "contracts": 26,
-      "days_until": 37,
+      "contracts": 27,
+      "days_until": 35,
       "direction": "Mixed",
       "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
       "previous_capture_flow_summary": {
@@ -3462,14 +3684,14 @@
         "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
       },
       "flow_summary": {
-        "observations": 27,
-        "calls": 24,
+        "observations": 28,
+        "calls": 25,
         "puts": 3,
-        "call_premium": 8555264.0,
+        "call_premium": 8764154.0,
         "put_premium": 888610.0
       },
-      "contracts": 23,
-      "days_until": 70,
+      "contracts": 24,
+      "days_until": 68,
       "direction": "Mixed",
       "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
       "previous_capture_flow_summary": {
@@ -3482,15 +3704,15 @@
     }
   ],
   "flow_counts": {
-    "available_distinct_records": 6001,
-    "latest_capture_distinct_records": 1225,
-    "records": 6001,
-    "companies": 782
+    "available_distinct_records": 6513,
+    "latest_capture_distinct_records": 1199,
+    "records": 6513,
+    "companies": 800
   },
   "news_finder_capture": {
-    "checked_at": "2026-12-01T10:24:45.128731+00:00",
-    "observations": 79,
-    "latest_alert": "2026/11/30 12:31:09",
+    "checked_at": "2026-12-02T15:39:19.097435+00:00",
+    "observations": 75,
+    "latest_alert": "2026/12/01 11:56:24",
     "coverage": "Authenticated configured alert window; source summaries only; not added to individual-flow totals."
   },
   "checked_at": "2026-11-23T16:36:31.229907+00:00",

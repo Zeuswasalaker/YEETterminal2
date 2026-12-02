@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-30",
-  "captured_at": "2026-12-01T10:24:45.128731+00:00",
+  "as_of": "2026-12-02",
+  "captured_at": "2026-12-02T15:39:19.097435+00:00",
   "min_dte": 7,
   "qualified": [
     {
@@ -152,7 +152,7 @@
         }
       ],
       "events": [],
-      "marketcap": 1645934486.0,
+      "marketcap": 2066122852.0,
       "status": "Qualified"
     },
     {
@@ -367,7 +367,7 @@
         }
       ],
       "events": [],
-      "marketcap": 5256267452.0,
+      "marketcap": 5267215728.0,
       "status": "Qualified"
     },
     {
@@ -900,9 +900,317 @@
       "events": [],
       "marketcap": 4041906319.0,
       "status": "Qualified"
+    },
+    {
+      "ticker": "PCVX",
+      "orders": [
+        {
+          "date": "2026-10-21",
+          "time": "09:18:54",
+          "underlying_symbol": "PCVX",
+          "strike": 70,
+          "type": "C",
+          "expiry": "2027-01-15",
+          "side": "ASK",
+          "premium": 149000,
+          "size": 381,
+          "filters": "WF PSU",
+          "record_id": "e540b6410cec93e08cd36666eed00a4323a6cc9de62af90fd81b97cc515a355d",
+          "is_agg": true,
+          "volume": 485,
+          "open_interest": 96
+        },
+        {
+          "date": "2026-10-21",
+          "time": "11:02:19",
+          "underlying_symbol": "PCVX",
+          "strike": 70,
+          "type": "C",
+          "expiry": "2027-01-15",
+          "side": "ASK",
+          "premium": 96000,
+          "size": 234,
+          "filters": "WF PSU",
+          "record_id": "169329f0ecb2773e74b3baa0abda1c6b786ff75d1de4f94bec4d65c095fd5a1f",
+          "is_agg": true,
+          "volume": 767,
+          "open_interest": 96
+        },
+        {
+          "date": "2026-10-21",
+          "time": "11:57:35",
+          "underlying_symbol": "PCVX",
+          "strike": 70,
+          "type": "C",
+          "expiry": "2027-01-15",
+          "side": "ASK",
+          "premium": 96000,
+          "size": 234,
+          "filters": "WF PSU",
+          "record_id": "b7364cd7819d14d20c4750e8af0949779fee771d4b72c70fc95ed5d74424ccbe",
+          "is_agg": true,
+          "volume": 1014,
+          "open_interest": 96
+        }
+      ],
+      "events": [],
+      "marketcap": 7914999050.0,
+      "status": "Qualified"
     }
   ],
   "pending": [
+    {
+      "ticker": "NVT",
+      "orders": [
+        {
+          "date": "2026-11-04",
+          "time": "08:29:11",
+          "timezone": "America/Los_Angeles",
+          "option_chain_id": "NVT270115P00087500",
+          "side": "ASK",
+          "size": 128,
+          "premium": 41000,
+          "record_id": "uw-af805348917de0cce635b793cd82b13c942cb15a86d39a4f5f75f5035d190f1b",
+          "underlying_symbol": "NVT",
+          "expiry": "2027-01-15",
+          "strike": 87.5,
+          "type": "P",
+          "filters": "WF PSU",
+          "source_file": "Authenticated Unusual Whales rendered November 4 capture",
+          "open_interest": 4,
+          "volume": 141,
+          "is_agg": true,
+          "report_flags": "AGG*",
+          "premium_is_rounded": true,
+          "premium_display": "$41K"
+        },
+        {
+          "underlying_symbol": "NVT",
+          "option_chain_id": "NVT270219P00080000",
+          "type": "P",
+          "expiry": "2027-02-19",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-05",
+          "date": "2026-11-19",
+          "time": "09:52:56",
+          "filters": "BAT, FARCRY ULTRA",
+          "is_agg": false,
+          "strike": 80.0,
+          "size": 189.0,
+          "premium": 58590.0,
+          "volume": 189.0,
+          "open_interest": 125.0,
+          "record_id": "uw-exact-48ae849d38515a8265c72b190c818e1e35a120fd76e98e17b4fe13ac5a4c89e7"
+        },
+        {
+          "underlying_symbol": "NVT",
+          "option_chain_id": "NVT280121P00110000",
+          "type": "P",
+          "expiry": "2028-01-21",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-05",
+          "date": "2026-12-01",
+          "time": "12:43:14",
+          "filters": "PSU",
+          "is_agg": false,
+          "strike": 110.0,
+          "size": 28.0,
+          "premium": 58800.0,
+          "volume": 28.0,
+          "open_interest": 0.0,
+          "record_id": "uw-exact-d76e259a09e3ea30b85e94bfefbb355381a127c241b201f93a37e77acaefe8a9"
+        }
+      ],
+      "events": [],
+      "marketcap": 19167145897.0,
+      "status": "Verification pending"
+    },
+    {
+      "ticker": "QNT",
+      "orders": [
+        {
+          "underlying_symbol": "QNT",
+          "option_chain_id": "QNT261218C00030000",
+          "type": "C",
+          "expiry": "2026-12-18",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-04",
+          "date": "2026-11-20",
+          "time": "09:11:02",
+          "filters": "WF PSU",
+          "is_agg": false,
+          "strike": 30.0,
+          "size": 312.0,
+          "premium": 76440.00000000001,
+          "volume": 389.0,
+          "open_interest": 92.0,
+          "record_id": "uw-exact-a8a4d39ed222e4d7a51e756a42331de8736b4704bacca6bc8748e81555db714c"
+        },
+        {
+          "underlying_symbol": "QNT",
+          "option_chain_id": "QNT270716C00035000",
+          "type": "C",
+          "expiry": "2027-07-16",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-04",
+          "date": "2026-11-24",
+          "time": "08:47:24",
+          "filters": "FARCRY ULTRA, PSU",
+          "is_agg": false,
+          "strike": 35.0,
+          "size": 85.0,
+          "premium": 55419.99999999999,
+          "volume": 90.0,
+          "open_interest": 1.0,
+          "record_id": "uw-exact-fc1c254f8acdd9fc685d53d8c12443f08caac06d28e581a113b012f1171fe4f6"
+        },
+        {
+          "underlying_symbol": "QNT",
+          "option_chain_id": "QNT270115C00055000",
+          "type": "C",
+          "expiry": "2027-01-15",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-04",
+          "date": "2026-12-01",
+          "time": "11:54:05",
+          "filters": "BAT, WF PSU",
+          "is_agg": true,
+          "strike": 55.0,
+          "size": 1307.0,
+          "premium": 150305.0,
+          "volume": 1374.0,
+          "open_interest": 529.0,
+          "record_id": "uw-exact-214c6247bbfe4ac6c833772b12c205fd57c2e955ac291acc467a606c61c48488"
+        }
+      ],
+      "events": [],
+      "marketcap": 1786234096.0,
+      "status": "Verification pending"
+    },
+    {
+      "ticker": "FLUT",
+      "orders": [
+        {
+          "underlying_symbol": "FLUT",
+          "option_chain_id": "FLUT270319P00060000",
+          "type": "P",
+          "expiry": "2027-03-19",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-25",
+          "date": "2026-11-18",
+          "time": "11:56:46",
+          "filters": "FARCRY ULTRA, PSU",
+          "is_agg": false,
+          "strike": 60.0,
+          "size": 241.0,
+          "premium": 74710.0,
+          "volume": 252.0,
+          "open_interest": 8.0,
+          "record_id": "uw-exact-bcc8dc4f6222a6576d49a171810696153fbab6e240890b9a7558bc778cbff7f3"
+        },
+        {
+          "underlying_symbol": "FLUT",
+          "option_chain_id": "FLUT290119P00045000",
+          "type": "P",
+          "expiry": "2029-01-19",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-25",
+          "date": "2026-12-01",
+          "time": "08:59:36",
+          "filters": "PSU",
+          "is_agg": true,
+          "strike": 45.0,
+          "size": 229.0,
+          "premium": 141980.0,
+          "volume": 231.0,
+          "open_interest": 3.0,
+          "record_id": "uw-exact-96f445e559e6ffea0755cd9a8785238a3b6b7e95f8e71026022f22c520c8f176"
+        },
+        {
+          "underlying_symbol": "FLUT",
+          "option_chain_id": "FLUT290119P00040000",
+          "type": "P",
+          "expiry": "2029-01-19",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-25",
+          "date": "2026-12-01",
+          "time": "09:01:49",
+          "filters": "PSU",
+          "is_agg": true,
+          "strike": 40.0,
+          "size": 250.0,
+          "premium": 117500.0,
+          "volume": 252.0,
+          "open_interest": 23.0,
+          "record_id": "uw-exact-a476c4b0dc1107239910b59b17a69cc16a66328f760807cf00ca42df1f6e2814"
+        }
+      ],
+      "events": [],
+      "marketcap": 11901486720.0,
+      "status": "Verification pending"
+    },
+    {
+      "ticker": "CRTO",
+      "orders": [
+        {
+          "underlying_symbol": "CRTO",
+          "option_chain_id": "CRTO261218C00022500",
+          "type": "C",
+          "expiry": "2026-12-18",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-10",
+          "date": "2026-11-24",
+          "time": "12:19:01",
+          "filters": "NAUTILUS, PSU, WF PSU",
+          "is_agg": false,
+          "strike": 22.5,
+          "size": 1402.0,
+          "premium": 89728.0,
+          "volume": 2442.0,
+          "open_interest": 44.0,
+          "record_id": "uw-exact-7b9f9facbb89765d3683065583e5e662a74d313d7e351d4360f3bea1d473b8e4"
+        },
+        {
+          "underlying_symbol": "CRTO",
+          "option_chain_id": "CRTO261218C00022500",
+          "type": "C",
+          "expiry": "2026-12-18",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-10",
+          "date": "2026-11-24",
+          "time": "12:19:01",
+          "filters": "NAUTILUS, PSU",
+          "is_agg": false,
+          "strike": 22.5,
+          "size": 1400.0,
+          "premium": 89600.0,
+          "volume": 2442.0,
+          "open_interest": 44.0,
+          "record_id": "uw-exact-0b9b87fc0db486cc6784b42e8c604e27a8900e2af08e8578867145abfddd021a"
+        },
+        {
+          "underlying_symbol": "CRTO",
+          "option_chain_id": "CRTO270716C00027500",
+          "type": "C",
+          "expiry": "2027-07-16",
+          "side": "ASK",
+          "next_earnings_date": "2027-02-10",
+          "date": "2026-11-30",
+          "time": "10:22:16",
+          "filters": "FARCRY ULTRA, PSU",
+          "is_agg": true,
+          "strike": 27.5,
+          "size": 585.0,
+          "premium": 73125.0,
+          "volume": 632.0,
+          "open_interest": 0.0,
+          "record_id": "uw-exact-2afe52b48b22c01befd8926ed2d476ea6557cbb34893792b772327fe692e660c"
+        }
+      ],
+      "events": [],
+      "marketcap": 1029073919.0,
+      "status": "Verification pending"
+    },
     {
       "ticker": "ARQQ",
       "orders": [
@@ -1132,7 +1440,7 @@
         }
       ],
       "events": [],
-      "marketcap": 10045565932.0,
+      "marketcap": 10656208206.0,
       "status": "Verification pending"
     },
     {
@@ -1380,7 +1688,7 @@
         }
       ],
       "events": [],
-      "marketcap": 7820785396.0,
+      "marketcap": 8045803158.0,
       "status": "Verification pending"
     },
     {
@@ -1596,62 +1904,6 @@
           "is_agg": false,
           "volume": 1691,
           "open_interest": 1
-        }
-      ],
-      "events": [],
-      "marketcap": null,
-      "status": "Verification pending"
-    },
-    {
-      "ticker": "PCVX",
-      "orders": [
-        {
-          "date": "2026-10-21",
-          "time": "09:18:54",
-          "underlying_symbol": "PCVX",
-          "strike": 70,
-          "type": "C",
-          "expiry": "2027-01-15",
-          "side": "ASK",
-          "premium": 149000,
-          "size": 381,
-          "filters": "WF PSU",
-          "record_id": "e540b6410cec93e08cd36666eed00a4323a6cc9de62af90fd81b97cc515a355d",
-          "is_agg": true,
-          "volume": 485,
-          "open_interest": 96
-        },
-        {
-          "date": "2026-10-21",
-          "time": "11:02:19",
-          "underlying_symbol": "PCVX",
-          "strike": 70,
-          "type": "C",
-          "expiry": "2027-01-15",
-          "side": "ASK",
-          "premium": 96000,
-          "size": 234,
-          "filters": "WF PSU",
-          "record_id": "169329f0ecb2773e74b3baa0abda1c6b786ff75d1de4f94bec4d65c095fd5a1f",
-          "is_agg": true,
-          "volume": 767,
-          "open_interest": 96
-        },
-        {
-          "date": "2026-10-21",
-          "time": "11:57:35",
-          "underlying_symbol": "PCVX",
-          "strike": 70,
-          "type": "C",
-          "expiry": "2027-01-15",
-          "side": "ASK",
-          "premium": 96000,
-          "size": 234,
-          "filters": "WF PSU",
-          "record_id": "b7364cd7819d14d20c4750e8af0949779fee771d4b72c70fc95ed5d74424ccbe",
-          "is_agg": true,
-          "volume": 1014,
-          "open_interest": 96
         }
       ],
       "events": [],

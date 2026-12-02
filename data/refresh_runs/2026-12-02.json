@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-02",
+  "checked_at": "2026-12-02T15:39:22.099730+00:00",
+  "captured_at": "2026-12-02T15:39:22.099730+00:00",
+  "filters": [
+    {
+      "filter": "orange",
+      "rows": 250,
+      "accepted": 238,
+      "excluded": 12,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:28:59",
+      "oldest": "2026-11-27 08:51:31",
+      "complete_session": false,
+      "dec02_rows": 14
+    },
+    {
+      "filter": "meme",
+      "rows": 250,
+      "accepted": 239,
+      "excluded": 11,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:27:11",
+      "oldest": "2026-11-30 06:39:28",
+      "complete_session": false,
+      "dec02_rows": 16
+    },
+    {
+      "filter": "news",
+      "rows": 75,
+      "accepted": 75,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-01 11:56:24",
+      "oldest": "2026-10-05 07:14:29",
+      "complete_session": false,
+      "dec02_rows": 0,
+      "excluded": 0
+    },
+    {
+      "filter": "nautilus",
+      "rows": 132,
+      "accepted": 131,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:30:08",
+      "oldest": "2026-11-16 07:11:41",
+      "complete_session": false,
+      "dec02_rows": 3,
+      "excluded": 1
+    },
+    {
+      "filter": "farcry",
+      "rows": 250,
+      "accepted": 247,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:37:50",
+      "oldest": "2026-11-23 09:17:14",
+      "complete_session": false,
+      "dec02_rows": 13,
+      "excluded": 3
+    },
+    {
+      "filter": "psu",
+      "rows": 250,
+      "accepted": 247,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:35:03",
+      "oldest": "2026-11-24 11:01:39",
+      "complete_session": false,
+      "dec02_rows": 10,
+      "excluded": 3
+    },
+    {
+      "filter": "wf",
+      "rows": 250,
+      "accepted": 249,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:36:21",
+      "oldest": "2026-11-30 12:52:38",
+      "complete_session": false,
+      "dec02_rows": 29,
+      "excluded": 1
+    },
+    {
+      "filter": "bat",
+      "rows": 250,
+      "accepted": 248,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:08:34",
+      "oldest": "2026-11-20 07:34:59",
+      "complete_session": false,
+      "dec02_rows": 2,
+      "excluded": 2
+    },
+    {
+      "filter": "freelance",
+      "rows": 250,
+      "accepted": 250,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:30:08",
+      "oldest": "2026-11-19 07:31:02",
+      "complete_session": false,
+      "dec02_rows": 4,
+      "excluded": 0
+    },
+    {
+      "filter": "Founder NAUTILUS",
+      "rows": 18,
+      "accepted": 18,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-01 07:19:25",
+      "oldest": "2026-11-16 07:11:41",
+      "complete_session": false,
+      "dec02_rows": 0,
+      "excluded": 0
+    },
+    {
+      "filter": "Founder FARCRY ULTRA",
+      "rows": 19,
+      "accepted": 19,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:18:17",
+      "oldest": "2026-11-16 07:48:46",
+      "complete_session": false,
+      "dec02_rows": 2,
+      "excluded": 0
+    },
+    {
+      "filter": "Founder PSU",
+      "rows": 34,
+      "accepted": 34,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 06:44:03",
+      "oldest": "2026-11-16 07:11:41",
+      "complete_session": false,
+      "dec02_rows": 1,
+      "excluded": 0
+    },
+    {
+      "filter": "Founder WF PSU",
+      "rows": 240,
+      "accepted": 240,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 06:32:53",
+      "oldest": "2026-11-16 06:37:57",
+      "complete_session": false,
+      "dec02_rows": 1,
+      "excluded": 0
+    },
+    {
+      "filter": "Founder BAT",
+      "rows": 65,
+      "accepted": 65,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-01 09:28:34",
+      "oldest": "2026-11-16 10:18:18",
+      "complete_session": false,
+      "dec02_rows": 0,
+      "excluded": 0
+    },
+    {
+      "filter": "Founder Freelance Ultra",
+      "rows": 65,
+      "accepted": 65,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-01 10:47:55",
+      "oldest": "2026-11-19 06:35:28",
+      "complete_session": false,
+      "dec02_rows": 0,
+      "excluded": 0
+    },
+    {
+      "filter": "magic",
+      "rows": 235,
+      "accepted": 235,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:37:06",
+      "oldest": "2026-10-05 07:18:56",
+      "complete_session": false,
+      "dec02_rows": 76,
+      "excluded": 0
+    }
+  ],
+  "source_checksums": {
+    "orange": "190f8f5f0a61615569f7f8a8ea04b2614cccfba14cca2a5649bb633b4365e5e6",
+    "meme": "242af083d3722c150abb16282def80d6ce46726ef9f2c64eb89fd4db9dc8fada",
+    "news": "eac2c688f6800a10d304222a0f84acfd0851700bcf91cabbc98aacdc144c8bd3",
+    "nautilus": "e646116ce3640979d8a950feaaf491c46fdb640dfd0a7783ae3f84ce8d60d0b4",
+    "farcry": "f56670543722ada31f26ef88f139ad6796f87f3ec5c358d0652ac066962951f7",
+    "psu": "865a666ea79ef2848de4e8f51d01f767115402e605fe8bd20f04710d5f905012",
+    "wf": "acd8bf350cda81bb4bbb88c02220b16864ca716a24740a48e8a79bb4b1357729",
+    "bat": "08d2f74f4eb2a2829ae2f336e23bfa1e57f66b6f3417c04d19d5c9d0ee8f5b48",
+    "freelance": "84f106cc0aa75a15c6f616c54a7a7ba2507f218aa0ba1022ad4395d52ef70812",
+    "Founder NAUTILUS": "5a8164b56eaebb26b1d4b02ca62295ec3bf05d001457f2b8ee4c3b9057d17291",
+    "Founder FARCRY ULTRA": "065572d343653cad5693ca336a48fde1c2b7d61e1c73c3dd839db5e357cfb241",
+    "Founder PSU": "fed59f959e80216e6b601985e07ad051b89fdcb347ec4c9fa89863a00d5cbfff",
+    "Founder WF PSU": "81d7b9a3d7cef1d011c895e2496f565289cca3e81778fcd46d0c4c81845fd5df",
+    "Founder BAT": "0a400a521f1e3796a2a7dff7a1096bbd987eaec1d4403a89619a990430c738e3",
+    "Founder Freelance Ultra": "1448038b01632eda5a3eeebcd38f680fe13fa7f1d7b853c2b30e211d3f75e130",
+    "magic": "6ffe99f4ab2bfc1fa13e2a22519f5adc94e54e794aae7666568baab8a4e76d67"
+  },
+  "unique_flow_records": 1199,
+  "overlapping_flow_appearances_removed": 614
+}

@@ -1,7 +1,7 @@
 {
-  "captured_on": "2026-11-30",
+  "captured_on": "2026-12-02",
   "source_url": "https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&limit=250&min_ask_perc=0.7&min_dte=2&min_premium=10000&ticker_symbol=SMH%2CBABA%2CJD%2CSPY%2CQQQ&vol_greater_oi=true&watchlist_name=Orange%20Swan%20BETA",
-  "coverage": "Nov. 30 combines the saved morning aggregate through 09:11:00 PT and later qualifying alerts. Earlier sessions retain their published aggregates.",
+  "coverage": "Latest authenticated partial alert window. Fully contained captured dates replaced; earlier boundary-date summary preserved. Rounded source premiums; no claim of complete session.",
   "summary": [
     {
       "date": "2026-10-09",
@@ -938,6 +938,70 @@
       "prints": 46,
       "premium": 10337000.0,
       "call_prints": 17
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "BABA",
+      "call_premium": 156000.0,
+      "prints": 3,
+      "premium": 156000.0,
+      "call_prints": 3
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "JD",
+      "call_premium": 13000.0,
+      "prints": 1,
+      "premium": 13000.0,
+      "call_prints": 1
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "QQQ",
+      "call_premium": 17991000.0,
+      "prints": 47,
+      "premium": 22264000.0,
+      "call_prints": 28
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "SMH",
+      "call_premium": 1381000.0,
+      "prints": 18,
+      "premium": 1701000.0,
+      "call_prints": 10
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "SPY",
+      "call_premium": 3366000.0,
+      "prints": 55,
+      "premium": 9874000.0,
+      "call_prints": 30
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "QQQ",
+      "call_premium": 163000.0,
+      "prints": 1,
+      "premium": 163000.0,
+      "call_prints": 1
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "SMH",
+      "call_premium": 1469000.0,
+      "prints": 3,
+      "premium": 1536000.0,
+      "call_prints": 2
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "SPY",
+      "call_premium": 377000.0,
+      "prints": 10,
+      "premium": 2949000.0,
+      "call_prints": 3
     }
   ],
   "capture_history": [
@@ -1078,7 +1142,7 @@
     {
       "captured_on": "2026-10-19",
       "source_time": "2026-10-19 07:01:19",
-      "coverage": "Authenticated Orange Swan first-page capture: 250 displayed rows spanning October 15 11:40:44 through October 19 07:01:43 Pacific; 249 retained after enforcing displayed ask share ≥70% (one 55% row excluded). Latest qualifying alert October 19 07:01:19. Friday October 16 is contained within the captured window; October 15 is partial and October 19 is an early-session snapshot. Rounded display premiums, not exact dollars. Alerts are not necessarily unique trades or whales. Historical October 9–14 aggregates retained from the earlier delayed capture. Missing tickers are unavailable in the captured sample, not zero market activity. This is filtered flow, not a live stream or a historical-baseline score.",
+      "coverage": "Authenticated Orange Swan first-page capture: 250 displayed rows spanning October 15 11:40:44 through October 19 07:01:43 Pacific; 249 retained after enforcing displayed ask share \u226570% (one 55% row excluded). Latest qualifying alert October 19 07:01:19. Friday October 16 is contained within the captured window; October 15 is partial and October 19 is an early-session snapshot. Rounded display premiums, not exact dollars. Alerts are not necessarily unique trades or whales. Historical October 9\u201314 aggregates retained from the earlier delayed capture. Missing tickers are unavailable in the captured sample, not zero market activity. This is filtered flow, not a live stream or a historical-baseline score.",
       "summary": [
         {
           "date": "2026-10-19",
@@ -1109,17 +1173,17 @@
     {
       "captured_on": "2026-10-19",
       "source_time": "2026-10-19 13:00:27",
-      "coverage": "Authenticated Orange Swan first-page capture: 250 displayed rows spanning October 16 09:41:47 through October 19 13:00:27 Pacific; 249 retained after enforcing displayed ask share ≥70%. October 19 has 108 qualifying alerts through the latest displayed close-time alert. This is a capped, filtered sample, not certified complete exchange coverage. Rounded displayed premiums; alerts may overlap and are not unique whales. October 16 and earlier summaries are retained from previous captures; the current partial Friday window was not added to or substituted for the earlier Friday summary. Missing observations do not mean zero market activity. Descriptive flow direction, not a historical-baseline or predictive score."
+      "coverage": "Authenticated Orange Swan first-page capture: 250 displayed rows spanning October 16 09:41:47 through October 19 13:00:27 Pacific; 249 retained after enforcing displayed ask share \u226570%. October 19 has 108 qualifying alerts through the latest displayed close-time alert. This is a capped, filtered sample, not certified complete exchange coverage. Rounded displayed premiums; alerts may overlap and are not unique whales. October 16 and earlier summaries are retained from previous captures; the current partial Friday window was not added to or substituted for the earlier Friday summary. Missing observations do not mean zero market activity. Descriptive flow direction, not a historical-baseline or predictive score."
     },
     {
       "captured_on": "2026-10-20",
       "source_time": "2026-10-20 11:39:13",
-      "coverage": "Authenticated rendered Orange Swan partial-session capture October 20, 06:31:24–11:39:13 Pacific. Distinct alerts, rounded premiums; not unique whales or certified complete market coverage. Earlier sessions retained. BABA and JD have no captured alerts in this window, not zero market activity."
+      "coverage": "Authenticated rendered Orange Swan partial-session capture October 20, 06:31:24\u201311:39:13 Pacific. Distinct alerts, rounded premiums; not unique whales or certified complete market coverage. Earlier sessions retained. BABA and JD have no captured alerts in this window, not zero market activity."
     },
     {
       "captured_on": "2026-10-21",
       "source_time": "2026-10-21 12:04:22",
-      "coverage": "Authenticated rendered Orange Swan partial-session capture October 21, 06:34:13–12:04:22 Pacific. Distinct alerts, rounded premiums; not unique whales or complete market coverage. Earlier sessions retained."
+      "coverage": "Authenticated rendered Orange Swan partial-session capture October 21, 06:34:13\u201312:04:22 Pacific. Distinct alerts, rounded premiums; not unique whales or complete market coverage. Earlier sessions retained."
     },
     {
       "captured_on": "2026-10-22",
@@ -1191,7 +1255,7 @@
     },
     {
       "captured_on": "2026-11-10",
-      "coverage": "November 10 partial session, 04:48:41–08:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
+      "coverage": "November 10 partial session, 04:48:41\u201308:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
       "summary": [
         {
           "date": "2026-11-10",
@@ -1222,7 +1286,7 @@
     {
       "captured_on": "2026-11-10",
       "source_url": "https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&limit=250&min_ask_perc=0.7&min_dte=2&min_premium=10000&ticker_symbol=SMH%2CBABA%2CJD%2CSPY%2CQQQ&vol_greater_oi=true&watchlist_name=Orange%20Swan%20BETA",
-      "coverage": "November 10 partial session, 04:48:41–08:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
+      "coverage": "November 10 partial session, 04:48:41\u201308:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
       "summary": [
         {
           "date": "2026-10-19",
@@ -1738,8 +1802,8 @@
         "2026-10-30": "74 qualifying alerts through 08:14:40 Pacific; prior session reached.",
         "2026-11-04": "Partial November 4 session",
         "2026-11-06": "Partial November 6 session",
-        "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15–09:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
-        "2026-11-10": "November 10 partial session, 04:48:41–08:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
+        "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15\u201309:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
+        "2026-11-10": "November 10 partial session, 04:48:41\u201308:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
         "2026-11-11": "44 captured alerts from 10:22:07 through 13:06:57 PT, partial session",
         "2026-11-12": "6 captured alerts from 06:30:34 through 06:39:46 PT, partial session"
       },
@@ -2331,8 +2395,8 @@
         "2026-10-30": "74 qualifying alerts through 08:14:40 Pacific; prior session reached.",
         "2026-11-04": "Partial November 4 session",
         "2026-11-06": "Partial November 6 session",
-        "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15–09:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
-        "2026-11-10": "November 10 partial session, 04:48:41–08:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
+        "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15\u201309:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
+        "2026-11-10": "November 10 partial session, 04:48:41\u201308:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
         "2026-11-11": "44 captured alerts from 10:22:07 through 13:06:57 PT, partial session",
         "2026-11-12": "6 captured alerts from 06:30:34 through 06:39:46 PT, partial session"
       },
@@ -2441,9 +2505,19 @@
       "newest": "2026-11-30 13:04:11",
       "oldest": "2026-11-24 09:39:39",
       "complete_session": false
+    },
+    {
+      "filter": "orange",
+      "rows": 250,
+      "accepted": 238,
+      "excluded": 12,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:28:59",
+      "oldest": "2026-11-27 08:51:31",
+      "complete_session": false
     }
   ],
-  "source_time": "2026/11/30 13:04:11",
+  "source_time": "2026/12/02 07:28:59",
   "source_timezone": "America/Los_Angeles",
   "capture_type": "Authenticated rendered alert table",
   "captured_rows": 250,
@@ -2460,7 +2534,7 @@
     "2026-10-30": "74 qualifying alerts through 08:14:40 Pacific; prior session reached.",
     "2026-11-04": "Partial November 4 session",
     "2026-11-06": "Partial November 6 session",
-    "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15–09:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
+    "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15\u201309:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
     "2026-11-10": "13 alerts in latest capture, 12:26:46 through 13:03:27 PT; partial session",
     "2026-11-11": "128 cumulative qualifying captured alerts, 06:30:17 through 13:06:57 PT; partial session",
     "2026-11-12": "76 cumulative qualifying captured alerts, 06:30:34 through 13:14:53 PT; partial session",
@@ -2474,8 +2548,10 @@
     "2026-11-24": "106 qualifying captured alerts; partial session window.",
     "2026-11-25": "92 qualifying captured alerts; partial session window.",
     "2026-11-30": "94 qualifying alerts. Morning saved aggregate plus 49 later alerts; partial capture.",
-    "2026-11-27": "81 qualifying captured alerts; partial session window."
+    "2026-11-27": "81 qualifying captured alerts; partial session window.",
+    "2026-12-01": "124 qualifying captured alerts; partial session window.",
+    "2026-12-02": "14 qualifying captured alerts; partial session window."
   },
   "exclusion_note": "3 rows in this capture fail displayed side/ask thresholds and are retained separately. Legacy aggregates are not added to overlapping raw records.",
-  "captured_at": "2026-12-01T10:24:45.128731+00:00"
+  "captured_at": "2026-12-02T15:39:19.097435+00:00"
 }

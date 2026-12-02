@@ -16,7 +16,7 @@
       "flow_scope": "Latest broad and dedicated Founder capture window only. Exact CSV premiums. Earlier totals retained in capture history; no raw flow published.",
       "event_check_scope": "Official annual meeting and warrant hubs rechecked. Meeting shown is past July 7; no new upcoming governance meeting or corporate-action deadline confirmed from retrieved pages.",
       "event_checked_at": "2026-11-13T16:21:49.004860+00:00",
-      "flow_checked_at": "2026-12-01T10:24:45.128731+00:00"
+      "flow_checked_at": "2026-12-02T15:39:19.097435+00:00"
     },
     "NVDA": {
       "name": "NVIDIA",
@@ -44,7 +44,7 @@
       "flow_scope": "Latest broad and dedicated Founder capture window only. Exact CSV premiums. Earlier totals retained in capture history; no raw flow published.",
       "event_check_scope": "SC26 November 15\u201320 and November 16 Ian Buck special address 2\u20133 PM Pacific confirmed on company event page. Technical industry address, not earnings or promised guidance.",
       "event_checked_at": "2026-11-13T16:21:49.004860+00:00",
-      "flow_checked_at": "2026-12-01T10:24:45.128731+00:00"
+      "flow_checked_at": "2026-12-02T15:39:19.097435+00:00"
     },
     "AMC": {
       "name": "AMC Entertainment",
@@ -59,7 +59,7 @@
       "flow_scope": "Latest broad and dedicated Founder capture window only. Exact CSV premiums. Earlier totals retained in capture history; no raw flow published.",
       "event_check_scope": "Official IR calendar explicitly says no upcoming events scheduled.",
       "event_checked_at": "2026-11-13T16:21:49.004860+00:00",
-      "flow_checked_at": "2026-12-01T10:24:45.128731+00:00"
+      "flow_checked_at": "2026-12-02T15:39:19.097435+00:00"
     },
     "COHR": {
       "name": "Coherent",
@@ -72,11 +72,11 @@
       ],
       "event_note": "IR calendar accessible today and says more events coming soon. Corporate events confirms Neuroscience exhibition November 14\u201318. Tower company announcement confirms Coherent CTO technical panel November 17. These are industry/technical events.",
       "verified_on": "2026-11-13",
-      "flow_as_of": "2026-11-30 12:11:46",
+      "flow_as_of": "2026-12-02 06:32:53",
       "flow_scope": "Latest broad and dedicated Founder capture window only. Exact CSV premiums. Earlier totals retained in capture history; no raw flow published.",
       "event_check_scope": "IR calendar accessible today and says more events coming soon. Corporate events confirms Neuroscience exhibition November 14\u201318. Tower company announcement confirms Coherent CTO technical panel November 17. These are industry/technical events.",
       "event_checked_at": "2026-11-13T16:21:49.004860+00:00",
-      "flow_checked_at": "2026-12-01T10:24:45.128731+00:00"
+      "flow_checked_at": "2026-12-02T15:39:19.097435+00:00"
     },
     "SLV": {
       "name": "iShares Silver Trust",
@@ -90,7 +90,7 @@
       "flow_scope": "Latest broad and dedicated Founder capture window only. Exact CSV premiums. Earlier totals retained in capture history; no raw flow published.",
       "event_check_scope": "Official iShares trust page checked. No dated company investor event confirmed; trust/commodity exposure differs from an operating company.",
       "event_checked_at": "2026-11-13T16:21:49.004860+00:00",
-      "flow_checked_at": "2026-12-01T10:24:45.128731+00:00"
+      "flow_checked_at": "2026-12-02T15:39:19.097435+00:00"
     },
     "MRNA": {
       "name": "Moderna",
@@ -105,11 +105,11 @@
       ],
       "verified_on": "2026-11-13",
       "event_note": "October 24 ESMO data at 7:30 AM PT and investor webcast at 10 AM PT remain confirmed by the company-issued release. November 12 Analyst Day is confirmed in the SEC-filed company release; time unannounced. October 22 broad-filter flow is mixed and put-heavy by rounded premium.",
-      "flow_as_of": "2026-11-27 08:36:06",
+      "flow_as_of": "2026-12-01 07:56:55",
       "flow_scope": "Latest broad and dedicated Founder capture window only. Exact CSV premiums. Earlier totals retained in capture history; no raw flow published.",
       "event_check_scope": "Official events page retrieved. Featured October 24 oncology investor presentation is past; upcoming section exposes no dated item. Prior research retained.",
       "event_checked_at": "2026-11-13T16:21:49.004860+00:00",
-      "flow_checked_at": "2026-12-01T10:24:45.128731+00:00"
+      "flow_checked_at": "2026-12-02T15:39:19.097435+00:00"
     },
     "META": {
       "name": "Meta Platforms",
@@ -121,11 +121,11 @@
       ],
       "verified_on": "2026-11-13",
       "event_note": "October 22 official investor-events page has no populated upcoming non-earnings entry. Previously scheduled October 21 earnings are past and excluded from RAMBO. Today\u2019s WF PSU sample is call-side, not a broad-market consensus.",
-      "flow_as_of": "2026-11-30 07:35:42",
+      "flow_as_of": "2026-12-02 06:44:03",
       "flow_scope": "Latest broad and dedicated Founder capture window only. Exact CSV premiums. Earlier totals retained in capture history; no raw flow published.",
       "event_check_scope": "Official investor-events page says stay tuned for upcoming events.",
       "event_checked_at": "2026-11-13T16:21:49.004860+00:00",
-      "flow_checked_at": "2026-12-01T10:24:45.128731+00:00"
+      "flow_checked_at": "2026-12-02T15:39:19.097435+00:00"
     },
     "NFLX": {
       "name": "Netflix",
@@ -141,7 +141,7 @@
       "flow_scope": "Latest broad and dedicated Founder capture window only. Exact CSV premiums. Earlier totals retained in capture history; no raw flow published.",
       "event_check_scope": "Official investor-events page retrieved; upcoming section exposes no dated event. No new date inferred.",
       "event_checked_at": "2026-11-13T16:21:49.004860+00:00",
-      "flow_checked_at": "2026-12-01T10:24:45.128731+00:00"
+      "flow_checked_at": "2026-12-02T15:39:19.097435+00:00"
     },
     "BE": {
       "name": "Bloom Energy",
@@ -152,10 +152,10 @@
       ],
       "event_note": "Official investor calendar and newsroom checked November 14. No upcoming dated non-earnings investor event confirmed from accessible content. Earnings excluded from RAMBO. Saved flow is mixed; historical observations are not a fresh dedicated BE scan.",
       "verified_on": "2026-11-14",
-      "flow_as_of": "2026-11-30 07:07:50",
+      "flow_as_of": "2026-12-02 07:18:17",
       "flow_scope": "Latest broad and dedicated Founder capture window only. Exact CSV premiums. Earlier totals retained in capture history; no raw flow published.",
       "event_check_scope": "Official IR calendar and company newsroom checked; no upcoming dated non-earnings event confirmed.",
-      "flow_checked_at": "2026-12-01T10:24:45.128731+00:00"
+      "flow_checked_at": "2026-12-02T15:39:19.097435+00:00"
     }
   },
   "events": [
@@ -1082,7 +1082,7 @@
     "ir": "Hourly public-source research scheduled",
     "flow": "Authenticated snapshot refreshed; not a continuous stream."
   },
-  "flow_as_of": "2026-11-30 12:59:46",
+  "flow_as_of": "2026-12-02 07:37:50",
   "flow_scope": "Latest broad and dedicated Founder capture window only. Exact CSV premiums. Earlier totals retained in capture history; no raw flow published.",
   "flow_check_history": [
     {
@@ -2859,6 +2859,149 @@
         }
       ],
       "scope": "All registered Founder tickers; six dedicated filters"
+    },
+    {
+      "checked_at": "2026-12-02T15:39:19.097435+00:00",
+      "filters": [
+        {
+          "filter": "orange",
+          "rows": 250,
+          "accepted": 238,
+          "excluded": 12,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:28:59",
+          "oldest": "2026-11-27 08:51:31",
+          "complete_session": false
+        },
+        {
+          "filter": "meme",
+          "rows": 250,
+          "accepted": 239,
+          "excluded": 11,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:27:11",
+          "oldest": "2026-11-30 06:39:28",
+          "complete_session": false
+        },
+        {
+          "filter": "news",
+          "rows": 75,
+          "accepted": 75,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-01 11:56:24",
+          "oldest": "2026-10-05 07:14:29",
+          "complete_session": false
+        },
+        {
+          "filter": "nautilus",
+          "rows": 132,
+          "accepted": 131,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:30:08",
+          "oldest": "2026-11-16 07:11:41",
+          "complete_session": false
+        },
+        {
+          "filter": "farcry",
+          "rows": 250,
+          "accepted": 247,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:37:50",
+          "oldest": "2026-11-23 09:17:14",
+          "complete_session": false
+        },
+        {
+          "filter": "psu",
+          "rows": 250,
+          "accepted": 247,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:35:03",
+          "oldest": "2026-11-24 11:01:39",
+          "complete_session": false
+        },
+        {
+          "filter": "wf",
+          "rows": 250,
+          "accepted": 249,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:36:21",
+          "oldest": "2026-11-30 12:52:38",
+          "complete_session": false
+        },
+        {
+          "filter": "bat",
+          "rows": 250,
+          "accepted": 248,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:08:34",
+          "oldest": "2026-11-20 07:34:59",
+          "complete_session": false
+        },
+        {
+          "filter": "freelance",
+          "rows": 250,
+          "accepted": 250,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:30:08",
+          "oldest": "2026-11-19 07:31:02",
+          "complete_session": false
+        },
+        {
+          "filter": "Founder NAUTILUS",
+          "rows": 18,
+          "accepted": 18,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-01 07:19:25",
+          "oldest": "2026-11-16 07:11:41",
+          "complete_session": false
+        },
+        {
+          "filter": "Founder FARCRY ULTRA",
+          "rows": 19,
+          "accepted": 19,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 07:18:17",
+          "oldest": "2026-11-16 07:48:46",
+          "complete_session": false
+        },
+        {
+          "filter": "Founder PSU",
+          "rows": 34,
+          "accepted": 34,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 06:44:03",
+          "oldest": "2026-11-16 07:11:41",
+          "complete_session": false
+        },
+        {
+          "filter": "Founder WF PSU",
+          "rows": 240,
+          "accepted": 240,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-02 06:32:53",
+          "oldest": "2026-11-16 06:37:57",
+          "complete_session": false
+        },
+        {
+          "filter": "Founder BAT",
+          "rows": 65,
+          "accepted": 65,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-01 09:28:34",
+          "oldest": "2026-11-16 10:18:18",
+          "complete_session": false
+        },
+        {
+          "filter": "Founder Freelance Ultra",
+          "rows": 65,
+          "accepted": 65,
+          "captured_at": "2026-12-02T15:39:19.097435+00:00",
+          "newest": "2026-12-01 10:47:55",
+          "oldest": "2026-11-19 06:35:28",
+          "complete_session": false
+        }
+      ],
+      "scope": "All registered Founder tickers; six dedicated filters"
     }
   ],
   "public_research_checks": {
@@ -2900,63 +3043,63 @@
       "put_premium": 0
     },
     "NVDA": {
-      "observations": 144,
-      "calls": 79,
-      "puts": 65,
-      "call_premium": 3259219.0,
-      "put_premium": 13679033.0
+      "observations": 96,
+      "calls": 38,
+      "puts": 58,
+      "call_premium": 1448520.0,
+      "put_premium": 11708069.0
     },
     "AMC": {
       "observations": 1,
       "calls": 1,
       "puts": 0,
-      "call_premium": 25940.000000000004,
+      "call_premium": 25280.0,
       "put_premium": 0
     },
     "COHR": {
-      "observations": 15,
-      "calls": 9,
-      "puts": 6,
-      "call_premium": 798880.0,
-      "put_premium": 852775.0
+      "observations": 21,
+      "calls": 10,
+      "puts": 11,
+      "call_premium": 2568880.0,
+      "put_premium": 1077975.0
     },
     "SLV": {
-      "observations": 10,
-      "calls": 7,
+      "observations": 9,
+      "calls": 6,
       "puts": 3,
-      "call_premium": 344670.0,
+      "call_premium": 269430.0,
       "put_premium": 100869.0
     },
     "MRNA": {
-      "observations": 22,
+      "observations": 27,
       "calls": 17,
-      "puts": 5,
+      "puts": 10,
       "call_premium": 1330858.0,
-      "put_premium": 347628.0
+      "put_premium": 2533913.0
     },
     "META": {
-      "observations": 48,
-      "calls": 28,
-      "puts": 20,
-      "call_premium": 3036925.0,
-      "put_premium": 2606849.0
+      "observations": 104,
+      "calls": 80,
+      "puts": 24,
+      "call_premium": 9808347.0,
+      "put_premium": 2778349.0
     },
     "NFLX": {
       "observations": 3,
       "calls": 0,
       "puts": 3,
       "call_premium": 0,
-      "put_premium": 115150.0
+      "put_premium": 114324.0
     },
     "BE": {
-      "observations": 32,
-      "calls": 11,
-      "puts": 21,
-      "call_premium": 2547990.0,
-      "put_premium": 2484149.0
+      "observations": 40,
+      "calls": 17,
+      "puts": 23,
+      "call_premium": 6859765.0,
+      "put_premium": 2373814.0
     }
   },
   "publication_mode": "dashboard_summaries",
-  "captured_at": "2026-12-01T10:24:45.128731+00:00",
+  "captured_at": "2026-12-02T15:39:19.097435+00:00",
   "source_monitor_checked_at": "2026-11-18T15:47:31.680517+00:00"
 }

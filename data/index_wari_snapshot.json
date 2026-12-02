@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-01T10:24:53.685216+00:00",
+  "captured_at": "2026-12-02T15:39:29.362023+00:00",
   "flow_source": "Aggregated distinct rendered SPY Magic alert rows; repeated contracts retained, not unique whales",
   "flow_source_url": "https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&issue_types[]=ETF&issue_types[]=Index&limit=250&max_diff=0.005&min_dte=1&ticker_symbol=SPY&vol_greater_oi=true&watchlist_name=SPY%20In%20the%20Money%20Magic",
   "price_source_url": "https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&issue_types[]=ETF&issue_types[]=Index&limit=250&max_diff=0.005&min_dte=1&ticker_symbol=SPY&vol_greater_oi=true&watchlist_name=SPY%20In%20the%20Money%20Magic",
@@ -1096,6 +1096,30 @@
       "level": "Noticeable disagreement",
       "formula_version": "v2-normalized-lean-distance",
       "baseline_source": "Yahoo SPY unadjusted completed daily closes refreshed November 30"
+    },
+    {
+      "date": "2026-12-02",
+      "flow_start": "2026/12/02 06:31:51",
+      "flow_as_of": "2026/12/02 07:37:06",
+      "price_as_of": "2026/12/02 07:37:06",
+      "spot": 738.07,
+      "calls": 1409000.0,
+      "puts": 3570000.0,
+      "call_share": 0.28298855191805583,
+      "alerts": 76,
+      "unknown_side_alerts": 12,
+      "complete_session": false,
+      "previous_close": 739.0499877929688,
+      "previous_close_date": "2026-12-01",
+      "baseline_sessions": 60,
+      "baseline_end": "2026-12-01",
+      "return_std": 0.012784283206916767,
+      "index_return": -0.0013260101605512276,
+      "score": 16.53356779967246,
+      "direction": "Bearish agreement",
+      "level": "Little disagreement",
+      "formula_version": "v2-normalized-lean-distance",
+      "baseline_source": "Yahoo SPY unadjusted completed daily closes refreshed December 2"
     }
   ],
   "price_source_note": "Intraday quote matched to latest captured Magic alert. Prior 60-session volatility and previous close from refreshed unadjusted Yahoo daily closes.",
@@ -1215,7 +1239,7 @@
   "formula_version": "v2-normalized-lean-distance",
   "formula_changed_at": "2026-11-13T19:27:03.024Z",
   "pending_sessions": [],
-  "published_at": "2026-12-01T10:24:53.685216+00:00",
+  "published_at": "2026-12-02T15:39:29.362023+00:00",
   "wari10_sessions": [
     {
       "score": 0.0,
@@ -1943,10 +1967,30 @@
       "after_morning_score": 6.82761682661918,
       "after_morning_regular_score": 7.003594831503339,
       "extended_hours_alerts": 1
+    },
+    {
+      "score": 2.8161520607717136,
+      "call_pressure": 986285.855252131,
+      "put_pressure": 2515960.5929807033,
+      "weighted_call_share": 0.28161520607717133,
+      "weighted_put_call_ratio": 2.5509446166978953,
+      "premium": 4979000.0,
+      "call_premium": 1409000.0,
+      "alerts": 76,
+      "unique_contracts": 17,
+      "premium_weighted_dte": 1.8780879694717816,
+      "premium_weighted_distance": 0.0025078177624316927,
+      "date": "2026-12-02",
+      "flow_start": "2026-12-02 06:31:51",
+      "flow_as_of": "2026-12-02 07:37:06",
+      "complete_session": false,
+      "spot": 738.07,
+      "index_return": -0.0013260101605512276,
+      "direction": "Put-weighted"
     }
   ],
-  "wari10_model": "WARI-10 · October 23 premium-conviction specification",
-  "wari10_restored_at": "2026-12-01T10:24:53.685216+00:00",
-  "wari10_coverage": "Nov. 30 combines the saved morning totals through 09:14:17 PT with later SPY Magic alerts through 13:13:32 PT. The subsequent export did not reproduce the morning tape. Contract count is a lower bound and completeness is unverified. Earlier sessions are captured samples. DTE and strike distance are evaluated at the order time.",
+  "wari10_model": "WARI-10 \u00b7 October 23 premium-conviction specification",
+  "wari10_restored_at": "2026-12-02T15:39:29.362023+00:00",
+  "wari10_coverage": "Dec. 2 uses the configured SPY Magic alert capture. Dec. 1 morning was calculated separately and the later source window did not reproduce it. DTE and distance use each order\u2019s timestamp and underlying quote. Premiums are rounded source values.",
   "active_model": "wari10-premium-urgency-distance"
 }

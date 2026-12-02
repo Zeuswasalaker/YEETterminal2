@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-01T10:24:47.697871+00:00",
+  "checked_at": "2026-12-02T15:39:22.099730+00:00",
   "timezone": "America/Los_Angeles",
-  "publication_status": "Published November 30 session update",
+  "publication_status": "Published December 2 morning update",
   "pages": [
     {
       "page": "Index WARI",
-      "outcome": "WARI-10 recalculated from saved morning totals and later alerts through 13:13:32 Pacific"
+      "outcome": "December 2 WARI-10 recalculated from the configured SPY Magic capture"
     },
     {
       "page": "Prestige",
@@ -34,160 +34,194 @@
     {
       "page": "PARI",
       "outcome": "All five timeframes refreshed from Yahoo; only completed bars retained"
+    },
+    {
+      "page": "News Finder",
+      "outcome": "No December 2 alerts in the latest captured window"
     }
   ],
   "filters": [
     {
       "filter": "orange",
       "rows": 250,
-      "accepted": 243,
-      "excluded": 7,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 13:04:11",
-      "oldest": "2026-11-24 09:39:39",
-      "complete_session": false
+      "accepted": 238,
+      "excluded": 12,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:28:59",
+      "oldest": "2026-11-27 08:51:31",
+      "complete_session": false,
+      "dec02_rows": 14
     },
     {
       "filter": "meme",
       "rows": 250,
-      "accepted": 244,
-      "excluded": 6,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 13:03:52",
-      "oldest": "2026-11-25 07:21:55",
-      "complete_session": false
+      "accepted": 239,
+      "excluded": 11,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:27:11",
+      "oldest": "2026-11-30 06:39:28",
+      "complete_session": false,
+      "dec02_rows": 16
     },
     {
       "filter": "news",
-      "rows": 79,
-      "accepted": 79,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 12:31:09",
-      "oldest": "2026-10-01 07:23:40",
-      "complete_session": false
+      "rows": 75,
+      "accepted": 75,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-01 11:56:24",
+      "oldest": "2026-10-05 07:14:29",
+      "complete_session": false,
+      "dec02_rows": 0,
+      "excluded": 0
     },
     {
       "filter": "nautilus",
-      "rows": 127,
-      "accepted": 126,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 12:31:56",
+      "rows": 132,
+      "accepted": 131,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:30:08",
       "oldest": "2026-11-16 07:11:41",
-      "complete_session": false
+      "complete_session": false,
+      "dec02_rows": 3,
+      "excluded": 1
     },
     {
       "filter": "farcry",
       "rows": 250,
-      "accepted": 250,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 12:48:00",
-      "oldest": "2026-11-20 06:32:14",
-      "complete_session": false
+      "accepted": 247,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:37:50",
+      "oldest": "2026-11-23 09:17:14",
+      "complete_session": false,
+      "dec02_rows": 13,
+      "excluded": 3
     },
     {
       "filter": "psu",
       "rows": 250,
-      "accepted": 248,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 12:50:12",
-      "oldest": "2026-11-24 08:20:42",
-      "complete_session": false
+      "accepted": 247,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:35:03",
+      "oldest": "2026-11-24 11:01:39",
+      "complete_session": false,
+      "dec02_rows": 10,
+      "excluded": 3
     },
     {
       "filter": "wf",
       "rows": 250,
-      "accepted": 250,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 12:59:46",
-      "oldest": "2026-11-27 08:22:44",
-      "complete_session": false
+      "accepted": 249,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:36:21",
+      "oldest": "2026-11-30 12:52:38",
+      "complete_session": false,
+      "dec02_rows": 29,
+      "excluded": 1
     },
     {
       "filter": "bat",
       "rows": 250,
-      "accepted": 250,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 12:31:56",
-      "oldest": "2026-11-19 07:46:44",
-      "complete_session": false
+      "accepted": 248,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:08:34",
+      "oldest": "2026-11-20 07:34:59",
+      "complete_session": false,
+      "dec02_rows": 2,
+      "excluded": 2
     },
     {
       "filter": "freelance",
-      "rows": 210,
-      "accepted": 210,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 11:02:19",
-      "oldest": "2026-11-16 07:32:44",
-      "complete_session": false
+      "rows": 250,
+      "accepted": 250,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:30:08",
+      "oldest": "2026-11-19 07:31:02",
+      "complete_session": false,
+      "dec02_rows": 4,
+      "excluded": 0
     },
     {
       "filter": "Founder NAUTILUS",
-      "rows": 19,
-      "accepted": 19,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 12:11:46",
+      "rows": 18,
+      "accepted": 18,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-01 07:19:25",
       "oldest": "2026-11-16 07:11:41",
-      "complete_session": false
+      "complete_session": false,
+      "dec02_rows": 0,
+      "excluded": 0
     },
     {
       "filter": "Founder FARCRY ULTRA",
-      "rows": 15,
-      "accepted": 15,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 08:24:00",
+      "rows": 19,
+      "accepted": 19,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:18:17",
       "oldest": "2026-11-16 07:48:46",
-      "complete_session": false
+      "complete_session": false,
+      "dec02_rows": 2,
+      "excluded": 0
     },
     {
       "filter": "Founder PSU",
-      "rows": 32,
-      "accepted": 32,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 07:35:42",
+      "rows": 34,
+      "accepted": 34,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 06:44:03",
       "oldest": "2026-11-16 07:11:41",
-      "complete_session": false
+      "complete_session": false,
+      "dec02_rows": 1,
+      "excluded": 0
     },
     {
       "filter": "Founder WF PSU",
-      "rows": 244,
-      "accepted": 244,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 12:11:46",
+      "rows": 240,
+      "accepted": 240,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 06:32:53",
       "oldest": "2026-11-16 06:37:57",
-      "complete_session": false
+      "complete_session": false,
+      "dec02_rows": 1,
+      "excluded": 0
     },
     {
       "filter": "Founder BAT",
-      "rows": 39,
-      "accepted": 39,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-25 08:14:21",
-      "oldest": "2026-11-16 07:11:41",
-      "complete_session": false
+      "rows": 65,
+      "accepted": 65,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-01 09:28:34",
+      "oldest": "2026-11-16 10:18:18",
+      "complete_session": false,
+      "dec02_rows": 0,
+      "excluded": 0
     },
     {
       "filter": "Founder Freelance Ultra",
-      "rows": 20,
-      "accepted": 20,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 07:35:42",
+      "rows": 65,
+      "accepted": 65,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-01 10:47:55",
       "oldest": "2026-11-19 06:35:28",
-      "complete_session": false
+      "complete_session": false,
+      "dec02_rows": 0,
+      "excluded": 0
     },
     {
       "filter": "magic",
-      "rows": 121,
-      "accepted": 121,
-      "captured_at": "2026-12-01T10:24:45.128731+00:00",
-      "newest": "2026-11-30 13:13:32",
-      "oldest": "2026-10-01 08:13:10",
-      "complete_session": false
+      "rows": 235,
+      "accepted": 235,
+      "captured_at": "2026-12-02T15:39:19.097435+00:00",
+      "newest": "2026-12-02 07:37:06",
+      "oldest": "2026-10-05 07:18:56",
+      "complete_session": false,
+      "dec02_rows": 76,
+      "excluded": 0
     }
   ],
   "limitations": [
-    "Nov. 30 combines the saved morning totals through 09:14:17 PT with later SPY Magic alerts through 13:13:32 PT. The subsequent export did not reproduce the morning tape. Contract count is a lower bound and completeness is unverified.",
-    "Partial configured filter windows; not exhaustive backfill.",
-    "Prior November 16 raw archive unavailable; earlier public aggregates retained as separate evidence.",
-    "Event dates preserved; source monitoring does not confirm new event dates."
+    "Dec. 2 morning capture. Each source has its own cutoff.",
+    "News Finder showed no Dec. 2 alerts at the capture cutoff.",
+    "Daily and 4-hour PARI use the last completed candle.",
+    "RAMBO retains confirmed event dates and refreshes their flow matches."
   ]
 }
