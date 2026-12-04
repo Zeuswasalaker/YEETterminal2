@@ -2,6 +2,11 @@
 import streamlit as st
 
 RELEASES = [
+    ('December 4, 2026', 'SPY Magic morning flow through 7:47 a.m. Pacific', [
+        ('🐋 SPY Magic', '41 verified alerts. Premarket: 7 call alerts, $1.74M in premium. After the open: 21 put alerts, $1.36M, versus 13 call alerts, $1.14M. Totals use rounded source premiums.'),
+        ('📊 Morning read', 'Put premium led after the bell. The December 7 732P printed $479K across three alerts. The December 7 732C later printed $546K across three alerts with SPY near 730.'),
+        ('🕒 Pending', 'December 4 WARI-10, Prestige qualifications, and the remaining Terminal page recalculations are pending.'),
+    ]),
     ('November 16, 2026', 'All ten Unusual Whales source screens registered', [
         ('🎛️ Filter Control', 'Added canonical source links for Orange Swan, SPY In the Money Magic, MEME SWAN, NEWS FINDER, NAUTILUS, FARCRY ULTRA, PSU, Weapons Free PSU, BAT and Freelance Ultra. Each opens the full user-provided Unusual Whales configuration.'),
         ('📊 Data integrity', 'Links do not automatically import authenticated trades. Existing published flow, PRESTIGE, WARI, MEME, RAMBO and PARI observations are preserved; fresh November 16 alerts await verified exports. No synthetic prints or performance figures have been added.'),
