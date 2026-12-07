@@ -1,7 +1,7 @@
 {
-  "captured_on": "2026-12-02",
+  "captured_on": "2026-12-07",
   "source_url": "https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&limit=250&min_ask_perc=0.7&min_dte=2&min_premium=10000&ticker_symbol=SMH%2CBABA%2CJD%2CSPY%2CQQQ&vol_greater_oi=true&watchlist_name=Orange%20Swan%20BETA",
-  "coverage": "Latest authenticated partial alert window. Fully contained captured dates replaced; earlier boundary-date summary preserved. Rounded source premiums; no claim of complete session.",
+  "coverage": "Authenticated December 7 partial alert capture. Displayed premiums are rounded.",
   "summary": [
     {
       "date": "2026-10-09",
@@ -503,505 +503,529 @@
       "date": "2026-11-11",
       "ticker": "BABA",
       "prints": 1,
-      "premium": 366000.0,
-      "call_premium": 366000.0,
+      "premium": 366000,
+      "call_premium": 366000,
       "call_prints": 1
     },
     {
       "date": "2026-11-11",
       "ticker": "QQQ",
       "prints": 27,
-      "premium": 6122000.0,
-      "call_premium": 5075000.0,
+      "premium": 6122000,
+      "call_premium": 5075000,
       "call_prints": 13
     },
     {
       "date": "2026-11-11",
       "ticker": "SMH",
       "prints": 39,
-      "premium": 4272000.0,
-      "call_premium": 3224000.0,
+      "premium": 4272000,
+      "call_premium": 3224000,
       "call_prints": 20
     },
     {
       "date": "2026-11-11",
       "ticker": "SPY",
       "prints": 61,
-      "premium": 32416000.0,
-      "call_premium": 15598000.0,
+      "premium": 32416000,
+      "call_premium": 15598000,
       "call_prints": 25
     },
     {
       "date": "2026-11-12",
       "ticker": "BABA",
       "prints": 3,
-      "premium": 655000.0,
-      "call_premium": 655000.0,
+      "premium": 655000,
+      "call_premium": 655000,
       "call_prints": 3
     },
     {
       "date": "2026-11-12",
       "ticker": "QQQ",
       "prints": 29,
-      "premium": 4344000.0,
-      "call_premium": 2698000.0,
+      "premium": 4344000,
+      "call_premium": 2698000,
       "call_prints": 5
     },
     {
       "date": "2026-11-12",
       "ticker": "SMH",
       "prints": 16,
-      "premium": 7100000.0,
-      "call_premium": 897000.0,
+      "premium": 7100000,
+      "call_premium": 897000,
       "call_prints": 5
     },
     {
       "date": "2026-11-12",
       "ticker": "SPY",
       "prints": 29,
-      "premium": 4803000.0,
-      "call_premium": 652000.0,
+      "premium": 4803000,
+      "call_premium": 652000,
       "call_prints": 8
     },
     {
       "date": "2026-11-13",
       "ticker": "QQQ",
       "prints": 24,
-      "premium": 4281000.0,
-      "call_premium": 976000.0,
+      "premium": 4281000,
+      "call_premium": 976000,
       "call_prints": 1
     },
     {
       "date": "2026-11-13",
       "ticker": "SMH",
       "prints": 12,
-      "premium": 7703000.0,
-      "call_premium": 3214000.0,
+      "premium": 7703000,
+      "call_premium": 3214000,
       "call_prints": 5
     },
     {
       "date": "2026-11-13",
       "ticker": "SPY",
       "prints": 42,
-      "premium": 8657000.0,
-      "call_premium": 1500000.0,
+      "premium": 8657000,
+      "call_premium": 1500000,
       "call_prints": 12
     },
     {
       "date": "2026-11-16",
       "ticker": "BABA",
-      "call_premium": 184000.0,
+      "call_premium": 184000,
       "prints": 7,
-      "premium": 483000.0,
+      "premium": 483000,
       "call_prints": 3
     },
     {
       "date": "2026-11-16",
       "ticker": "JD",
-      "call_premium": 0.0,
+      "call_premium": 0,
       "prints": 1,
-      "premium": 95000.0,
+      "premium": 95000,
       "call_prints": 0
     },
     {
       "date": "2026-11-16",
       "ticker": "QQQ",
-      "call_premium": 2975000.0,
+      "call_premium": 2975000,
       "prints": 25,
-      "premium": 7169000.0,
+      "premium": 7169000,
       "call_prints": 13
     },
     {
       "date": "2026-11-16",
       "ticker": "SMH",
-      "call_premium": 539000.0,
+      "call_premium": 539000,
       "prints": 12,
-      "premium": 1698000.0,
+      "premium": 1698000,
       "call_prints": 2
     },
     {
       "date": "2026-11-16",
       "ticker": "SPY",
-      "call_premium": 1774000.0,
+      "call_premium": 1774000,
       "prints": 107,
-      "premium": 22143000.0,
+      "premium": 22143000,
       "call_prints": 20
     },
     {
       "date": "2026-11-17",
       "ticker": "BABA",
-      "call_premium": 630000.0,
+      "call_premium": 630000,
       "prints": 2,
-      "premium": 1276000.0,
+      "premium": 1276000,
       "call_prints": 1
     },
     {
       "date": "2026-11-17",
       "ticker": "QQQ",
-      "call_premium": 3405000.0,
+      "call_premium": 3405000,
       "prints": 43,
-      "premium": 23182000.0,
+      "premium": 23182000,
       "call_prints": 19
     },
     {
       "date": "2026-11-17",
       "ticker": "SMH",
-      "call_premium": 2308000.0,
+      "call_premium": 2308000,
       "prints": 18,
-      "premium": 7062000.0,
+      "premium": 7062000,
       "call_prints": 6
     },
     {
       "date": "2026-11-17",
       "ticker": "SPY",
-      "call_premium": 1758000.0,
+      "call_premium": 1758000,
       "prints": 60,
-      "premium": 10728000.0,
+      "premium": 10728000,
       "call_prints": 12
     },
     {
       "date": "2026-11-18",
       "ticker": "BABA",
-      "call_premium": 15000.0,
+      "call_premium": 15000,
       "prints": 1,
-      "premium": 15000.0,
+      "premium": 15000,
       "call_prints": 1
     },
     {
       "date": "2026-11-18",
       "ticker": "JD",
-      "call_premium": 0.0,
+      "call_premium": 0,
       "prints": 2,
-      "premium": 30000.0,
+      "premium": 30000,
       "call_prints": 0
     },
     {
       "date": "2026-11-18",
       "ticker": "QQQ",
-      "call_premium": 2214000.0,
+      "call_premium": 2214000,
       "prints": 17,
-      "premium": 3918000.0,
+      "premium": 3918000,
       "call_prints": 9
     },
     {
       "date": "2026-11-18",
       "ticker": "SMH",
-      "call_premium": 2357000.0,
+      "call_premium": 2357000,
       "prints": 5,
-      "premium": 2898000.0,
+      "premium": 2898000,
       "call_prints": 4
     },
     {
       "date": "2026-11-18",
       "ticker": "SPY",
-      "call_premium": 4254000.0,
+      "call_premium": 4254000,
       "prints": 35,
-      "premium": 9540000.0,
+      "premium": 9540000,
       "call_prints": 25
     },
     {
       "date": "2026-11-19",
       "ticker": "BABA",
-      "call_premium": 189000.0,
+      "call_premium": 189000,
       "prints": 2,
-      "premium": 189000.0,
+      "premium": 189000,
       "call_prints": 2
     },
     {
       "date": "2026-11-19",
       "ticker": "QQQ",
-      "call_premium": 2748000.0,
+      "call_premium": 2748000,
       "prints": 44,
-      "premium": 8642000.0,
+      "premium": 8642000,
       "call_prints": 12
     },
     {
       "date": "2026-11-19",
       "ticker": "SMH",
-      "call_premium": 93000.0,
+      "call_premium": 93000,
       "prints": 13,
-      "premium": 5900000.0,
+      "premium": 5900000,
       "call_prints": 2
     },
     {
       "date": "2026-11-19",
       "ticker": "SPY",
-      "call_premium": 26585000.0,
+      "call_premium": 26585000,
       "prints": 61,
-      "premium": 44393000.0,
+      "premium": 44393000,
       "call_prints": 31
     },
     {
       "date": "2026-11-20",
       "ticker": "BABA",
-      "call_premium": 24000.0,
+      "call_premium": 24000,
       "prints": 1,
-      "premium": 24000.0,
+      "premium": 24000,
       "call_prints": 1
     },
     {
       "date": "2026-11-20",
       "ticker": "JD",
-      "call_premium": 0.0,
+      "call_premium": 0,
       "prints": 1,
-      "premium": 30000.0,
+      "premium": 30000,
       "call_prints": 0
     },
     {
       "date": "2026-11-20",
       "ticker": "QQQ",
-      "call_premium": 19776000.0,
+      "call_premium": 19776000,
       "prints": 52,
-      "premium": 27762000.0,
+      "premium": 27762000,
       "call_prints": 27
     },
     {
       "date": "2026-11-20",
       "ticker": "SMH",
-      "call_premium": 2631000.0,
+      "call_premium": 2631000,
       "prints": 28,
-      "premium": 6874000.0,
+      "premium": 6874000,
       "call_prints": 6
     },
     {
       "date": "2026-11-20",
       "ticker": "SPY",
-      "call_premium": 9204000.0,
+      "call_premium": 9204000,
       "prints": 91,
-      "premium": 37914000.0,
+      "premium": 37914000,
       "call_prints": 33
     },
     {
       "date": "2026-11-23",
       "ticker": "BABA",
-      "call_premium": 133000.0,
+      "call_premium": 133000,
       "prints": 3,
-      "premium": 133000.0,
+      "premium": 133000,
       "call_prints": 3
     },
     {
       "date": "2026-11-23",
       "ticker": "QQQ",
-      "call_premium": 2889000.0,
+      "call_premium": 2889000,
       "prints": 25,
-      "premium": 8766000.0,
+      "premium": 8766000,
       "call_prints": 8
     },
     {
       "date": "2026-11-23",
       "ticker": "SMH",
-      "call_premium": 5380000.0,
+      "call_premium": 5380000,
       "prints": 41,
-      "premium": 7487000.0,
+      "premium": 7487000,
       "call_prints": 7
     },
     {
       "date": "2026-11-23",
       "ticker": "SPY",
-      "call_premium": 795000.0,
+      "call_premium": 795000,
       "prints": 40,
-      "premium": 10754000.0,
+      "premium": 10754000,
       "call_prints": 8
     },
     {
       "date": "2026-11-24",
       "ticker": "BABA",
-      "call_premium": 51000.0,
+      "call_premium": 51000,
       "prints": 1,
-      "premium": 51000.0,
+      "premium": 51000,
       "call_prints": 1
     },
     {
       "date": "2026-11-24",
       "ticker": "JD",
-      "call_premium": 47000.0,
+      "call_premium": 47000,
       "prints": 2,
-      "premium": 47000.0,
+      "premium": 47000,
       "call_prints": 2
     },
     {
       "date": "2026-11-24",
       "ticker": "QQQ",
-      "call_premium": 523000.0,
+      "call_premium": 523000,
       "prints": 22,
-      "premium": 5271000.0,
+      "premium": 5271000,
       "call_prints": 5
     },
     {
       "date": "2026-11-24",
       "ticker": "SMH",
-      "call_premium": 883000.0,
+      "call_premium": 883000,
       "prints": 15,
-      "premium": 3925000.0,
+      "premium": 3925000,
       "call_prints": 6
     },
     {
       "date": "2026-11-24",
       "ticker": "SPY",
-      "call_premium": 6380000.0,
+      "call_premium": 6380000,
       "prints": 66,
-      "premium": 12299000.0,
+      "premium": 12299000,
       "call_prints": 35
     },
     {
       "date": "2026-11-25",
       "ticker": "BABA",
-      "call_premium": 0.0,
+      "call_premium": 0,
       "prints": 2,
-      "premium": 102000.0,
+      "premium": 102000,
       "call_prints": 0
     },
     {
       "date": "2026-11-25",
       "ticker": "QQQ",
-      "call_premium": 3626000.0,
+      "call_premium": 3626000,
       "prints": 46,
-      "premium": 15629000.0,
+      "premium": 15629000,
       "call_prints": 16
     },
     {
       "date": "2026-11-25",
       "ticker": "SMH",
-      "call_premium": 902000.0,
+      "call_premium": 902000,
       "prints": 7,
-      "premium": 2589000.0,
+      "premium": 2589000,
       "call_prints": 2
     },
     {
       "date": "2026-11-25",
       "ticker": "SPY",
-      "call_premium": 4525000.0,
+      "call_premium": 4525000,
       "prints": 37,
-      "premium": 7025000.0,
+      "premium": 7025000,
       "call_prints": 21
     },
     {
       "date": "2026-11-27",
       "ticker": "BABA",
-      "call_premium": 115000.0,
+      "call_premium": 115000,
       "prints": 3,
-      "premium": 115000.0,
+      "premium": 115000,
       "call_prints": 3
     },
     {
       "date": "2026-11-27",
       "ticker": "QQQ",
-      "call_premium": 1658000.0,
+      "call_premium": 1658000,
       "prints": 31,
-      "premium": 4648000.0,
+      "premium": 4648000,
       "call_prints": 11
     },
     {
       "date": "2026-11-27",
       "ticker": "SMH",
-      "call_premium": 1512000.0,
+      "call_premium": 1512000,
       "prints": 16,
-      "premium": 2786000.0,
+      "premium": 2786000,
       "call_prints": 9
     },
     {
       "date": "2026-11-27",
       "ticker": "SPY",
-      "call_premium": 1005000.0,
+      "call_premium": 1005000,
       "prints": 31,
-      "premium": 3888000.0,
+      "premium": 3888000,
       "call_prints": 7
     },
     {
       "date": "2026-11-30",
       "ticker": "JD",
-      "call_premium": 20000.0,
+      "call_premium": 20000,
       "prints": 1,
-      "premium": 20000.0,
+      "premium": 20000,
       "call_prints": 1
     },
     {
       "date": "2026-11-30",
       "ticker": "QQQ",
-      "call_premium": 694000.0,
+      "call_premium": 694000,
       "prints": 34,
-      "premium": 6141000.0,
+      "premium": 6141000,
       "call_prints": 4
     },
     {
       "date": "2026-11-30",
       "ticker": "SMH",
-      "call_premium": 222000.0,
+      "call_premium": 222000,
       "prints": 13,
-      "premium": 367000.0,
+      "premium": 367000,
       "call_prints": 2
     },
     {
       "date": "2026-11-30",
       "ticker": "SPY",
-      "call_premium": 1073000.0,
+      "call_premium": 1073000,
       "prints": 46,
-      "premium": 10337000.0,
+      "premium": 10337000,
       "call_prints": 17
     },
     {
       "date": "2026-12-01",
       "ticker": "BABA",
-      "call_premium": 156000.0,
+      "call_premium": 156000,
       "prints": 3,
-      "premium": 156000.0,
+      "premium": 156000,
       "call_prints": 3
     },
     {
       "date": "2026-12-01",
       "ticker": "JD",
-      "call_premium": 13000.0,
+      "call_premium": 13000,
       "prints": 1,
-      "premium": 13000.0,
+      "premium": 13000,
       "call_prints": 1
     },
     {
       "date": "2026-12-01",
       "ticker": "QQQ",
-      "call_premium": 17991000.0,
+      "call_premium": 17991000,
       "prints": 47,
-      "premium": 22264000.0,
+      "premium": 22264000,
       "call_prints": 28
     },
     {
       "date": "2026-12-01",
       "ticker": "SMH",
-      "call_premium": 1381000.0,
+      "call_premium": 1381000,
       "prints": 18,
-      "premium": 1701000.0,
+      "premium": 1701000,
       "call_prints": 10
     },
     {
       "date": "2026-12-01",
       "ticker": "SPY",
-      "call_premium": 3366000.0,
+      "call_premium": 3366000,
       "prints": 55,
-      "premium": 9874000.0,
+      "premium": 9874000,
       "call_prints": 30
     },
     {
       "date": "2026-12-02",
       "ticker": "QQQ",
-      "call_premium": 163000.0,
+      "call_premium": 163000,
       "prints": 1,
-      "premium": 163000.0,
+      "premium": 163000,
       "call_prints": 1
     },
     {
       "date": "2026-12-02",
       "ticker": "SMH",
-      "call_premium": 1469000.0,
+      "call_premium": 1469000,
       "prints": 3,
-      "premium": 1536000.0,
+      "premium": 1536000,
       "call_prints": 2
     },
     {
       "date": "2026-12-02",
       "ticker": "SPY",
-      "call_premium": 377000.0,
+      "call_premium": 377000,
       "prints": 10,
-      "premium": 2949000.0,
+      "premium": 2949000,
       "call_prints": 3
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "SPY",
+      "call_premium": 1277000,
+      "prints": 46,
+      "premium": 8468000,
+      "call_prints": 12
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "QQQ",
+      "call_premium": 2332000,
+      "prints": 20,
+      "premium": 2619000,
+      "call_prints": 17
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "SMH",
+      "call_premium": 452000,
+      "prints": 6,
+      "premium": 486000,
+      "call_prints": 5
     }
   ],
   "capture_history": [
@@ -1142,7 +1166,7 @@
     {
       "captured_on": "2026-10-19",
       "source_time": "2026-10-19 07:01:19",
-      "coverage": "Authenticated Orange Swan first-page capture: 250 displayed rows spanning October 15 11:40:44 through October 19 07:01:43 Pacific; 249 retained after enforcing displayed ask share \u226570% (one 55% row excluded). Latest qualifying alert October 19 07:01:19. Friday October 16 is contained within the captured window; October 15 is partial and October 19 is an early-session snapshot. Rounded display premiums, not exact dollars. Alerts are not necessarily unique trades or whales. Historical October 9\u201314 aggregates retained from the earlier delayed capture. Missing tickers are unavailable in the captured sample, not zero market activity. This is filtered flow, not a live stream or a historical-baseline score.",
+      "coverage": "Authenticated Orange Swan first-page capture: 250 displayed rows spanning October 15 11:40:44 through October 19 07:01:43 Pacific; 249 retained after enforcing displayed ask share ≥70% (one 55% row excluded). Latest qualifying alert October 19 07:01:19. Friday October 16 is contained within the captured window; October 15 is partial and October 19 is an early-session snapshot. Rounded display premiums, not exact dollars. Alerts are not necessarily unique trades or whales. Historical October 9–14 aggregates retained from the earlier delayed capture. Missing tickers are unavailable in the captured sample, not zero market activity. This is filtered flow, not a live stream or a historical-baseline score.",
       "summary": [
         {
           "date": "2026-10-19",
@@ -1173,17 +1197,17 @@
     {
       "captured_on": "2026-10-19",
       "source_time": "2026-10-19 13:00:27",
-      "coverage": "Authenticated Orange Swan first-page capture: 250 displayed rows spanning October 16 09:41:47 through October 19 13:00:27 Pacific; 249 retained after enforcing displayed ask share \u226570%. October 19 has 108 qualifying alerts through the latest displayed close-time alert. This is a capped, filtered sample, not certified complete exchange coverage. Rounded displayed premiums; alerts may overlap and are not unique whales. October 16 and earlier summaries are retained from previous captures; the current partial Friday window was not added to or substituted for the earlier Friday summary. Missing observations do not mean zero market activity. Descriptive flow direction, not a historical-baseline or predictive score."
+      "coverage": "Authenticated Orange Swan first-page capture: 250 displayed rows spanning October 16 09:41:47 through October 19 13:00:27 Pacific; 249 retained after enforcing displayed ask share ≥70%. October 19 has 108 qualifying alerts through the latest displayed close-time alert. This is a capped, filtered sample, not certified complete exchange coverage. Rounded displayed premiums; alerts may overlap and are not unique whales. October 16 and earlier summaries are retained from previous captures; the current partial Friday window was not added to or substituted for the earlier Friday summary. Missing observations do not mean zero market activity. Descriptive flow direction, not a historical-baseline or predictive score."
     },
     {
       "captured_on": "2026-10-20",
       "source_time": "2026-10-20 11:39:13",
-      "coverage": "Authenticated rendered Orange Swan partial-session capture October 20, 06:31:24\u201311:39:13 Pacific. Distinct alerts, rounded premiums; not unique whales or certified complete market coverage. Earlier sessions retained. BABA and JD have no captured alerts in this window, not zero market activity."
+      "coverage": "Authenticated rendered Orange Swan partial-session capture October 20, 06:31:24–11:39:13 Pacific. Distinct alerts, rounded premiums; not unique whales or certified complete market coverage. Earlier sessions retained. BABA and JD have no captured alerts in this window, not zero market activity."
     },
     {
       "captured_on": "2026-10-21",
       "source_time": "2026-10-21 12:04:22",
-      "coverage": "Authenticated rendered Orange Swan partial-session capture October 21, 06:34:13\u201312:04:22 Pacific. Distinct alerts, rounded premiums; not unique whales or complete market coverage. Earlier sessions retained."
+      "coverage": "Authenticated rendered Orange Swan partial-session capture October 21, 06:34:13–12:04:22 Pacific. Distinct alerts, rounded premiums; not unique whales or complete market coverage. Earlier sessions retained."
     },
     {
       "captured_on": "2026-10-22",
@@ -1255,7 +1279,7 @@
     },
     {
       "captured_on": "2026-11-10",
-      "coverage": "November 10 partial session, 04:48:41\u201308:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
+      "coverage": "November 10 partial session, 04:48:41–08:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
       "summary": [
         {
           "date": "2026-11-10",
@@ -1286,7 +1310,7 @@
     {
       "captured_on": "2026-11-10",
       "source_url": "https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&limit=250&min_ask_perc=0.7&min_dte=2&min_premium=10000&ticker_symbol=SMH%2CBABA%2CJD%2CSPY%2CQQQ&vol_greater_oi=true&watchlist_name=Orange%20Swan%20BETA",
-      "coverage": "November 10 partial session, 04:48:41\u201308:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
+      "coverage": "November 10 partial session, 04:48:41–08:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
       "summary": [
         {
           "date": "2026-10-19",
@@ -1802,8 +1826,8 @@
         "2026-10-30": "74 qualifying alerts through 08:14:40 Pacific; prior session reached.",
         "2026-11-04": "Partial November 4 session",
         "2026-11-06": "Partial November 6 session",
-        "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15\u201309:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
-        "2026-11-10": "November 10 partial session, 04:48:41\u201308:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
+        "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15–09:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
+        "2026-11-10": "November 10 partial session, 04:48:41–08:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
         "2026-11-11": "44 captured alerts from 10:22:07 through 13:06:57 PT, partial session",
         "2026-11-12": "6 captured alerts from 06:30:34 through 06:39:46 PT, partial session"
       },
@@ -2395,8 +2419,8 @@
         "2026-10-30": "74 qualifying alerts through 08:14:40 Pacific; prior session reached.",
         "2026-11-04": "Partial November 4 session",
         "2026-11-06": "Partial November 6 session",
-        "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15\u201309:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
-        "2026-11-10": "November 10 partial session, 04:48:41\u201308:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
+        "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15–09:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
+        "2026-11-10": "November 10 partial session, 04:48:41–08:39:57 Pacific: 24 displayed alerts for this date, 23 retained. Displayed premiums are rounded; overlapping alerts possible.",
         "2026-11-11": "44 captured alerts from 10:22:07 through 13:06:57 PT, partial session",
         "2026-11-12": "6 captured alerts from 06:30:34 through 06:39:46 PT, partial session"
       },
@@ -2517,7 +2541,7 @@
       "complete_session": false
     }
   ],
-  "source_time": "2026/12/02 07:28:59",
+  "source_time": "2026/12/07 09:00:01",
   "source_timezone": "America/Los_Angeles",
   "capture_type": "Authenticated rendered alert table",
   "captured_rows": 250,
@@ -2534,7 +2558,7 @@
     "2026-10-30": "74 qualifying alerts through 08:14:40 Pacific; prior session reached.",
     "2026-11-04": "Partial November 4 session",
     "2026-11-06": "Partial November 6 session",
-    "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15\u201309:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
+    "2026-11-09": "Newest 50 displayed alerts, November 9, 07:06:15–09:30:10 Pacific. Partial session; rounded premium and overlapping alerts possible.",
     "2026-11-10": "13 alerts in latest capture, 12:26:46 through 13:03:27 PT; partial session",
     "2026-11-11": "128 cumulative qualifying captured alerts, 06:30:17 through 13:06:57 PT; partial session",
     "2026-11-12": "76 cumulative qualifying captured alerts, 06:30:34 through 13:14:53 PT; partial session",
@@ -2550,8 +2574,10 @@
     "2026-11-30": "94 qualifying alerts. Morning saved aggregate plus 49 later alerts; partial capture.",
     "2026-11-27": "81 qualifying captured alerts; partial session window.",
     "2026-12-01": "124 qualifying captured alerts; partial session window.",
-    "2026-12-02": "14 qualifying captured alerts; partial session window."
+    "2026-12-02": "14 qualifying captured alerts; partial session window.",
+    "2026-12-07": "72 qualifying captured alerts through 09:00 Pacific."
   },
   "exclusion_note": "3 rows in this capture fail displayed side/ask thresholds and are retained separately. Legacy aggregates are not added to overlapping raw records.",
-  "captured_at": "2026-12-02T15:39:19.097435+00:00"
+  "captured_at": "2026-12-07T17:02:00Z",
+  "published_at": "2026-12-07T17:02:00Z"
 }
