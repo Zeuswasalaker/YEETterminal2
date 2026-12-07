@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-07T17:02:00Z",
+  "captured_at": "2026-12-07T18:40:00Z",
   "flow_source": "Aggregated distinct rendered SPY Magic alert rows; repeated contracts retained, not unique whales",
   "flow_source_url": "https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&issue_types[]=ETF&issue_types[]=Index&limit=250&max_diff=0.005&min_dte=1&ticker_symbol=SPY&vol_greater_oi=true&watchlist_name=SPY%20In%20the%20Money%20Magic",
   "price_source_url": "https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&issue_types[]=ETF&issue_types[]=Index&limit=250&max_diff=0.005&min_dte=1&ticker_symbol=SPY&vol_greater_oi=true&watchlist_name=SPY%20In%20the%20Money%20Magic",
@@ -1239,7 +1239,7 @@
   "formula_version": "v2-normalized-lean-distance",
   "formula_changed_at": "2026-11-13T19:27:03.024Z",
   "pending_sessions": [],
-  "published_at": "2026-12-07T17:02:00Z",
+  "published_at": "2026-12-07T18:40:00Z",
   "wari10_sessions": [
     {
       "score": 0,
@@ -2011,27 +2011,27 @@
     },
     {
       "date": "2026-12-07",
-      "score": 4.437606400238805,
-      "call_pressure": 1302116.0105113208,
-      "put_pressure": 1632159.5720217512,
-      "weighted_call_share": 0.4437606400238805,
-      "weighted_put_call_ratio": 1.2534670942113886,
-      "premium": 4270000,
-      "call_premium": 2017000,
-      "alerts": 69,
-      "unique_contracts": 24,
-      "premium_weighted_dte": 3.2309133489461357,
-      "premium_weighted_distance": 0.0020621116690208094,
+      "score": 4.461868489506635,
+      "call_pressure": 2167368.9240672127,
+      "put_pressure": 2690167.6195678203,
+      "weighted_call_share": 0.4461868489506635,
+      "weighted_put_call_ratio": 1.2412135237777338,
+      "premium": 7030000,
+      "call_premium": 3346000,
+      "alerts": 123,
+      "unique_contracts": 27,
+      "premium_weighted_dte": 3.365860597439545,
+      "premium_weighted_distance": 0.0020604328290391143,
       "flow_start": "2026-12-07 06:32:41",
-      "flow_as_of": "2026-12-07 09:01:50",
+      "flow_as_of": "2026-12-07 10:39:43",
       "complete_session": false,
-      "spot": 721.18,
-      "index_return": -0.009476980551587855,
+      "spot": 721.5,
+      "index_return": -0.00903746841006492,
       "direction": "Put-weighted"
     }
   ],
   "wari10_model": "WARI-10 · October 23 premium-conviction specification",
   "wari10_restored_at": "2026-12-02T15:39:29.362023+00:00",
-  "wari10_coverage": "December 7 partial SPY Magic capture through 09:01:50 Pacific. No premarket rows in the capture. Rounded displayed premiums.",
+  "wari10_coverage": "December 7 partial SPY Magic capture through 10:39:43 Pacific. No premarket rows in the capture. Displayed premiums are rounded.",
   "active_model": "wari10-premium-urgency-distance"
 }
