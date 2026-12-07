@@ -1,8 +1,8 @@
 {
   "source": "Saved Unusual Whales SPY Magic alerts and Yahoo Finance SPY 1-minute prices including extended hours",
-  "captured_at": "2026-12-02T15:39:22.099730+00:00",
-  "source_time": "2026/12/02 07:38:59",
-  "spot": 737.7000122070312,
+  "captured_at": "2026-12-07T18:40:00Z",
+  "source_time": "2026/12/07 10:39:43",
+  "spot": 721.5,
   "coverage_start": "2026/10/12 10:47:23",
   "alert_count": 3053,
   "cards": [
@@ -13461,7 +13461,7 @@
     },
     {
       "contract": "752c 11/11/2026",
-      "strike": 752.0,
+      "strike": 752,
       "type": "call",
       "expiry": "11/11/2026",
       "status": "Current Prestige",
@@ -13489,7 +13489,7 @@
     },
     {
       "contract": "753c 11/11/2026",
-      "strike": 753.0,
+      "strike": 753,
       "type": "call",
       "expiry": "11/11/2026",
       "status": "Current Prestige",
@@ -13517,7 +13517,7 @@
     },
     {
       "contract": "748p 11/13/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "put",
       "expiry": "11/13/2026",
       "status": "Watching",
@@ -13542,7 +13542,7 @@
     },
     {
       "contract": "751c 11/13/2026",
-      "strike": 751.0,
+      "strike": 751,
       "type": "call",
       "expiry": "11/13/2026",
       "status": "Current Prestige",
@@ -13570,7 +13570,7 @@
     },
     {
       "contract": "748p 11/11/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "put",
       "expiry": "11/11/2026",
       "status": "Watching",
@@ -13595,7 +13595,7 @@
     },
     {
       "contract": "749c 11/11/2026",
-      "strike": 749.0,
+      "strike": 749,
       "type": "call",
       "expiry": "11/11/2026",
       "status": "Current Prestige",
@@ -13623,7 +13623,7 @@
     },
     {
       "contract": "747p 11/11/2026",
-      "strike": 747.0,
+      "strike": 747,
       "type": "put",
       "expiry": "11/11/2026",
       "status": "Watching",
@@ -13648,7 +13648,7 @@
     },
     {
       "contract": "751c 11/11/2026",
-      "strike": 751.0,
+      "strike": 751,
       "type": "call",
       "expiry": "11/11/2026",
       "status": "Current Prestige",
@@ -13676,7 +13676,7 @@
     },
     {
       "contract": "745p 11/11/2026",
-      "strike": 745.0,
+      "strike": 745,
       "type": "put",
       "expiry": "11/11/2026",
       "status": "Expired",
@@ -13701,7 +13701,7 @@
     },
     {
       "contract": "750c 11/11/2026",
-      "strike": 750.0,
+      "strike": 750,
       "type": "call",
       "expiry": "11/11/2026",
       "status": "Current Prestige",
@@ -13729,7 +13729,7 @@
     },
     {
       "contract": "744p 11/11/2026",
-      "strike": 744.0,
+      "strike": 744,
       "type": "put",
       "expiry": "11/11/2026",
       "status": "Expired",
@@ -13754,7 +13754,7 @@
     },
     {
       "contract": "746p 11/11/2026",
-      "strike": 746.0,
+      "strike": 746,
       "type": "put",
       "expiry": "11/11/2026",
       "status": "Watching",
@@ -13779,7 +13779,7 @@
     },
     {
       "contract": "749c 11/12/2026",
-      "strike": 749.0,
+      "strike": 749,
       "type": "call",
       "expiry": "11/12/2026",
       "status": "Current Prestige",
@@ -13807,7 +13807,7 @@
     },
     {
       "contract": "748c 11/13/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "call",
       "expiry": "11/13/2026",
       "status": "Watching",
@@ -13832,7 +13832,7 @@
     },
     {
       "contract": "747p 11/13/2026",
-      "strike": 747.0,
+      "strike": 747,
       "type": "put",
       "expiry": "11/13/2026",
       "status": "Watching",
@@ -13857,7 +13857,7 @@
     },
     {
       "contract": "749c 11/13/2026",
-      "strike": 749.0,
+      "strike": 749,
       "type": "call",
       "expiry": "11/13/2026",
       "status": "Current Prestige",
@@ -13885,7 +13885,7 @@
     },
     {
       "contract": "750c 11/16/2026",
-      "strike": 750.0,
+      "strike": 750,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Current Prestige",
@@ -13913,7 +13913,7 @@
     },
     {
       "contract": "748c 11/30/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "call",
       "expiry": "11/30/2026",
       "status": "Watching",
@@ -14397,7 +14397,7 @@
     },
     {
       "contract": "748c 11/27/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -14422,7 +14422,7 @@
     },
     {
       "contract": "749c 11/16/2026",
-      "strike": 749.0,
+      "strike": 749,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -14447,7 +14447,7 @@
     },
     {
       "contract": "751c 12/11/2026",
-      "strike": 751.0,
+      "strike": 751,
       "type": "call",
       "expiry": "12/11/2026",
       "status": "Watching",
@@ -14472,7 +14472,7 @@
     },
     {
       "contract": "749p 11/17/2026",
-      "strike": 749.0,
+      "strike": 749,
       "type": "put",
       "expiry": "11/17/2026",
       "status": "Current Prestige",
@@ -14500,7 +14500,7 @@
     },
     {
       "contract": "749p 11/13/2026",
-      "strike": 749.0,
+      "strike": 749,
       "type": "put",
       "expiry": "11/13/2026",
       "status": "Current Prestige",
@@ -14528,7 +14528,7 @@
     },
     {
       "contract": "754c 11/16/2026",
-      "strike": 754.0,
+      "strike": 754,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Current Prestige",
@@ -14556,7 +14556,7 @@
     },
     {
       "contract": "755c 11/13/2026",
-      "strike": 755.0,
+      "strike": 755,
       "type": "call",
       "expiry": "11/13/2026",
       "status": "Current Prestige",
@@ -14584,7 +14584,7 @@
     },
     {
       "contract": "752c 11/13/2026",
-      "strike": 752.0,
+      "strike": 752,
       "type": "call",
       "expiry": "11/13/2026",
       "status": "Watching",
@@ -14609,7 +14609,7 @@
     },
     {
       "contract": "755p 11/25/2026",
-      "strike": 755.0,
+      "strike": 755,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -14637,7 +14637,7 @@
     },
     {
       "contract": "760c 11/25/2026",
-      "strike": 760.0,
+      "strike": 760,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -14665,7 +14665,7 @@
     },
     {
       "contract": "756p 11/16/2026",
-      "strike": 756.0,
+      "strike": 756,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -14690,7 +14690,7 @@
     },
     {
       "contract": "758c 11/13/2026",
-      "strike": 758.0,
+      "strike": 758,
       "type": "call",
       "expiry": "11/13/2026",
       "status": "Watching",
@@ -14715,7 +14715,7 @@
     },
     {
       "contract": "757c 11/13/2026",
-      "strike": 757.0,
+      "strike": 757,
       "type": "call",
       "expiry": "11/13/2026",
       "status": "Watching",
@@ -14740,7 +14740,7 @@
     },
     {
       "contract": "755p 11/23/2026",
-      "strike": 755.0,
+      "strike": 755,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -14768,7 +14768,7 @@
     },
     {
       "contract": "756p 11/18/2026",
-      "strike": 756.0,
+      "strike": 756,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -14796,7 +14796,7 @@
     },
     {
       "contract": "757c 11/16/2026",
-      "strike": 757.0,
+      "strike": 757,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -14821,7 +14821,7 @@
     },
     {
       "contract": "758p 11/16/2026",
-      "strike": 758.0,
+      "strike": 758,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -14846,7 +14846,7 @@
     },
     {
       "contract": "755p 11/16/2026",
-      "strike": 755.0,
+      "strike": 755,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Current Prestige",
@@ -14874,7 +14874,7 @@
     },
     {
       "contract": "766c 11/13/2026",
-      "strike": 766.0,
+      "strike": 766,
       "type": "call",
       "expiry": "11/13/2026",
       "status": "Expired",
@@ -14899,7 +14899,7 @@
     },
     {
       "contract": "765c 11/16/2026",
-      "strike": 765.0,
+      "strike": 765,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Expired",
@@ -14924,7 +14924,7 @@
     },
     {
       "contract": "764c 11/13/2026",
-      "strike": 764.0,
+      "strike": 764,
       "type": "call",
       "expiry": "11/13/2026",
       "status": "Expired",
@@ -14949,7 +14949,7 @@
     },
     {
       "contract": "762c 11/17/2026",
-      "strike": 762.0,
+      "strike": 762,
       "type": "call",
       "expiry": "11/17/2026",
       "status": "Current Prestige",
@@ -14977,7 +14977,7 @@
     },
     {
       "contract": "764c 11/19/2026",
-      "strike": 764.0,
+      "strike": 764,
       "type": "call",
       "expiry": "11/19/2026",
       "status": "Expired",
@@ -15002,7 +15002,7 @@
     },
     {
       "contract": "763c 11/16/2026",
-      "strike": 763.0,
+      "strike": 763,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Expired",
@@ -15027,7 +15027,7 @@
     },
     {
       "contract": "762c 11/16/2026",
-      "strike": 762.0,
+      "strike": 762,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Current Prestige",
@@ -15055,7 +15055,7 @@
     },
     {
       "contract": "761c 11/16/2026",
-      "strike": 761.0,
+      "strike": 761,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -15080,7 +15080,7 @@
     },
     {
       "contract": "757p 11/23/2026",
-      "strike": 757.0,
+      "strike": 757,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -15108,7 +15108,7 @@
     },
     {
       "contract": "764c 11/18/2026",
-      "strike": 764.0,
+      "strike": 764,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Expired",
@@ -15133,7 +15133,7 @@
     },
     {
       "contract": "759p 11/16/2026",
-      "strike": 759.0,
+      "strike": 759,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -15158,7 +15158,7 @@
     },
     {
       "contract": "764c 11/16/2026",
-      "strike": 764.0,
+      "strike": 764,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Expired",
@@ -15183,7 +15183,7 @@
     },
     {
       "contract": "760c 11/16/2026",
-      "strike": 760.0,
+      "strike": 760,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -15208,7 +15208,7 @@
     },
     {
       "contract": "760c 11/17/2026",
-      "strike": 760.0,
+      "strike": 760,
       "type": "call",
       "expiry": "11/17/2026",
       "status": "Watching",
@@ -15233,7 +15233,7 @@
     },
     {
       "contract": "755p 11/18/2026",
-      "strike": 755.0,
+      "strike": 755,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -15261,7 +15261,7 @@
     },
     {
       "contract": "759c 11/16/2026",
-      "strike": 759.0,
+      "strike": 759,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -15286,7 +15286,7 @@
     },
     {
       "contract": "760c 11/18/2026",
-      "strike": 760.0,
+      "strike": 760,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -15311,7 +15311,7 @@
     },
     {
       "contract": "758c 11/20/2026",
-      "strike": 758.0,
+      "strike": 758,
       "type": "call",
       "expiry": "11/20/2026",
       "status": "Watching",
@@ -15336,7 +15336,7 @@
     },
     {
       "contract": "755p 12/04/2026",
-      "strike": 755.0,
+      "strike": 755,
       "type": "put",
       "expiry": "12/04/2026",
       "status": "Current Prestige",
@@ -15364,7 +15364,7 @@
     },
     {
       "contract": "758c 11/16/2026",
-      "strike": 758.0,
+      "strike": 758,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -15389,7 +15389,7 @@
     },
     {
       "contract": "754p 11/17/2026",
-      "strike": 754.0,
+      "strike": 754,
       "type": "put",
       "expiry": "11/17/2026",
       "status": "Current Prestige",
@@ -15417,7 +15417,7 @@
     },
     {
       "contract": "753p 11/16/2026",
-      "strike": 753.0,
+      "strike": 753,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -15442,7 +15442,7 @@
     },
     {
       "contract": "754p 11/16/2026",
-      "strike": 754.0,
+      "strike": 754,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -15467,7 +15467,7 @@
     },
     {
       "contract": "751p 11/16/2026",
-      "strike": 751.0,
+      "strike": 751,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -15492,7 +15492,7 @@
     },
     {
       "contract": "750p 11/19/2026",
-      "strike": 750.0,
+      "strike": 750,
       "type": "put",
       "expiry": "11/19/2026",
       "status": "Watching",
@@ -15517,7 +15517,7 @@
     },
     {
       "contract": "750p 11/16/2026",
-      "strike": 750.0,
+      "strike": 750,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Current Prestige",
@@ -15545,7 +15545,7 @@
     },
     {
       "contract": "753c 11/16/2026",
-      "strike": 753.0,
+      "strike": 753,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Current Prestige",
@@ -15573,7 +15573,7 @@
     },
     {
       "contract": "749p 11/16/2026",
-      "strike": 749.0,
+      "strike": 749,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -15598,7 +15598,7 @@
     },
     {
       "contract": "752c 11/23/2026",
-      "strike": 752.0,
+      "strike": 752,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -15626,7 +15626,7 @@
     },
     {
       "contract": "750p 11/23/2026",
-      "strike": 750.0,
+      "strike": 750,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -15651,7 +15651,7 @@
     },
     {
       "contract": "748p 11/16/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Current Prestige",
@@ -15679,7 +15679,7 @@
     },
     {
       "contract": "747p 11/16/2026",
-      "strike": 747.0,
+      "strike": 747,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Current Prestige",
@@ -15707,7 +15707,7 @@
     },
     {
       "contract": "752c 11/16/2026",
-      "strike": 752.0,
+      "strike": 752,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Current Prestige",
@@ -15735,7 +15735,7 @@
     },
     {
       "contract": "750p 11/18/2026",
-      "strike": 750.0,
+      "strike": 750,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -15760,7 +15760,7 @@
     },
     {
       "contract": "761p 11/20/2026",
-      "strike": 761.0,
+      "strike": 761,
       "type": "put",
       "expiry": "11/20/2026",
       "status": "Watching",
@@ -15786,7 +15786,7 @@
     },
     {
       "contract": "769p 11/20/2026",
-      "strike": 769.0,
+      "strike": 769,
       "type": "put",
       "expiry": "11/20/2026",
       "status": "Watching",
@@ -15811,7 +15811,7 @@
     },
     {
       "contract": "764p 11/20/2026",
-      "strike": 764.0,
+      "strike": 764,
       "type": "put",
       "expiry": "11/20/2026",
       "status": "Watching",
@@ -15837,7 +15837,7 @@
     },
     {
       "contract": "761c 12/18/2026",
-      "strike": 761.0,
+      "strike": 761,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Watching",
@@ -15862,7 +15862,7 @@
     },
     {
       "contract": "761c 11/20/2026",
-      "strike": 761.0,
+      "strike": 761,
       "type": "call",
       "expiry": "11/20/2026",
       "status": "Watching",
@@ -15887,7 +15887,7 @@
     },
     {
       "contract": "774c 12/18/2026",
-      "strike": 774.0,
+      "strike": 774,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Watching",
@@ -15912,7 +15912,7 @@
     },
     {
       "contract": "772p 11/30/2026",
-      "strike": 772.0,
+      "strike": 772,
       "type": "put",
       "expiry": "11/30/2026",
       "status": "Current Prestige",
@@ -15940,7 +15940,7 @@
     },
     {
       "contract": "779p 12/18/2026",
-      "strike": 779.0,
+      "strike": 779,
       "type": "put",
       "expiry": "12/18/2026",
       "status": "Watching",
@@ -15965,7 +15965,7 @@
     },
     {
       "contract": "774p 12/18/2026",
-      "strike": 774.0,
+      "strike": 774,
       "type": "put",
       "expiry": "12/18/2026",
       "status": "Current Prestige",
@@ -15993,7 +15993,7 @@
     },
     {
       "contract": "777p 11/20/2026",
-      "strike": 777.0,
+      "strike": 777,
       "type": "put",
       "expiry": "11/20/2026",
       "status": "Watching",
@@ -16018,7 +16018,7 @@
     },
     {
       "contract": "751p 12/11/2026",
-      "strike": 751.0,
+      "strike": 751,
       "type": "put",
       "expiry": "12/11/2026",
       "status": "Watching",
@@ -16043,7 +16043,7 @@
     },
     {
       "contract": "747p 12/11/2026",
-      "strike": 747.0,
+      "strike": 747,
       "type": "put",
       "expiry": "12/11/2026",
       "status": "Current Prestige",
@@ -16071,7 +16071,7 @@
     },
     {
       "contract": "752p 11/16/2026",
-      "strike": 752.0,
+      "strike": 752,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -16096,7 +16096,7 @@
     },
     {
       "contract": "755c 11/16/2026",
-      "strike": 755.0,
+      "strike": 755,
       "type": "call",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -16121,7 +16121,7 @@
     },
     {
       "contract": "755c 11/18/2026",
-      "strike": 755.0,
+      "strike": 755,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -16146,7 +16146,7 @@
     },
     {
       "contract": "758c 12/11/2026",
-      "strike": 758.0,
+      "strike": 758,
       "type": "call",
       "expiry": "12/11/2026",
       "status": "Current Prestige",
@@ -16174,7 +16174,7 @@
     },
     {
       "contract": "748p 11/17/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "put",
       "expiry": "11/17/2026",
       "status": "Watching",
@@ -16199,7 +16199,7 @@
     },
     {
       "contract": "747p 11/18/2026",
-      "strike": 747.0,
+      "strike": 747,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -16227,7 +16227,7 @@
     },
     {
       "contract": "748p 12/04/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "put",
       "expiry": "12/04/2026",
       "status": "Current Prestige",
@@ -16255,7 +16255,7 @@
     },
     {
       "contract": "746p 11/16/2026",
-      "strike": 746.0,
+      "strike": 746,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Watching",
@@ -16280,7 +16280,7 @@
     },
     {
       "contract": "750c 11/24/2026",
-      "strike": 750.0,
+      "strike": 750,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Current Prestige",
@@ -16308,7 +16308,7 @@
     },
     {
       "contract": "745p 11/16/2026",
-      "strike": 745.0,
+      "strike": 745,
       "type": "put",
       "expiry": "11/16/2026",
       "status": "Current Prestige",
@@ -16336,7 +16336,7 @@
     },
     {
       "contract": "748p 11/18/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -16364,7 +16364,7 @@
     },
     {
       "contract": "750c 11/17/2026",
-      "strike": 750.0,
+      "strike": 750,
       "type": "call",
       "expiry": "11/17/2026",
       "status": "Watching",
@@ -16389,7 +16389,7 @@
     },
     {
       "contract": "752c 11/17/2026",
-      "strike": 752.0,
+      "strike": 752,
       "type": "call",
       "expiry": "11/17/2026",
       "status": "Watching",
@@ -16414,7 +16414,7 @@
     },
     {
       "contract": "755c 11/17/2026",
-      "strike": 755.0,
+      "strike": 755,
       "type": "call",
       "expiry": "11/17/2026",
       "status": "Expired",
@@ -16439,7 +16439,7 @@
     },
     {
       "contract": "753c 11/17/2026",
-      "strike": 753.0,
+      "strike": 753,
       "type": "call",
       "expiry": "11/17/2026",
       "status": "Watching",
@@ -16464,7 +16464,7 @@
     },
     {
       "contract": "751p 11/17/2026",
-      "strike": 751.0,
+      "strike": 751,
       "type": "put",
       "expiry": "11/17/2026",
       "status": "Watching",
@@ -16489,7 +16489,7 @@
     },
     {
       "contract": "753c 11/18/2026",
-      "strike": 753.0,
+      "strike": 753,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -16514,7 +16514,7 @@
     },
     {
       "contract": "757c 11/20/2026",
-      "strike": 757.0,
+      "strike": 757,
       "type": "call",
       "expiry": "11/20/2026",
       "status": "Expired",
@@ -16539,7 +16539,7 @@
     },
     {
       "contract": "753p 11/17/2026",
-      "strike": 753.0,
+      "strike": 753,
       "type": "put",
       "expiry": "11/17/2026",
       "status": "Watching",
@@ -16564,7 +16564,7 @@
     },
     {
       "contract": "753p 11/18/2026",
-      "strike": 753.0,
+      "strike": 753,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -16589,7 +16589,7 @@
     },
     {
       "contract": "750p 11/25/2026",
-      "strike": 750.0,
+      "strike": 750,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -16617,7 +16617,7 @@
     },
     {
       "contract": "749p 11/20/2026",
-      "strike": 749.0,
+      "strike": 749,
       "type": "put",
       "expiry": "11/20/2026",
       "status": "Current Prestige",
@@ -16645,7 +16645,7 @@
     },
     {
       "contract": "755c 11/19/2026",
-      "strike": 755.0,
+      "strike": 755,
       "type": "call",
       "expiry": "11/19/2026",
       "status": "Expired",
@@ -16670,7 +16670,7 @@
     },
     {
       "contract": "754c 11/17/2026",
-      "strike": 754.0,
+      "strike": 754,
       "type": "call",
       "expiry": "11/17/2026",
       "status": "Current Prestige",
@@ -16698,7 +16698,7 @@
     },
     {
       "contract": "745p 11/17/2026",
-      "strike": 745.0,
+      "strike": 745,
       "type": "put",
       "expiry": "11/17/2026",
       "status": "Current Prestige",
@@ -16726,7 +16726,7 @@
     },
     {
       "contract": "744p 11/17/2026",
-      "strike": 744.0,
+      "strike": 744,
       "type": "put",
       "expiry": "11/17/2026",
       "status": "Watching",
@@ -16751,7 +16751,7 @@
     },
     {
       "contract": "747c 11/17/2026",
-      "strike": 747.0,
+      "strike": 747,
       "type": "call",
       "expiry": "11/17/2026",
       "status": "Watching",
@@ -16776,7 +16776,7 @@
     },
     {
       "contract": "748c 11/17/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "call",
       "expiry": "11/17/2026",
       "status": "Current Prestige",
@@ -16804,7 +16804,7 @@
     },
     {
       "contract": "744p 11/27/2026",
-      "strike": 744.0,
+      "strike": 744,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -16829,7 +16829,7 @@
     },
     {
       "contract": "745c 11/18/2026",
-      "strike": 745.0,
+      "strike": 745,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -16854,7 +16854,7 @@
     },
     {
       "contract": "741p 11/17/2026",
-      "strike": 741.0,
+      "strike": 741,
       "type": "put",
       "expiry": "11/17/2026",
       "status": "Current Prestige",
@@ -16882,7 +16882,7 @@
     },
     {
       "contract": "743p 11/17/2026",
-      "strike": 743.0,
+      "strike": 743,
       "type": "put",
       "expiry": "11/17/2026",
       "status": "Current Prestige",
@@ -16910,7 +16910,7 @@
     },
     {
       "contract": "745c 11/17/2026",
-      "strike": 745.0,
+      "strike": 745,
       "type": "call",
       "expiry": "11/17/2026",
       "status": "Watching",
@@ -16935,7 +16935,7 @@
     },
     {
       "contract": "742p 11/17/2026",
-      "strike": 742.0,
+      "strike": 742,
       "type": "put",
       "expiry": "11/17/2026",
       "status": "Current Prestige",
@@ -16963,7 +16963,7 @@
     },
     {
       "contract": "748c 11/18/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -16991,7 +16991,7 @@
     },
     {
       "contract": "742p 11/18/2026",
-      "strike": 742.0,
+      "strike": 742,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -17019,7 +17019,7 @@
     },
     {
       "contract": "744p 11/23/2026",
-      "strike": 744.0,
+      "strike": 744,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -17044,7 +17044,7 @@
     },
     {
       "contract": "746c 11/19/2026",
-      "strike": 746.0,
+      "strike": 746,
       "type": "call",
       "expiry": "11/19/2026",
       "status": "Watching",
@@ -17069,7 +17069,7 @@
     },
     {
       "contract": "745p 11/18/2026",
-      "strike": 745.0,
+      "strike": 745,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17094,7 +17094,7 @@
     },
     {
       "contract": "747p 11/25/2026",
-      "strike": 747.0,
+      "strike": 747,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -17119,7 +17119,7 @@
     },
     {
       "contract": "746p 11/17/2026",
-      "strike": 746.0,
+      "strike": 746,
       "type": "put",
       "expiry": "11/17/2026",
       "status": "Watching",
@@ -17144,7 +17144,7 @@
     },
     {
       "contract": "734c 11/18/2026",
-      "strike": 734.0,
+      "strike": 734,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17169,7 +17169,7 @@
     },
     {
       "contract": "731p 11/18/2026",
-      "strike": 731.0,
+      "strike": 731,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17194,7 +17194,7 @@
     },
     {
       "contract": "731p 11/27/2026",
-      "strike": 731.0,
+      "strike": 731,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -17219,7 +17219,7 @@
     },
     {
       "contract": "732c 11/18/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -17247,7 +17247,7 @@
     },
     {
       "contract": "734c 11/20/2026",
-      "strike": 734.0,
+      "strike": 734,
       "type": "call",
       "expiry": "11/20/2026",
       "status": "Current Prestige",
@@ -17275,7 +17275,7 @@
     },
     {
       "contract": "731p 11/19/2026",
-      "strike": 731.0,
+      "strike": 731,
       "type": "put",
       "expiry": "11/19/2026",
       "status": "Watching",
@@ -17300,7 +17300,7 @@
     },
     {
       "contract": "730c 11/18/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17325,7 +17325,7 @@
     },
     {
       "contract": "731c 11/18/2026",
-      "strike": 731.0,
+      "strike": 731,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -17353,7 +17353,7 @@
     },
     {
       "contract": "730p 11/18/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17378,7 +17378,7 @@
     },
     {
       "contract": "729p 11/18/2026",
-      "strike": 729.0,
+      "strike": 729,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17403,7 +17403,7 @@
     },
     {
       "contract": "728p 11/18/2026",
-      "strike": 728.0,
+      "strike": 728,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17428,7 +17428,7 @@
     },
     {
       "contract": "729c 11/18/2026",
-      "strike": 729.0,
+      "strike": 729,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17453,7 +17453,7 @@
     },
     {
       "contract": "732c 12/11/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "call",
       "expiry": "12/11/2026",
       "status": "Current Prestige",
@@ -17481,7 +17481,7 @@
     },
     {
       "contract": "730p 11/19/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "put",
       "expiry": "11/19/2026",
       "status": "Watching",
@@ -17506,7 +17506,7 @@
     },
     {
       "contract": "731c 11/20/2026",
-      "strike": 731.0,
+      "strike": 731,
       "type": "call",
       "expiry": "11/20/2026",
       "status": "Watching",
@@ -17531,7 +17531,7 @@
     },
     {
       "contract": "732c 11/20/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "call",
       "expiry": "11/20/2026",
       "status": "Current Prestige",
@@ -17559,7 +17559,7 @@
     },
     {
       "contract": "733c 11/19/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "call",
       "expiry": "11/19/2026",
       "status": "Current Prestige",
@@ -17587,7 +17587,7 @@
     },
     {
       "contract": "728p 11/19/2026",
-      "strike": 728.0,
+      "strike": 728,
       "type": "put",
       "expiry": "11/19/2026",
       "status": "Current Prestige",
@@ -17615,7 +17615,7 @@
     },
     {
       "contract": "731c 11/19/2026",
-      "strike": 731.0,
+      "strike": 731,
       "type": "call",
       "expiry": "11/19/2026",
       "status": "Watching",
@@ -17640,7 +17640,7 @@
     },
     {
       "contract": "732p 11/18/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17665,7 +17665,7 @@
     },
     {
       "contract": "733c 11/18/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17693,7 +17693,7 @@
     },
     {
       "contract": "735c 11/19/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "call",
       "expiry": "11/19/2026",
       "status": "Current Prestige",
@@ -17721,7 +17721,7 @@
     },
     {
       "contract": "730c 11/20/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "call",
       "expiry": "11/20/2026",
       "status": "Watching",
@@ -17746,7 +17746,7 @@
     },
     {
       "contract": "728c 11/18/2026",
-      "strike": 728.0,
+      "strike": 728,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17771,7 +17771,7 @@
     },
     {
       "contract": "727p 11/18/2026",
-      "strike": 727.0,
+      "strike": 727,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -17799,7 +17799,7 @@
     },
     {
       "contract": "732c 11/19/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "call",
       "expiry": "11/19/2026",
       "status": "Current Prestige",
@@ -17827,7 +17827,7 @@
     },
     {
       "contract": "730c 11/23/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -17852,7 +17852,7 @@
     },
     {
       "contract": "726p 11/18/2026",
-      "strike": 726.0,
+      "strike": 726,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Expired",
@@ -17877,7 +17877,7 @@
     },
     {
       "contract": "733p 11/18/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -17902,7 +17902,7 @@
     },
     {
       "contract": "736c 11/18/2026",
-      "strike": 736.0,
+      "strike": 736,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -17930,7 +17930,7 @@
     },
     {
       "contract": "735c 11/18/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -17958,7 +17958,7 @@
     },
     {
       "contract": "738c 11/18/2026",
-      "strike": 738.0,
+      "strike": 738,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -17986,7 +17986,7 @@
     },
     {
       "contract": "734p 11/27/2026",
-      "strike": 734.0,
+      "strike": 734,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -18011,7 +18011,7 @@
     },
     {
       "contract": "735p 11/18/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -18039,7 +18039,7 @@
     },
     {
       "contract": "741c 11/23/2026",
-      "strike": 741.0,
+      "strike": 741,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Expired",
@@ -18064,7 +18064,7 @@
     },
     {
       "contract": "740c 11/18/2026",
-      "strike": 740.0,
+      "strike": 740,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -18089,7 +18089,7 @@
     },
     {
       "contract": "738p 11/18/2026",
-      "strike": 738.0,
+      "strike": 738,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -18117,7 +18117,7 @@
     },
     {
       "contract": "743c 11/18/2026",
-      "strike": 743.0,
+      "strike": 743,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -18145,7 +18145,7 @@
     },
     {
       "contract": "743c 12/18/2026",
-      "strike": 743.0,
+      "strike": 743,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Current Prestige",
@@ -18173,7 +18173,7 @@
     },
     {
       "contract": "742c 11/25/2026",
-      "strike": 742.0,
+      "strike": 742,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -18201,7 +18201,7 @@
     },
     {
       "contract": "740p 11/18/2026",
-      "strike": 740.0,
+      "strike": 740,
       "type": "put",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -18226,7 +18226,7 @@
     },
     {
       "contract": "742c 11/18/2026",
-      "strike": 742.0,
+      "strike": 742,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Watching",
@@ -18254,7 +18254,7 @@
     },
     {
       "contract": "742c 12/18/2026",
-      "strike": 742.0,
+      "strike": 742,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Watching",
@@ -18282,7 +18282,7 @@
     },
     {
       "contract": "735p 11/19/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "put",
       "expiry": "11/19/2026",
       "status": "Current Prestige",
@@ -18310,7 +18310,7 @@
     },
     {
       "contract": "741c 11/19/2026",
-      "strike": 741.0,
+      "strike": 741,
       "type": "call",
       "expiry": "11/19/2026",
       "status": "Watching",
@@ -18338,7 +18338,7 @@
     },
     {
       "contract": "741p 12/11/2026",
-      "strike": 741.0,
+      "strike": 741,
       "type": "put",
       "expiry": "12/11/2026",
       "status": "Watching",
@@ -18363,7 +18363,7 @@
     },
     {
       "contract": "745c 11/20/2026",
-      "strike": 745.0,
+      "strike": 745,
       "type": "call",
       "expiry": "11/20/2026",
       "status": "Current Prestige",
@@ -18391,7 +18391,7 @@
     },
     {
       "contract": "742p 11/19/2026",
-      "strike": 742.0,
+      "strike": 742,
       "type": "put",
       "expiry": "11/19/2026",
       "status": "Watching",
@@ -18416,7 +18416,7 @@
     },
     {
       "contract": "746c 11/23/2026",
-      "strike": 746.0,
+      "strike": 746,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -18444,7 +18444,7 @@
     },
     {
       "contract": "746c 11/27/2026",
-      "strike": 746.0,
+      "strike": 746,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Current Prestige",
@@ -18472,7 +18472,7 @@
     },
     {
       "contract": "746c 11/25/2026",
-      "strike": 746.0,
+      "strike": 746,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -18500,7 +18500,7 @@
     },
     {
       "contract": "747c 11/18/2026",
-      "strike": 747.0,
+      "strike": 747,
       "type": "call",
       "expiry": "11/18/2026",
       "status": "Current Prestige",
@@ -18528,7 +18528,7 @@
     },
     {
       "contract": "748c 12/18/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Current Prestige",
@@ -18556,7 +18556,7 @@
     },
     {
       "contract": "748c 11/20/2026",
-      "strike": 748.0,
+      "strike": 748,
       "type": "call",
       "expiry": "11/20/2026",
       "status": "Current Prestige",
@@ -18584,7 +18584,7 @@
     },
     {
       "contract": "747c 12/31/2026",
-      "strike": 747.0,
+      "strike": 747,
       "type": "call",
       "expiry": "12/31/2026",
       "status": "Current Prestige",
@@ -18612,7 +18612,7 @@
     },
     {
       "contract": "742p 11/23/2026",
-      "strike": 742.0,
+      "strike": 742,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -18640,7 +18640,7 @@
     },
     {
       "contract": "729p 11/19/2026",
-      "strike": 729.0,
+      "strike": 729,
       "type": "put",
       "expiry": "11/19/2026",
       "status": "Current Prestige",
@@ -18668,7 +18668,7 @@
     },
     {
       "contract": "732p 11/19/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "put",
       "expiry": "11/19/2026",
       "status": "Watching",
@@ -18693,7 +18693,7 @@
     },
     {
       "contract": "734c 11/19/2026",
-      "strike": 734.0,
+      "strike": 734,
       "type": "call",
       "expiry": "11/19/2026",
       "status": "Watching",
@@ -18721,7 +18721,7 @@
     },
     {
       "contract": "734c 12/18/2026",
-      "strike": 734.0,
+      "strike": 734,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Watching",
@@ -18749,7 +18749,7 @@
     },
     {
       "contract": "733p 11/19/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "put",
       "expiry": "11/19/2026",
       "status": "Watching",
@@ -18774,7 +18774,7 @@
     },
     {
       "contract": "732p 11/23/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -18799,7 +18799,7 @@
     },
     {
       "contract": "735c 11/20/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "call",
       "expiry": "11/20/2026",
       "status": "Watching",
@@ -18827,7 +18827,7 @@
     },
     {
       "contract": "733c 11/27/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -18852,7 +18852,7 @@
     },
     {
       "contract": "732c 11/27/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -18880,7 +18880,7 @@
     },
     {
       "contract": "729c 11/19/2026",
-      "strike": 729.0,
+      "strike": 729,
       "type": "call",
       "expiry": "11/19/2026",
       "status": "Watching",
@@ -18905,7 +18905,7 @@
     },
     {
       "contract": "731p 11/20/2026",
-      "strike": 731.0,
+      "strike": 731,
       "type": "put",
       "expiry": "11/20/2026",
       "status": "Watching",
@@ -18930,7 +18930,7 @@
     },
     {
       "contract": "733c 11/20/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "call",
       "expiry": "11/20/2026",
       "status": "Current Prestige",
@@ -18958,7 +18958,7 @@
     },
     {
       "contract": "714c 12/18/2026",
-      "strike": 714.0,
+      "strike": 714,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Watching",
@@ -18983,7 +18983,7 @@
     },
     {
       "contract": "713c 11/23/2026",
-      "strike": 713.0,
+      "strike": 713,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -19008,7 +19008,7 @@
     },
     {
       "contract": "718c 11/23/2026",
-      "strike": 718.0,
+      "strike": 718,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -19017,7 +19017,7 @@
       "last": "2026/11/20 07:12:30",
       "last_side": "ASK",
       "last_premium": "$51,000",
-      "last_price": 5.0,
+      "last_price": 5,
       "classification_audit": [
         {
           "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
@@ -19036,7 +19036,7 @@
     },
     {
       "contract": "720c 12/18/2026",
-      "strike": 720.0,
+      "strike": 720,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Current Prestige",
@@ -19064,7 +19064,7 @@
     },
     {
       "contract": "717c 11/23/2026",
-      "strike": 717.0,
+      "strike": 717,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -19089,7 +19089,7 @@
     },
     {
       "contract": "715p 11/23/2026",
-      "strike": 715.0,
+      "strike": 715,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -19114,7 +19114,7 @@
     },
     {
       "contract": "714p 11/23/2026",
-      "strike": 714.0,
+      "strike": 714,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -19142,7 +19142,7 @@
     },
     {
       "contract": "720c 11/24/2026",
-      "strike": 720.0,
+      "strike": 720,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Current Prestige",
@@ -19170,7 +19170,7 @@
     },
     {
       "contract": "722c 12/18/2026",
-      "strike": 722.0,
+      "strike": 722,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Current Prestige",
@@ -19198,7 +19198,7 @@
     },
     {
       "contract": "717p 11/27/2026",
-      "strike": 717.0,
+      "strike": 717,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -19223,7 +19223,7 @@
     },
     {
       "contract": "720c 11/27/2026",
-      "strike": 720.0,
+      "strike": 720,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -19248,7 +19248,7 @@
     },
     {
       "contract": "718p 11/23/2026",
-      "strike": 718.0,
+      "strike": 718,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -19276,7 +19276,7 @@
     },
     {
       "contract": "725c 12/04/2026",
-      "strike": 725.0,
+      "strike": 725,
       "type": "call",
       "expiry": "12/04/2026",
       "status": "Current Prestige",
@@ -19304,7 +19304,7 @@
     },
     {
       "contract": "723c 11/25/2026",
-      "strike": 723.0,
+      "strike": 723,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -19332,7 +19332,7 @@
     },
     {
       "contract": "723p 11/27/2026",
-      "strike": 723.0,
+      "strike": 723,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -19357,7 +19357,7 @@
     },
     {
       "contract": "724p 11/23/2026",
-      "strike": 724.0,
+      "strike": 724,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -19382,7 +19382,7 @@
     },
     {
       "contract": "720c 12/03/2026",
-      "strike": 720.0,
+      "strike": 720,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -19407,7 +19407,7 @@
     },
     {
       "contract": "722c 11/23/2026",
-      "strike": 722.0,
+      "strike": 722,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -19435,7 +19435,7 @@
     },
     {
       "contract": "725p 11/23/2026",
-      "strike": 725.0,
+      "strike": 725,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -19460,7 +19460,7 @@
     },
     {
       "contract": "728c 11/27/2026",
-      "strike": 728.0,
+      "strike": 728,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Current Prestige",
@@ -19488,7 +19488,7 @@
     },
     {
       "contract": "727p 11/23/2026",
-      "strike": 727.0,
+      "strike": 727,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -19513,7 +19513,7 @@
     },
     {
       "contract": "730c 11/25/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -19541,7 +19541,7 @@
     },
     {
       "contract": "730c 12/03/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -19569,7 +19569,7 @@
     },
     {
       "contract": "729c 12/11/2026",
-      "strike": 729.0,
+      "strike": 729,
       "type": "call",
       "expiry": "12/11/2026",
       "status": "Watching",
@@ -19594,7 +19594,7 @@
     },
     {
       "contract": "728c 12/02/2026",
-      "strike": 728.0,
+      "strike": 728,
       "type": "call",
       "expiry": "12/02/2026",
       "status": "Watching",
@@ -19619,7 +19619,7 @@
     },
     {
       "contract": "739c 11/23/2026",
-      "strike": 739.0,
+      "strike": 739,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Expired",
@@ -19644,7 +19644,7 @@
     },
     {
       "contract": "734p 11/25/2026",
-      "strike": 734.0,
+      "strike": 734,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -19672,7 +19672,7 @@
     },
     {
       "contract": "733c 12/04/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "call",
       "expiry": "12/04/2026",
       "status": "Watching",
@@ -19697,7 +19697,7 @@
     },
     {
       "contract": "727p 11/27/2026",
-      "strike": 727.0,
+      "strike": 727,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Current Prestige",
@@ -19725,7 +19725,7 @@
     },
     {
       "contract": "730p 11/24/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -19750,7 +19750,7 @@
     },
     {
       "contract": "733p 11/25/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -19775,7 +19775,7 @@
     },
     {
       "contract": "733c 11/24/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -19800,7 +19800,7 @@
     },
     {
       "contract": "733c 11/23/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -19828,7 +19828,7 @@
     },
     {
       "contract": "695c 12/18/2026",
-      "strike": 695.0,
+      "strike": 695,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Watching",
@@ -19856,7 +19856,7 @@
     },
     {
       "contract": "691p 11/23/2026",
-      "strike": 691.0,
+      "strike": 691,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -19884,7 +19884,7 @@
     },
     {
       "contract": "694c 11/24/2026",
-      "strike": 694.0,
+      "strike": 694,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -19912,7 +19912,7 @@
     },
     {
       "contract": "690p 11/25/2026",
-      "strike": 690.0,
+      "strike": 690,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -19940,7 +19940,7 @@
     },
     {
       "contract": "695c 11/25/2026",
-      "strike": 695.0,
+      "strike": 695,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -19968,7 +19968,7 @@
     },
     {
       "contract": "695p 11/23/2026",
-      "strike": 695.0,
+      "strike": 695,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -19993,7 +19993,7 @@
     },
     {
       "contract": "695p 11/24/2026",
-      "strike": 695.0,
+      "strike": 695,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -20018,7 +20018,7 @@
     },
     {
       "contract": "691p 11/24/2026",
-      "strike": 691.0,
+      "strike": 691,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Current Prestige",
@@ -20046,7 +20046,7 @@
     },
     {
       "contract": "696c 11/23/2026",
-      "strike": 696.0,
+      "strike": 696,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -20071,7 +20071,7 @@
     },
     {
       "contract": "693p 11/25/2026",
-      "strike": 693.0,
+      "strike": 693,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -20099,7 +20099,7 @@
     },
     {
       "contract": "695c 11/23/2026",
-      "strike": 695.0,
+      "strike": 695,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -20124,7 +20124,7 @@
     },
     {
       "contract": "693p 11/23/2026",
-      "strike": 693.0,
+      "strike": 693,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -20152,7 +20152,7 @@
     },
     {
       "contract": "697c 11/23/2026",
-      "strike": 697.0,
+      "strike": 697,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -20180,7 +20180,7 @@
     },
     {
       "contract": "693p 11/27/2026",
-      "strike": 693.0,
+      "strike": 693,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Current Prestige",
@@ -20208,7 +20208,7 @@
     },
     {
       "contract": "695p 11/27/2026",
-      "strike": 695.0,
+      "strike": 695,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -20233,7 +20233,7 @@
     },
     {
       "contract": "698c 11/23/2026",
-      "strike": 698.0,
+      "strike": 698,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -20261,7 +20261,7 @@
     },
     {
       "contract": "700c 11/27/2026",
-      "strike": 700.0,
+      "strike": 700,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -20286,7 +20286,7 @@
     },
     {
       "contract": "699c 11/25/2026",
-      "strike": 699.0,
+      "strike": 699,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -20314,7 +20314,7 @@
     },
     {
       "contract": "701c 12/18/2026",
-      "strike": 701.0,
+      "strike": 701,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Current Prestige",
@@ -20342,7 +20342,7 @@
     },
     {
       "contract": "700c 12/04/2026",
-      "strike": 700.0,
+      "strike": 700,
       "type": "call",
       "expiry": "12/04/2026",
       "status": "Current Prestige",
@@ -20370,7 +20370,7 @@
     },
     {
       "contract": "698p 11/23/2026",
-      "strike": 698.0,
+      "strike": 698,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -20398,7 +20398,7 @@
     },
     {
       "contract": "699p 11/23/2026",
-      "strike": 699.0,
+      "strike": 699,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -20426,7 +20426,7 @@
     },
     {
       "contract": "700p 11/23/2026",
-      "strike": 700.0,
+      "strike": 700,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -20454,7 +20454,7 @@
     },
     {
       "contract": "702c 11/23/2026",
-      "strike": 702.0,
+      "strike": 702,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -20479,7 +20479,7 @@
     },
     {
       "contract": "701p 11/23/2026",
-      "strike": 701.0,
+      "strike": 701,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -20504,7 +20504,7 @@
     },
     {
       "contract": "703c 12/18/2026",
-      "strike": 703.0,
+      "strike": 703,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Watching",
@@ -20530,7 +20530,7 @@
     },
     {
       "contract": "704c 11/23/2026",
-      "strike": 704.0,
+      "strike": 704,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -20558,7 +20558,7 @@
     },
     {
       "contract": "706c 11/23/2026",
-      "strike": 706.0,
+      "strike": 706,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -20584,7 +20584,7 @@
     },
     {
       "contract": "698p 11/24/2026",
-      "strike": 698.0,
+      "strike": 698,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Current Prestige",
@@ -20612,7 +20612,7 @@
     },
     {
       "contract": "701c 11/24/2026",
-      "strike": 701.0,
+      "strike": 701,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -20637,7 +20637,7 @@
     },
     {
       "contract": "701c 11/23/2026",
-      "strike": 701.0,
+      "strike": 701,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -20662,7 +20662,7 @@
     },
     {
       "contract": "703c 11/23/2026",
-      "strike": 703.0,
+      "strike": 703,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -20690,7 +20690,7 @@
     },
     {
       "contract": "700p 12/01/2026",
-      "strike": 700.0,
+      "strike": 700,
       "type": "put",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -20715,7 +20715,7 @@
     },
     {
       "contract": "700p 11/24/2026",
-      "strike": 700.0,
+      "strike": 700,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -20740,7 +20740,7 @@
     },
     {
       "contract": "705c 11/27/2026",
-      "strike": 705.0,
+      "strike": 705,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Current Prestige",
@@ -20768,7 +20768,7 @@
     },
     {
       "contract": "702p 11/23/2026",
-      "strike": 702.0,
+      "strike": 702,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -20796,7 +20796,7 @@
     },
     {
       "contract": "705c 11/23/2026",
-      "strike": 705.0,
+      "strike": 705,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -20824,7 +20824,7 @@
     },
     {
       "contract": "703p 11/23/2026",
-      "strike": 703.0,
+      "strike": 703,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -20849,7 +20849,7 @@
     },
     {
       "contract": "702p 11/25/2026",
-      "strike": 702.0,
+      "strike": 702,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -20874,7 +20874,7 @@
     },
     {
       "contract": "705c 11/24/2026",
-      "strike": 705.0,
+      "strike": 705,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Current Prestige",
@@ -20902,7 +20902,7 @@
     },
     {
       "contract": "704p 11/23/2026",
-      "strike": 704.0,
+      "strike": 704,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -20927,7 +20927,7 @@
     },
     {
       "contract": "707c 11/24/2026",
-      "strike": 707.0,
+      "strike": 707,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Current Prestige",
@@ -20955,7 +20955,7 @@
     },
     {
       "contract": "703p 11/25/2026",
-      "strike": 703.0,
+      "strike": 703,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -20980,7 +20980,7 @@
     },
     {
       "contract": "708c 12/18/2026",
-      "strike": 708.0,
+      "strike": 708,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Current Prestige",
@@ -21008,7 +21008,7 @@
     },
     {
       "contract": "710c 11/23/2026",
-      "strike": 710.0,
+      "strike": 710,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -21036,7 +21036,7 @@
     },
     {
       "contract": "708p 11/23/2026",
-      "strike": 708.0,
+      "strike": 708,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -21061,7 +21061,7 @@
     },
     {
       "contract": "710c 11/27/2026",
-      "strike": 710.0,
+      "strike": 710,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Current Prestige",
@@ -21089,7 +21089,7 @@
     },
     {
       "contract": "706p 12/01/2026",
-      "strike": 706.0,
+      "strike": 706,
       "type": "put",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -21114,7 +21114,7 @@
     },
     {
       "contract": "706c 12/03/2026",
-      "strike": 706.0,
+      "strike": 706,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -21139,7 +21139,7 @@
     },
     {
       "contract": "708p 11/25/2026",
-      "strike": 708.0,
+      "strike": 708,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -21164,7 +21164,7 @@
     },
     {
       "contract": "712c 11/30/2026",
-      "strike": 712.0,
+      "strike": 712,
       "type": "call",
       "expiry": "11/30/2026",
       "status": "Current Prestige",
@@ -21192,7 +21192,7 @@
     },
     {
       "contract": "711p 11/23/2026",
-      "strike": 711.0,
+      "strike": 711,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -21217,7 +21217,7 @@
     },
     {
       "contract": "710p 11/23/2026",
-      "strike": 710.0,
+      "strike": 710,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -21242,7 +21242,7 @@
     },
     {
       "contract": "720c 11/23/2026",
-      "strike": 720.0,
+      "strike": 720,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -21270,7 +21270,7 @@
     },
     {
       "contract": "716c 11/23/2026",
-      "strike": 716.0,
+      "strike": 716,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -21295,7 +21295,7 @@
     },
     {
       "contract": "713p 11/23/2026",
-      "strike": 713.0,
+      "strike": 713,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -21323,7 +21323,7 @@
     },
     {
       "contract": "712p 11/23/2026",
-      "strike": 712.0,
+      "strike": 712,
       "type": "put",
       "expiry": "11/23/2026",
       "status": "Current Prestige",
@@ -21332,7 +21332,7 @@
       "last": "2026/11/20 06:49:33",
       "last_side": "ASK",
       "last_premium": "$304,000",
-      "last_price": 6.0,
+      "last_price": 6,
       "classification_audit": [
         {
           "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
@@ -21351,7 +21351,7 @@
     },
     {
       "contract": "715c 11/23/2026",
-      "strike": 715.0,
+      "strike": 715,
       "type": "call",
       "expiry": "11/23/2026",
       "status": "Watching",
@@ -21376,7 +21376,7 @@
     },
     {
       "contract": "710p 12/03/2026",
-      "strike": 710.0,
+      "strike": 710,
       "type": "put",
       "expiry": "12/03/2026",
       "status": "Current Prestige",
@@ -21404,7 +21404,7 @@
     },
     {
       "contract": "725c 11/24/2026",
-      "strike": 725.0,
+      "strike": 725,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -21429,7 +21429,7 @@
     },
     {
       "contract": "724p 11/25/2026",
-      "strike": 724.0,
+      "strike": 724,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -21454,7 +21454,7 @@
     },
     {
       "contract": "723p 11/24/2026",
-      "strike": 723.0,
+      "strike": 723,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Current Prestige",
@@ -21482,7 +21482,7 @@
     },
     {
       "contract": "725c 11/30/2026",
-      "strike": 725.0,
+      "strike": 725,
       "type": "call",
       "expiry": "11/30/2026",
       "status": "Watching",
@@ -21507,7 +21507,7 @@
     },
     {
       "contract": "721p 11/24/2026",
-      "strike": 721.0,
+      "strike": 721,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -21535,7 +21535,7 @@
     },
     {
       "contract": "722p 12/02/2026",
-      "strike": 722.0,
+      "strike": 722,
       "type": "put",
       "expiry": "12/02/2026",
       "status": "Current Prestige",
@@ -21563,7 +21563,7 @@
     },
     {
       "contract": "728c 11/24/2026",
-      "strike": 728.0,
+      "strike": 728,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Expired",
@@ -21588,7 +21588,7 @@
     },
     {
       "contract": "725p 11/24/2026",
-      "strike": 725.0,
+      "strike": 725,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -21613,7 +21613,7 @@
     },
     {
       "contract": "724p 11/24/2026",
-      "strike": 724.0,
+      "strike": 724,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -21638,7 +21638,7 @@
     },
     {
       "contract": "728c 11/25/2026",
-      "strike": 728.0,
+      "strike": 728,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Expired",
@@ -21663,7 +21663,7 @@
     },
     {
       "contract": "729c 11/24/2026",
-      "strike": 729.0,
+      "strike": 729,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Expired",
@@ -21686,7 +21686,7 @@
     },
     {
       "contract": "720p 11/24/2026",
-      "strike": 720.0,
+      "strike": 720,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Current Prestige",
@@ -21714,7 +21714,7 @@
     },
     {
       "contract": "718p 11/24/2026",
-      "strike": 718.0,
+      "strike": 718,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -21739,7 +21739,7 @@
     },
     {
       "contract": "718c 11/24/2026",
-      "strike": 718.0,
+      "strike": 718,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -21748,7 +21748,7 @@
       "last": "2026/11/23 06:53:38",
       "last_side": "ASK",
       "last_premium": "$363,000",
-      "last_price": 7.0,
+      "last_price": 7,
       "classification_audit": [
         {
           "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
@@ -21764,7 +21764,7 @@
     },
     {
       "contract": "717p 11/24/2026",
-      "strike": 717.0,
+      "strike": 717,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -21789,7 +21789,7 @@
     },
     {
       "contract": "716p 11/24/2026",
-      "strike": 716.0,
+      "strike": 716,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -21814,7 +21814,7 @@
     },
     {
       "contract": "690c 11/24/2026",
-      "strike": 690.0,
+      "strike": 690,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -21823,7 +21823,7 @@
       "last": "2026/11/20 12:59:41",
       "last_side": "ASK",
       "last_premium": "$122,000",
-      "last_price": 12.0,
+      "last_price": 12,
       "classification_audit": [
         {
           "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
@@ -21839,7 +21839,7 @@
     },
     {
       "contract": "690p 11/24/2026",
-      "strike": 690.0,
+      "strike": 690,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -21864,7 +21864,7 @@
     },
     {
       "contract": "689p 11/24/2026",
-      "strike": 689.0,
+      "strike": 689,
       "type": "put",
       "expiry": "11/24/2026",
       "status": "Watching",
@@ -21889,7 +21889,7 @@
     },
     {
       "contract": "695c 11/24/2026",
-      "strike": 695.0,
+      "strike": 695,
       "type": "call",
       "expiry": "11/24/2026",
       "status": "Current Prestige",
@@ -21917,7 +21917,7 @@
     },
     {
       "contract": "690p 12/11/2026",
-      "strike": 690.0,
+      "strike": 690,
       "type": "put",
       "expiry": "12/11/2026",
       "status": "Watching",
@@ -21942,7 +21942,7 @@
     },
     {
       "contract": "717p 11/25/2026",
-      "strike": 717.0,
+      "strike": 717,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -21967,7 +21967,7 @@
     },
     {
       "contract": "722c 11/27/2026",
-      "strike": 722.0,
+      "strike": 722,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Current Prestige",
@@ -21995,7 +21995,7 @@
     },
     {
       "contract": "717p 11/30/2026",
-      "strike": 717.0,
+      "strike": 717,
       "type": "put",
       "expiry": "11/30/2026",
       "status": "Watching",
@@ -22020,7 +22020,7 @@
     },
     {
       "contract": "722c 11/25/2026",
-      "strike": 722.0,
+      "strike": 722,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -22048,7 +22048,7 @@
     },
     {
       "contract": "719c 11/27/2026",
-      "strike": 719.0,
+      "strike": 719,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -22073,7 +22073,7 @@
     },
     {
       "contract": "715p 11/25/2026",
-      "strike": 715.0,
+      "strike": 715,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -22098,7 +22098,7 @@
     },
     {
       "contract": "720c 11/25/2026",
-      "strike": 720.0,
+      "strike": 720,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -22126,7 +22126,7 @@
     },
     {
       "contract": "721c 11/25/2026",
-      "strike": 721.0,
+      "strike": 721,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -22154,7 +22154,7 @@
     },
     {
       "contract": "716p 11/25/2026",
-      "strike": 716.0,
+      "strike": 716,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -22179,7 +22179,7 @@
     },
     {
       "contract": "719p 11/27/2026",
-      "strike": 719.0,
+      "strike": 719,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -22204,7 +22204,7 @@
     },
     {
       "contract": "718p 11/25/2026",
-      "strike": 718.0,
+      "strike": 718,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -22229,7 +22229,7 @@
     },
     {
       "contract": "719p 11/25/2026",
-      "strike": 719.0,
+      "strike": 719,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -22254,7 +22254,7 @@
     },
     {
       "contract": "715p 12/04/2026",
-      "strike": 715.0,
+      "strike": 715,
       "type": "put",
       "expiry": "12/04/2026",
       "status": "Current Prestige",
@@ -22282,7 +22282,7 @@
     },
     {
       "contract": "719c 11/25/2026",
-      "strike": 719.0,
+      "strike": 719,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -22307,7 +22307,7 @@
     },
     {
       "contract": "714p 11/25/2026",
-      "strike": 714.0,
+      "strike": 714,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -22335,7 +22335,7 @@
     },
     {
       "contract": "712p 11/25/2026",
-      "strike": 712.0,
+      "strike": 712,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -22363,7 +22363,7 @@
     },
     {
       "contract": "719c 12/03/2026",
-      "strike": 719.0,
+      "strike": 719,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Current Prestige",
@@ -22391,7 +22391,7 @@
     },
     {
       "contract": "713p 11/25/2026",
-      "strike": 713.0,
+      "strike": 713,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -22419,7 +22419,7 @@
     },
     {
       "contract": "711p 11/25/2026",
-      "strike": 711.0,
+      "strike": 711,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -22428,7 +22428,7 @@
       "last": "2026/11/24 08:14:20",
       "last_side": "ASK",
       "last_premium": "$54,000",
-      "last_price": 5.0,
+      "last_price": 5,
       "classification_audit": [
         {
           "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
@@ -22447,7 +22447,7 @@
     },
     {
       "contract": "715c 11/25/2026",
-      "strike": 715.0,
+      "strike": 715,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -22472,7 +22472,7 @@
     },
     {
       "contract": "716c 11/25/2026",
-      "strike": 716.0,
+      "strike": 716,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -22497,7 +22497,7 @@
     },
     {
       "contract": "714c 12/04/2026",
-      "strike": 714.0,
+      "strike": 714,
       "type": "call",
       "expiry": "12/04/2026",
       "status": "Watching",
@@ -22522,7 +22522,7 @@
     },
     {
       "contract": "714c 11/25/2026",
-      "strike": 714.0,
+      "strike": 714,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -22547,7 +22547,7 @@
     },
     {
       "contract": "716c 11/27/2026",
-      "strike": 716.0,
+      "strike": 716,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -22572,7 +22572,7 @@
     },
     {
       "contract": "717c 11/25/2026",
-      "strike": 717.0,
+      "strike": 717,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Current Prestige",
@@ -22600,7 +22600,7 @@
     },
     {
       "contract": "719c 12/04/2026",
-      "strike": 719.0,
+      "strike": 719,
       "type": "call",
       "expiry": "12/04/2026",
       "status": "Current Prestige",
@@ -22628,7 +22628,7 @@
     },
     {
       "contract": "714p 11/27/2026",
-      "strike": 714.0,
+      "strike": 714,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -22653,7 +22653,7 @@
     },
     {
       "contract": "720c 12/08/2026",
-      "strike": 720.0,
+      "strike": 720,
       "type": "call",
       "expiry": "12/08/2026",
       "status": "Current Prestige",
@@ -22681,7 +22681,7 @@
     },
     {
       "contract": "726c 11/25/2026",
-      "strike": 726.0,
+      "strike": 726,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Expired",
@@ -22706,7 +22706,7 @@
     },
     {
       "contract": "724c 11/25/2026",
-      "strike": 724.0,
+      "strike": 724,
       "type": "call",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -22731,7 +22731,7 @@
     },
     {
       "contract": "722p 11/25/2026",
-      "strike": 722.0,
+      "strike": 722,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -22756,7 +22756,7 @@
     },
     {
       "contract": "725c 12/11/2026",
-      "strike": 725.0,
+      "strike": 725,
       "type": "call",
       "expiry": "12/11/2026",
       "status": "Watching",
@@ -22781,7 +22781,7 @@
     },
     {
       "contract": "724p 12/01/2026",
-      "strike": 724.0,
+      "strike": 724,
       "type": "put",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -22806,7 +22806,7 @@
     },
     {
       "contract": "723c 11/27/2026",
-      "strike": 723.0,
+      "strike": 723,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -22831,7 +22831,7 @@
     },
     {
       "contract": "721p 11/30/2026",
-      "strike": 721.0,
+      "strike": 721,
       "type": "put",
       "expiry": "11/30/2026",
       "status": "Watching",
@@ -22856,7 +22856,7 @@
     },
     {
       "contract": "721p 12/02/2026",
-      "strike": 721.0,
+      "strike": 721,
       "type": "put",
       "expiry": "12/02/2026",
       "status": "Watching",
@@ -22881,7 +22881,7 @@
     },
     {
       "contract": "720p 11/25/2026",
-      "strike": 720.0,
+      "strike": 720,
       "type": "put",
       "expiry": "11/25/2026",
       "status": "Watching",
@@ -22909,7 +22909,7 @@
     },
     {
       "contract": "698p 11/27/2026",
-      "strike": 698.0,
+      "strike": 698,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Current Prestige",
@@ -22937,7 +22937,7 @@
     },
     {
       "contract": "699c 11/27/2026",
-      "strike": 699.0,
+      "strike": 699,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -22962,7 +22962,7 @@
     },
     {
       "contract": "701c 11/27/2026",
-      "strike": 701.0,
+      "strike": 701,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -22987,7 +22987,7 @@
     },
     {
       "contract": "696p 11/27/2026",
-      "strike": 696.0,
+      "strike": 696,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Expired",
@@ -23012,7 +23012,7 @@
     },
     {
       "contract": "700p 11/27/2026",
-      "strike": 700.0,
+      "strike": 700,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -23037,7 +23037,7 @@
     },
     {
       "contract": "699c 12/02/2026",
-      "strike": 699.0,
+      "strike": 699,
       "type": "call",
       "expiry": "12/02/2026",
       "status": "Watching",
@@ -23062,7 +23062,7 @@
     },
     {
       "contract": "699p 11/27/2026",
-      "strike": 699.0,
+      "strike": 699,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -23087,7 +23087,7 @@
     },
     {
       "contract": "706c 12/07/2026",
-      "strike": 706.0,
+      "strike": 706,
       "type": "call",
       "expiry": "12/07/2026",
       "status": "Current Prestige",
@@ -23115,7 +23115,7 @@
     },
     {
       "contract": "701p 11/27/2026",
-      "strike": 701.0,
+      "strike": 701,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -23140,7 +23140,7 @@
     },
     {
       "contract": "697p 11/27/2026",
-      "strike": 697.0,
+      "strike": 697,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -23165,7 +23165,7 @@
     },
     {
       "contract": "700c 12/07/2026",
-      "strike": 700.0,
+      "strike": 700,
       "type": "call",
       "expiry": "12/07/2026",
       "status": "Watching",
@@ -23190,7 +23190,7 @@
     },
     {
       "contract": "702p 11/27/2026",
-      "strike": 702.0,
+      "strike": 702,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -23215,7 +23215,7 @@
     },
     {
       "contract": "703p 11/27/2026",
-      "strike": 703.0,
+      "strike": 703,
       "type": "put",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -23224,7 +23224,7 @@
       "last": "2026/11/25 07:07:38",
       "last_side": "ASK",
       "last_premium": "$73,000",
-      "last_price": 6.0,
+      "last_price": 6,
       "classification_audit": [
         {
           "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
@@ -23240,7 +23240,7 @@
     },
     {
       "contract": "703c 11/27/2026",
-      "strike": 703.0,
+      "strike": 703,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -23265,7 +23265,7 @@
     },
     {
       "contract": "702c 11/27/2026",
-      "strike": 702.0,
+      "strike": 702,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -23290,7 +23290,7 @@
     },
     {
       "contract": "718c 11/27/2026",
-      "strike": 718.0,
+      "strike": 718,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -23315,7 +23315,7 @@
     },
     {
       "contract": "717c 11/27/2026",
-      "strike": 717.0,
+      "strike": 717,
       "type": "call",
       "expiry": "11/27/2026",
       "status": "Watching",
@@ -23340,7 +23340,7 @@
     },
     {
       "contract": "719c 12/11/2026",
-      "strike": 719.0,
+      "strike": 719,
       "type": "call",
       "expiry": "12/11/2026",
       "status": "Current Prestige",
@@ -23368,7 +23368,7 @@
     },
     {
       "contract": "718c 12/18/2026",
-      "strike": 718.0,
+      "strike": 718,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Watching",
@@ -23393,7 +23393,7 @@
     },
     {
       "contract": "735c 12/01/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "call",
       "expiry": "12/01/2026",
       "status": "Current Prestige",
@@ -23421,7 +23421,7 @@
     },
     {
       "contract": "732p 12/01/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "put",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -23446,7 +23446,7 @@
     },
     {
       "contract": "730p 12/01/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "put",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -23471,7 +23471,7 @@
     },
     {
       "contract": "729p 12/02/2026",
-      "strike": 729.0,
+      "strike": 729,
       "type": "put",
       "expiry": "12/02/2026",
       "status": "Approaching",
@@ -23496,7 +23496,7 @@
     },
     {
       "contract": "728p 12/01/2026",
-      "strike": 728.0,
+      "strike": 728,
       "type": "put",
       "expiry": "12/01/2026",
       "status": "Expired",
@@ -23521,7 +23521,7 @@
     },
     {
       "contract": "734c 12/01/2026",
-      "strike": 734.0,
+      "strike": 734,
       "type": "call",
       "expiry": "12/01/2026",
       "status": "Current Prestige",
@@ -23549,7 +23549,7 @@
     },
     {
       "contract": "732c 12/01/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "call",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -23574,7 +23574,7 @@
     },
     {
       "contract": "729p 12/01/2026",
-      "strike": 729.0,
+      "strike": 729,
       "type": "put",
       "expiry": "12/01/2026",
       "status": "Expired",
@@ -23599,7 +23599,7 @@
     },
     {
       "contract": "733c 12/02/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "call",
       "expiry": "12/02/2026",
       "status": "Current Prestige",
@@ -23627,7 +23627,7 @@
     },
     {
       "contract": "731c 12/01/2026",
-      "strike": 731.0,
+      "strike": 731,
       "type": "call",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -23652,7 +23652,7 @@
     },
     {
       "contract": "731p 12/01/2026",
-      "strike": 731.0,
+      "strike": 731,
       "type": "put",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -23677,7 +23677,7 @@
     },
     {
       "contract": "731p 12/03/2026",
-      "strike": 731.0,
+      "strike": 731,
       "type": "put",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -23702,7 +23702,7 @@
     },
     {
       "contract": "732p 12/03/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "put",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -23727,7 +23727,7 @@
     },
     {
       "contract": "733p 12/01/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "put",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -23752,7 +23752,7 @@
     },
     {
       "contract": "733c 12/01/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "call",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -23780,7 +23780,7 @@
     },
     {
       "contract": "735c 12/24/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "call",
       "expiry": "12/24/2026",
       "status": "Current Prestige",
@@ -23808,7 +23808,7 @@
     },
     {
       "contract": "730p 12/02/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "put",
       "expiry": "12/02/2026",
       "status": "Approaching",
@@ -23833,7 +23833,7 @@
     },
     {
       "contract": "730c 12/01/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "call",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -23858,7 +23858,7 @@
     },
     {
       "contract": "726p 12/01/2026",
-      "strike": 726.0,
+      "strike": 726,
       "type": "put",
       "expiry": "12/01/2026",
       "status": "Expired",
@@ -23883,7 +23883,7 @@
     },
     {
       "contract": "727p 12/01/2026",
-      "strike": 727.0,
+      "strike": 727,
       "type": "put",
       "expiry": "12/01/2026",
       "status": "Expired",
@@ -23908,7 +23908,7 @@
     },
     {
       "contract": "732c 12/02/2026",
-      "strike": 732.0,
+      "strike": 732,
       "type": "call",
       "expiry": "12/02/2026",
       "status": "Watching",
@@ -23933,7 +23933,7 @@
     },
     {
       "contract": "731p 12/02/2026",
-      "strike": 731.0,
+      "strike": 731,
       "type": "put",
       "expiry": "12/02/2026",
       "status": "Watching",
@@ -23958,7 +23958,7 @@
     },
     {
       "contract": "730p 01/08/2027",
-      "strike": 730.0,
+      "strike": 730,
       "type": "put",
       "expiry": "01/08/2027",
       "status": "Watching",
@@ -23983,7 +23983,7 @@
     },
     {
       "contract": "733c 12/03/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -24011,7 +24011,7 @@
     },
     {
       "contract": "732p 01/08/2027",
-      "strike": 732.0,
+      "strike": 732,
       "type": "put",
       "expiry": "01/08/2027",
       "status": "Watching",
@@ -24036,7 +24036,7 @@
     },
     {
       "contract": "730c 01/08/2027",
-      "strike": 730.0,
+      "strike": 730,
       "type": "call",
       "expiry": "01/08/2027",
       "status": "Watching",
@@ -24045,7 +24045,7 @@
       "last": "2026/11/27 09:55:23",
       "last_side": "ASK",
       "last_premium": "$218,000",
-      "last_price": 18.0,
+      "last_price": 18,
       "classification_audit": [
         {
           "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
@@ -24061,7 +24061,7 @@
     },
     {
       "contract": "728c 12/01/2026",
-      "strike": 728.0,
+      "strike": 728,
       "type": "call",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -24086,7 +24086,7 @@
     },
     {
       "contract": "725p 12/02/2026",
-      "strike": 725.0,
+      "strike": 725,
       "type": "put",
       "expiry": "12/02/2026",
       "status": "Approaching",
@@ -24109,7 +24109,7 @@
     },
     {
       "contract": "725p 12/04/2026",
-      "strike": 725.0,
+      "strike": 725,
       "type": "put",
       "expiry": "12/04/2026",
       "status": "Approaching",
@@ -24132,7 +24132,7 @@
     },
     {
       "contract": "728c 12/03/2026",
-      "strike": 728.0,
+      "strike": 728,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -24157,7 +24157,7 @@
     },
     {
       "contract": "724p 12/04/2026",
-      "strike": 724.0,
+      "strike": 724,
       "type": "put",
       "expiry": "12/04/2026",
       "status": "Approaching",
@@ -24182,7 +24182,7 @@
     },
     {
       "contract": "724p 12/02/2026",
-      "strike": 724.0,
+      "strike": 724,
       "type": "put",
       "expiry": "12/02/2026",
       "status": "Approaching",
@@ -24207,7 +24207,7 @@
     },
     {
       "contract": "722c 12/24/2026",
-      "strike": 722.0,
+      "strike": 722,
       "type": "call",
       "expiry": "12/24/2026",
       "status": "Watching",
@@ -24232,7 +24232,7 @@
     },
     {
       "contract": "721c 12/01/2026",
-      "strike": 721.0,
+      "strike": 721,
       "type": "call",
       "expiry": "12/01/2026",
       "status": "Watching",
@@ -24257,7 +24257,7 @@
     },
     {
       "contract": "718c 12/11/2026",
-      "strike": 718.0,
+      "strike": 718,
       "type": "call",
       "expiry": "12/11/2026",
       "status": "Watching",
@@ -24282,7 +24282,7 @@
     },
     {
       "contract": "715p 12/07/2026",
-      "strike": 715.0,
+      "strike": 715,
       "type": "put",
       "expiry": "12/07/2026",
       "status": "Watching",
@@ -24307,7 +24307,7 @@
     },
     {
       "contract": "720c 12/02/2026",
-      "strike": 720.0,
+      "strike": 720,
       "type": "call",
       "expiry": "12/02/2026",
       "status": "Current Prestige",
@@ -24316,7 +24316,7 @@
       "last": "2026/11/25 11:43:02",
       "last_side": "ASK",
       "last_premium": "$94,000",
-      "last_price": 8.0,
+      "last_price": 8,
       "classification_audit": [
         {
           "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
@@ -24335,7 +24335,7 @@
     },
     {
       "contract": "720c 12/04/2026",
-      "strike": 720.0,
+      "strike": 720,
       "type": "call",
       "expiry": "12/04/2026",
       "status": "Current Prestige",
@@ -24363,7 +24363,7 @@
     },
     {
       "contract": "717c 12/18/2026",
-      "strike": 717.0,
+      "strike": 717,
       "type": "call",
       "expiry": "12/18/2026",
       "status": "Watching",
@@ -24388,7 +24388,7 @@
     },
     {
       "contract": "714p 12/08/2026",
-      "strike": 714.0,
+      "strike": 714,
       "type": "put",
       "expiry": "12/08/2026",
       "status": "Current Prestige",
@@ -24416,7 +24416,7 @@
     },
     {
       "contract": "713p 12/07/2026",
-      "strike": 713.0,
+      "strike": 713,
       "type": "put",
       "expiry": "12/07/2026",
       "status": "Watching",
@@ -24441,7 +24441,7 @@
     },
     {
       "contract": "715c 12/02/2026",
-      "strike": 715.0,
+      "strike": 715,
       "type": "call",
       "expiry": "12/02/2026",
       "status": "Watching",
@@ -24466,7 +24466,7 @@
     },
     {
       "contract": "714c 12/11/2026",
-      "strike": 714.0,
+      "strike": 714,
       "type": "call",
       "expiry": "12/11/2026",
       "status": "Watching",
@@ -24491,7 +24491,7 @@
     },
     {
       "contract": "709p 12/07/2026",
-      "strike": 709.0,
+      "strike": 709,
       "type": "put",
       "expiry": "12/07/2026",
       "status": "Watching",
@@ -24516,7 +24516,7 @@
     },
     {
       "contract": "711c 12/02/2026",
-      "strike": 711.0,
+      "strike": 711,
       "type": "call",
       "expiry": "12/02/2026",
       "status": "Current Prestige",
@@ -24544,7 +24544,7 @@
     },
     {
       "contract": "734c 12/02/2026",
-      "strike": 734.0,
+      "strike": 734,
       "type": "call",
       "expiry": "12/02/2026",
       "status": "Watching",
@@ -24569,7 +24569,7 @@
     },
     {
       "contract": "735c 12/10/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "call",
       "expiry": "12/10/2026",
       "status": "Watching",
@@ -24594,7 +24594,7 @@
     },
     {
       "contract": "734p 12/04/2026",
-      "strike": 734.0,
+      "strike": 734,
       "type": "put",
       "expiry": "12/04/2026",
       "status": "Watching",
@@ -24619,7 +24619,7 @@
     },
     {
       "contract": "733p 12/02/2026",
-      "strike": 733.0,
+      "strike": 733,
       "type": "put",
       "expiry": "12/02/2026",
       "status": "Watching",
@@ -24644,7 +24644,7 @@
     },
     {
       "contract": "734c 12/31/2026",
-      "strike": 734.0,
+      "strike": 734,
       "type": "call",
       "expiry": "12/31/2026",
       "status": "Watching",
@@ -24669,7 +24669,7 @@
     },
     {
       "contract": "730p 12/14/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "put",
       "expiry": "12/14/2026",
       "status": "Approaching",
@@ -24694,7 +24694,7 @@
     },
     {
       "contract": "730p 12/04/2026",
-      "strike": 730.0,
+      "strike": 730,
       "type": "put",
       "expiry": "12/04/2026",
       "status": "Approaching",
@@ -24719,7 +24719,7 @@
     },
     {
       "contract": "741c 12/03/2026",
-      "strike": 741.0,
+      "strike": 741,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Current Prestige",
@@ -24747,7 +24747,7 @@
     },
     {
       "contract": "735p 12/04/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "put",
       "expiry": "12/04/2026",
       "status": "Watching",
@@ -24775,7 +24775,7 @@
     },
     {
       "contract": "737p 12/03/2026",
-      "strike": 737.0,
+      "strike": 737,
       "type": "put",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -24803,7 +24803,7 @@
     },
     {
       "contract": "734p 12/03/2026",
-      "strike": 734.0,
+      "strike": 734,
       "type": "put",
       "expiry": "12/03/2026",
       "status": "Approaching",
@@ -24828,7 +24828,7 @@
     },
     {
       "contract": "738p 12/03/2026",
-      "strike": 738.0,
+      "strike": 738,
       "type": "put",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -24853,7 +24853,7 @@
     },
     {
       "contract": "740c 12/03/2026",
-      "strike": 740.0,
+      "strike": 740,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -24878,7 +24878,7 @@
     },
     {
       "contract": "739c 12/03/2026",
-      "strike": 739.0,
+      "strike": 739,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "On Deck",
@@ -24900,7 +24900,7 @@
     },
     {
       "contract": "738p 12/04/2026",
-      "strike": 738.0,
+      "strike": 738,
       "type": "put",
       "expiry": "12/04/2026",
       "status": "Watching",
@@ -24909,7 +24909,7 @@
       "last": "2026/12/02 07:19:30",
       "last_side": "ASK",
       "last_premium": "$83,000",
-      "last_price": 4.0,
+      "last_price": 4,
       "classification_audit": [
         {
           "reason": "Reclassified using observed near, farther OTM, return sequence; earlier labels are not verified outcomes.",
@@ -24925,7 +24925,7 @@
     },
     {
       "contract": "736p 12/03/2026",
-      "strike": 736.0,
+      "strike": 736,
       "type": "put",
       "expiry": "12/03/2026",
       "status": "Current Prestige",
@@ -24950,7 +24950,7 @@
     },
     {
       "contract": "739p 12/03/2026",
-      "strike": 739.0,
+      "strike": 739,
       "type": "put",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -24975,7 +24975,7 @@
     },
     {
       "contract": "742c 12/03/2026",
-      "strike": 742.0,
+      "strike": 742,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -25000,7 +25000,7 @@
     },
     {
       "contract": "740p 12/03/2026",
-      "strike": 740.0,
+      "strike": 740,
       "type": "put",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -25025,7 +25025,7 @@
     },
     {
       "contract": "743c 12/03/2026",
-      "strike": 743.0,
+      "strike": 743,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -25050,7 +25050,7 @@
     },
     {
       "contract": "744c 12/03/2026",
-      "strike": 744.0,
+      "strike": 744,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -25075,7 +25075,7 @@
     },
     {
       "contract": "735p 12/08/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "put",
       "expiry": "12/08/2026",
       "status": "Current Prestige",
@@ -25100,7 +25100,7 @@
     },
     {
       "contract": "741c 12/08/2026",
-      "strike": 741.0,
+      "strike": 741,
       "type": "call",
       "expiry": "12/08/2026",
       "status": "Watching",
@@ -25125,7 +25125,7 @@
     },
     {
       "contract": "738c 12/03/2026",
-      "strike": 738.0,
+      "strike": 738,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -25150,7 +25150,7 @@
     },
     {
       "contract": "739p 12/04/2026",
-      "strike": 739.0,
+      "strike": 739,
       "type": "put",
       "expiry": "12/04/2026",
       "status": "Watching",
@@ -25175,7 +25175,7 @@
     },
     {
       "contract": "737p 12/07/2026",
-      "strike": 737.0,
+      "strike": 737,
       "type": "put",
       "expiry": "12/07/2026",
       "status": "Watching",
@@ -25203,7 +25203,7 @@
     },
     {
       "contract": "737p 12/04/2026",
-      "strike": 737.0,
+      "strike": 737,
       "type": "put",
       "expiry": "12/04/2026",
       "status": "Watching",
@@ -25228,7 +25228,7 @@
     },
     {
       "contract": "738p 12/08/2026",
-      "strike": 738.0,
+      "strike": 738,
       "type": "put",
       "expiry": "12/08/2026",
       "status": "Watching",
@@ -25253,7 +25253,7 @@
     },
     {
       "contract": "738p 12/07/2026",
-      "strike": 738.0,
+      "strike": 738,
       "type": "put",
       "expiry": "12/07/2026",
       "status": "Watching",
@@ -25278,7 +25278,7 @@
     },
     {
       "contract": "738p 12/09/2026",
-      "strike": 738.0,
+      "strike": 738,
       "type": "put",
       "expiry": "12/09/2026",
       "status": "Watching",
@@ -25303,7 +25303,7 @@
     },
     {
       "contract": "739p 12/07/2026",
-      "strike": 739.0,
+      "strike": 739,
       "type": "put",
       "expiry": "12/07/2026",
       "status": "Watching",
@@ -25328,7 +25328,7 @@
     },
     {
       "contract": "740c 12/09/2026",
-      "strike": 740.0,
+      "strike": 740,
       "type": "call",
       "expiry": "12/09/2026",
       "status": "Watching",
@@ -25353,7 +25353,7 @@
     },
     {
       "contract": "742c 12/07/2026",
-      "strike": 742.0,
+      "strike": 742,
       "type": "call",
       "expiry": "12/07/2026",
       "status": "Watching",
@@ -25378,7 +25378,7 @@
     },
     {
       "contract": "739c 12/07/2026",
-      "strike": 739.0,
+      "strike": 739,
       "type": "call",
       "expiry": "12/07/2026",
       "status": "Watching",
@@ -25403,7 +25403,7 @@
     },
     {
       "contract": "735p 12/03/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "put",
       "expiry": "12/03/2026",
       "status": "Current Prestige",
@@ -25428,7 +25428,7 @@
     },
     {
       "contract": "737p 12/11/2026",
-      "strike": 737.0,
+      "strike": 737,
       "type": "put",
       "expiry": "12/11/2026",
       "status": "Watching",
@@ -25453,7 +25453,7 @@
     },
     {
       "contract": "738c 12/07/2026",
-      "strike": 738.0,
+      "strike": 738,
       "type": "call",
       "expiry": "12/07/2026",
       "status": "Watching",
@@ -25478,7 +25478,7 @@
     },
     {
       "contract": "739c 01/08/2027",
-      "strike": 739.0,
+      "strike": 739,
       "type": "call",
       "expiry": "01/08/2027",
       "status": "Watching",
@@ -25503,7 +25503,7 @@
     },
     {
       "contract": "737c 12/03/2026",
-      "strike": 737.0,
+      "strike": 737,
       "type": "call",
       "expiry": "12/03/2026",
       "status": "Watching",
@@ -25528,7 +25528,7 @@
     },
     {
       "contract": "736c 12/04/2026",
-      "strike": 736.0,
+      "strike": 736,
       "type": "call",
       "expiry": "12/04/2026",
       "status": "Watching",
@@ -25553,7 +25553,7 @@
     },
     {
       "contract": "735p 12/14/2026",
-      "strike": 735.0,
+      "strike": 735,
       "type": "put",
       "expiry": "12/14/2026",
       "status": "Watching",
@@ -25578,10 +25578,250 @@
       "prestige_at": "2026/12/01 08:17:36",
       "returned": "2026/12/01 08:17:36",
       "away": "2026/12/01 08:10:02"
+    },
+    {
+      "contract": "721p 12/08/2026",
+      "strike": 721,
+      "type": "put",
+      "expiry": "12/08/2026",
+      "first": "2026/12/07 06:32:41",
+      "last": "2026/12/07 09:20:59",
+      "last_premium": "$58,000",
+      "last_price": 3.56,
+      "last_side": "ASK",
+      "alerts": 12,
+      "initial_near_at": "2026/12/07 06:32:41",
+      "away": "2026/12/07 06:35:12",
+      "returned": "2026/12/07 06:36:18",
+      "prestige_at": "2026/12/07 06:36:18",
+      "classification_version": "otm-sequence-v2",
+      "status": "Current Prestige",
+      "retired_at": "2026/12/07 08:29:40",
+      "retired_spot": 720.51,
+      "retired_reason": "Observed ITM after OTM comeback in captured Magic quotes"
+    },
+    {
+      "contract": "725c 12/08/2026",
+      "strike": 725,
+      "type": "call",
+      "expiry": "12/08/2026",
+      "first": "2026/12/07 06:35:10",
+      "last": "2026/12/07 09:18:56",
+      "last_premium": "$24,000",
+      "last_price": 2.08,
+      "last_side": "ASK",
+      "alerts": 6,
+      "initial_near_at": "2026/12/07 06:35:10",
+      "away": "2026/12/07 08:13:53",
+      "returned": "2026/12/07 08:14:52",
+      "prestige_at": "2026/12/07 08:14:52",
+      "classification_version": "otm-sequence-v2",
+      "status": "Current Prestige"
+    },
+    {
+      "contract": "726c 12/08/2026",
+      "strike": 726,
+      "type": "call",
+      "expiry": "12/08/2026",
+      "first": "2026/12/07 06:37:51",
+      "last": "2026/12/07 07:39:16",
+      "last_premium": "$26,000",
+      "last_price": 2.58,
+      "last_side": "ASK",
+      "alerts": 8,
+      "initial_near_at": "2026/12/07 06:37:51",
+      "away": "2026/12/07 07:50:00",
+      "returned": "2026/12/07 08:56:47",
+      "prestige_at": "2026/12/07 08:56:47",
+      "classification_version": "otm-sequence-v2",
+      "status": "Watching"
+    },
+    {
+      "contract": "727c 12/08/2026",
+      "strike": 727,
+      "type": "call",
+      "expiry": "12/08/2026",
+      "first": "2026/12/07 06:55:00",
+      "last": "2026/12/07 06:55:03",
+      "last_premium": "$27,000",
+      "last_price": 2.66,
+      "last_side": "ASK",
+      "alerts": 2,
+      "initial_near_at": "2026/12/07 06:55:00",
+      "away": "2026/12/07 07:15:05",
+      "returned": "2026/12/07 07:31:24",
+      "prestige_at": "2026/12/07 07:31:24",
+      "classification_version": "otm-sequence-v2",
+      "status": "Watching"
+    },
+    {
+      "contract": "725c 12/10/2026",
+      "strike": 725,
+      "type": "call",
+      "expiry": "12/10/2026",
+      "first": "2026/12/07 06:55:55",
+      "last": "2026/12/07 06:55:55",
+      "last_premium": "$67,000",
+      "last_price": 6.49,
+      "last_side": "ASK",
+      "alerts": 1,
+      "initial_near_at": "2026/12/07 06:55:55",
+      "away": "2026/12/07 08:13:53",
+      "returned": "2026/12/07 08:14:52",
+      "prestige_at": "2026/12/07 08:14:52",
+      "classification_version": "otm-sequence-v2",
+      "status": "Current Prestige"
+    },
+    {
+      "contract": "726c 12/16/2026",
+      "strike": 726,
+      "type": "call",
+      "expiry": "12/16/2026",
+      "first": "2026/12/07 07:04:17",
+      "last": "2026/12/07 07:04:17",
+      "last_premium": "$140,000",
+      "last_price": 8.49,
+      "last_side": "ASK",
+      "alerts": 1,
+      "initial_near_at": "2026/12/07 07:04:17",
+      "away": "2026/12/07 07:50:00",
+      "returned": "2026/12/07 08:56:47",
+      "prestige_at": "2026/12/07 08:56:47",
+      "classification_version": "otm-sequence-v2",
+      "status": "Watching"
+    },
+    {
+      "contract": "720p 12/08/2026",
+      "strike": 720,
+      "type": "put",
+      "expiry": "12/08/2026",
+      "first": "2026/12/07 07:15:05",
+      "last": "2026/12/07 10:39:43",
+      "last_premium": "$35,000",
+      "last_price": 2.78,
+      "last_side": "ASK",
+      "alerts": 17,
+      "initial_near_at": "2026/12/07 07:15:05",
+      "away": "2026/12/07 07:33:27",
+      "returned": "2026/12/07 07:37:56",
+      "prestige_at": "2026/12/07 07:37:56",
+      "classification_version": "otm-sequence-v2",
+      "status": "Current Prestige",
+      "retired_at": "2026/12/07 09:34:07",
+      "retired_spot": 719.54,
+      "retired_reason": "Observed ITM after OTM comeback in captured Magic quotes"
+    },
+    {
+      "contract": "724c 12/31/2026",
+      "strike": 724,
+      "type": "call",
+      "expiry": "12/31/2026",
+      "first": "2026/12/07 07:15:18",
+      "last": "2026/12/07 07:15:18",
+      "last_premium": "$133,000",
+      "last_price": 13.29,
+      "last_side": "ASK",
+      "alerts": 1,
+      "initial_near_at": "2026/12/07 07:15:18",
+      "away": "2026/12/07 08:29:55",
+      "returned": "2026/12/07 08:31:56",
+      "prestige_at": "2026/12/07 08:31:56",
+      "classification_version": "otm-sequence-v2",
+      "status": "Current Prestige"
+    },
+    {
+      "contract": "724c 12/18/2026",
+      "strike": 724,
+      "type": "call",
+      "expiry": "12/18/2026",
+      "first": "2026/12/07 07:31:45",
+      "last": "2026/12/07 07:54:22",
+      "last_premium": "$105,000",
+      "last_price": 9.85,
+      "last_side": "ASK",
+      "alerts": 3,
+      "initial_near_at": "2026/12/07 07:31:45",
+      "away": "2026/12/07 08:29:55",
+      "returned": "2026/12/07 08:31:56",
+      "prestige_at": "2026/12/07 08:31:56",
+      "classification_version": "otm-sequence-v2",
+      "status": "Current Prestige"
+    },
+    {
+      "contract": "718p 12/08/2026",
+      "strike": 718,
+      "type": "put",
+      "expiry": "12/08/2026",
+      "first": "2026/12/07 08:29:40",
+      "last": "2026/12/07 09:44:31",
+      "last_premium": "$60,000",
+      "last_price": 2.99,
+      "last_side": "ASK",
+      "alerts": 6,
+      "initial_near_at": "2026/12/07 08:29:40",
+      "away": "2026/12/07 08:53:41",
+      "returned": "2026/12/07 09:00:03",
+      "prestige_at": "2026/12/07 09:00:03",
+      "classification_version": "otm-sequence-v2",
+      "status": "Current Prestige"
+    },
+    {
+      "contract": "723c 12/08/2026",
+      "strike": 723,
+      "type": "call",
+      "expiry": "12/08/2026",
+      "first": "2026/12/07 08:29:55",
+      "last": "2026/12/07 09:31:48",
+      "last_premium": "$74,000",
+      "last_price": 2.47,
+      "last_side": "ASK",
+      "alerts": 7,
+      "initial_near_at": "2026/12/07 08:29:55",
+      "away": "2026/12/07 09:54:03",
+      "returned": "2026/12/07 10:04:57",
+      "prestige_at": "2026/12/07 10:04:57",
+      "classification_version": "otm-sequence-v2",
+      "status": "Current Prestige"
+    },
+    {
+      "contract": "723c 12/10/2026",
+      "strike": 723,
+      "type": "call",
+      "expiry": "12/10/2026",
+      "first": "2026/12/07 08:56:47",
+      "last": "2026/12/07 09:31:08",
+      "last_premium": "$277,000",
+      "last_price": 5.52,
+      "last_side": "ASK",
+      "alerts": 3,
+      "initial_near_at": "2026/12/07 08:56:47",
+      "away": "2026/12/07 09:54:03",
+      "returned": "2026/12/07 10:04:57",
+      "prestige_at": "2026/12/07 10:04:57",
+      "classification_version": "otm-sequence-v2",
+      "status": "Current Prestige"
+    },
+    {
+      "contract": "724c 12/08/2026",
+      "strike": 724,
+      "type": "call",
+      "expiry": "12/08/2026",
+      "first": "2026/12/07 08:59:23",
+      "last": "2026/12/07 10:21:03",
+      "last_premium": "$39,000",
+      "last_price": 2.07,
+      "last_side": "ASK",
+      "alerts": 2,
+      "initial_near_at": "2026/12/07 08:59:23",
+      "away": "2026/12/07 09:24:18",
+      "returned": "2026/12/07 10:15:45",
+      "prestige_at": "2026/12/07 10:15:45",
+      "classification_version": "otm-sequence-v2",
+      "status": "Current Prestige"
     }
   ],
   "source_timezone": "America/Los_Angeles",
-  "checked_at": "2026-12-02T15:39:22.099730+00:00",
+  "checked_at": "2026-12-07T18:40:00Z",
   "price_observations": [
     {
       "time": "2026/09/24 08:47:27",
@@ -30134,7 +30374,7 @@
     },
     {
       "time": "2026/11/09 01:16:59",
-      "spot": 738.0,
+      "spot": 738,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -30854,7 +31094,7 @@
     },
     {
       "time": "2026/11/09 03:57:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -30969,12 +31209,12 @@
     },
     {
       "time": "2026/11/09 04:20:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/09 04:21:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -31149,7 +31389,7 @@
     },
     {
       "time": "2026/11/09 04:56:59",
-      "spot": 742.0,
+      "spot": 742,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -31259,7 +31499,7 @@
     },
     {
       "time": "2026/11/09 05:18:59",
-      "spot": 741.0,
+      "spot": 741,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -31339,7 +31579,7 @@
     },
     {
       "time": "2026/11/09 05:34:59",
-      "spot": 742.0,
+      "spot": 742,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -32180,7 +32420,7 @@
     },
     {
       "time": "2026/11/09 08:24:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -33657,7 +33897,7 @@
     },
     {
       "time": "2026/11/09 13:14:59",
-      "spot": 753.0,
+      "spot": 753,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -33822,7 +34062,7 @@
     },
     {
       "time": "2026/11/09 13:47:59",
-      "spot": 753.0,
+      "spot": 753,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -34027,7 +34267,7 @@
     },
     {
       "time": "2026/11/09 14:32:59",
-      "spot": 753.0,
+      "spot": 753,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -34132,7 +34372,7 @@
     },
     {
       "time": "2026/11/09 14:58:59",
-      "spot": 753.0,
+      "spot": 753,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -34287,12 +34527,12 @@
     },
     {
       "time": "2026/11/09 15:31:59",
-      "spot": 753.0,
+      "spot": 753,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/09 15:32:59",
-      "spot": 753.0,
+      "spot": 753,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -34862,7 +35102,7 @@
     },
     {
       "time": "2026/11/10 01:32:59",
-      "spot": 754.0,
+      "spot": 754,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -34947,7 +35187,7 @@
     },
     {
       "time": "2026/11/10 01:51:59",
-      "spot": 754.0,
+      "spot": 754,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -35602,7 +35842,7 @@
     },
     {
       "time": "2026/11/10 04:20:59",
-      "spot": 753.0,
+      "spot": 753,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -35777,7 +36017,7 @@
     },
     {
       "time": "2026/11/10 04:55:59",
-      "spot": 753.0,
+      "spot": 753,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -35927,7 +36167,7 @@
     },
     {
       "time": "2026/11/10 05:25:59",
-      "spot": 753.0,
+      "spot": 753,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -37503,7 +37743,7 @@
     },
     {
       "time": "2026/11/10 10:31:59",
-      "spot": 747.0,
+      "spot": 747,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -37662,7 +37902,7 @@
     },
     {
       "time": "2026/11/10 11:01:59",
-      "spot": 748.0,
+      "spot": 748,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -38401,7 +38641,7 @@
     },
     {
       "time": "2026/11/10 13:23:59",
-      "spot": 751.0,
+      "spot": 751,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -38596,7 +38836,7 @@
     },
     {
       "time": "2026/11/10 14:02:59",
-      "spot": 751.0,
+      "spot": 751,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -38621,7 +38861,7 @@
     },
     {
       "time": "2026/11/10 14:07:59",
-      "spot": 751.0,
+      "spot": 751,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -38921,7 +39161,7 @@
     },
     {
       "time": "2026/11/10 15:13:59",
-      "spot": 751.0,
+      "spot": 751,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -39306,7 +39546,7 @@
     },
     {
       "time": "2026/11/10 16:36:59",
-      "spot": 752.0,
+      "spot": 752,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -39576,7 +39816,7 @@
     },
     {
       "time": "2026/11/11 01:31:59",
-      "spot": 755.0,
+      "spot": 755,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -40246,7 +40486,7 @@
     },
     {
       "time": "2026/11/11 03:55:59",
-      "spot": 757.0,
+      "spot": 757,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -40486,7 +40726,7 @@
     },
     {
       "time": "2026/11/11 04:43:59",
-      "spot": 757.0,
+      "spot": 757,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -40801,7 +41041,7 @@
     },
     {
       "time": "2026/11/11 05:46:59",
-      "spot": 757.0,
+      "spot": 757,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -40821,7 +41061,7 @@
     },
     {
       "time": "2026/11/11 05:50:59",
-      "spot": 757.0,
+      "spot": 757,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -40896,7 +41136,7 @@
     },
     {
       "time": "2026/11/11 06:05:59",
-      "spot": 757.0,
+      "spot": 757,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -40931,7 +41171,7 @@
     },
     {
       "time": "2026/11/11 06:12:59",
-      "spot": 757.0,
+      "spot": 757,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -41785,7 +42025,7 @@
     },
     {
       "time": "2026/11/11 09:10:59",
-      "spot": 760.0,
+      "spot": 760,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -41845,7 +42085,7 @@
     },
     {
       "time": "2026/11/11 09:22:59",
-      "spot": 761.0,
+      "spot": 761,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -42997,7 +43237,7 @@
     },
     {
       "time": "2026/11/11 13:01:59",
-      "spot": 760.0,
+      "spot": 760,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -43117,7 +43357,7 @@
     },
     {
       "time": "2026/11/11 13:25:59",
-      "spot": 760.0,
+      "spot": 760,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -43167,7 +43407,7 @@
     },
     {
       "time": "2026/11/11 13:35:59",
-      "spot": 760.0,
+      "spot": 760,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -43407,7 +43647,7 @@
     },
     {
       "time": "2026/11/11 14:23:59",
-      "spot": 759.0,
+      "spot": 759,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -43622,12 +43862,12 @@
     },
     {
       "time": "2026/11/11 15:06:59",
-      "spot": 757.0,
+      "spot": 757,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/11 15:07:59",
-      "spot": 757.0,
+      "spot": 757,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -43672,7 +43912,7 @@
     },
     {
       "time": "2026/11/11 15:16:59",
-      "spot": 756.0,
+      "spot": 756,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -44637,7 +44877,7 @@
     },
     {
       "time": "2026/11/12 02:49:59",
-      "spot": 757.0,
+      "spot": 757,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -45377,7 +45617,7 @@
     },
     {
       "time": "2026/11/12 05:29:59",
-      "spot": 754.0,
+      "spot": 754,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -45472,7 +45712,7 @@
     },
     {
       "time": "2026/11/12 05:48:59",
-      "spot": 755.0,
+      "spot": 755,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -45547,7 +45787,7 @@
     },
     {
       "time": "2026/11/12 06:03:59",
-      "spot": 755.0,
+      "spot": 755,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -46499,7 +46739,7 @@
     },
     {
       "time": "2026/11/12 09:09:59",
-      "spot": 761.0,
+      "spot": 761,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -47579,7 +47819,7 @@
     },
     {
       "time": "2026/11/12 12:22:59",
-      "spot": 758.0,
+      "spot": 758,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -47719,7 +47959,7 @@
     },
     {
       "time": "2026/11/12 12:49:59",
-      "spot": 757.0,
+      "spot": 757,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -50381,7 +50621,7 @@
     },
     {
       "time": "2026/11/13 06:44:59",
-      "spot": 756.0,
+      "spot": 756,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -50752,7 +50992,7 @@
     },
     {
       "time": "2026/11/13 07:46:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -51436,7 +51676,7 @@
     },
     {
       "time": "2026/11/13 09:53:59",
-      "spot": 752.0,
+      "spot": 752,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -51864,7 +52104,7 @@
     },
     {
       "time": "2026/11/13 11:14:59",
-      "spot": 753.0,
+      "spot": 753,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -52019,7 +52259,7 @@
     },
     {
       "time": "2026/11/13 11:44:59",
-      "spot": 753.0,
+      "spot": 753,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -52580,12 +52820,12 @@
     },
     {
       "time": "2026/11/13 13:28:59",
-      "spot": 751.0,
+      "spot": 751,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/13 13:29:59",
-      "spot": 751.0,
+      "spot": 751,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -53070,7 +53310,7 @@
     },
     {
       "time": "2026/11/13 15:06:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -53100,7 +53340,7 @@
     },
     {
       "time": "2026/11/13 15:12:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -53405,7 +53645,7 @@
     },
     {
       "time": "2026/11/13 16:14:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -53415,12 +53655,12 @@
     },
     {
       "time": "2026/11/13 16:16:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/13 16:17:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -53490,17 +53730,17 @@
     },
     {
       "time": "2026/11/13 16:31:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/13 16:32:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/13 16:33:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -53800,7 +54040,7 @@
     },
     {
       "time": "2026/11/16 01:38:59",
-      "spot": 752.0,
+      "spot": 752,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -54010,7 +54250,7 @@
     },
     {
       "time": "2026/11/16 02:28:59",
-      "spot": 752.0,
+      "spot": 752,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -54135,7 +54375,7 @@
     },
     {
       "time": "2026/11/16 03:01:59",
-      "spot": 752.0,
+      "spot": 752,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -54210,7 +54450,7 @@
     },
     {
       "time": "2026/11/16 03:17:59",
-      "spot": 752.0,
+      "spot": 752,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -54245,7 +54485,7 @@
     },
     {
       "time": "2026/11/16 03:24:59",
-      "spot": 752.0,
+      "spot": 752,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -54390,7 +54630,7 @@
     },
     {
       "time": "2026/11/16 04:00:59",
-      "spot": 751.0,
+      "spot": 751,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -54410,7 +54650,7 @@
     },
     {
       "time": "2026/11/16 04:04:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -54425,7 +54665,7 @@
     },
     {
       "time": "2026/11/16 04:07:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -54515,7 +54755,7 @@
     },
     {
       "time": "2026/11/16 04:25:59",
-      "spot": 749.0,
+      "spot": 749,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -54535,7 +54775,7 @@
     },
     {
       "time": "2026/11/16 04:29:59",
-      "spot": 748.0,
+      "spot": 748,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -54775,7 +55015,7 @@
     },
     {
       "time": "2026/11/16 05:17:59",
-      "spot": 750.0,
+      "spot": 750,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -55315,7 +55555,7 @@
     },
     {
       "time": "2026/11/16 07:14:59",
-      "spot": 745.0,
+      "spot": 745,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -55965,7 +56205,7 @@
     },
     {
       "time": "2026/11/16 09:01:59",
-      "spot": 745.0,
+      "spot": 745,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -56055,7 +56295,7 @@
     },
     {
       "time": "2026/11/16 09:19:59",
-      "spot": 744.0,
+      "spot": 744,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -56715,7 +56955,7 @@
     },
     {
       "time": "2026/11/16 11:22:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -57185,7 +57425,7 @@
     },
     {
       "time": "2026/11/16 12:36:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -57565,7 +57805,7 @@
     },
     {
       "time": "2026/11/16 13:49:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -57695,7 +57935,7 @@
     },
     {
       "time": "2026/11/16 14:15:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -57720,7 +57960,7 @@
     },
     {
       "time": "2026/11/16 14:20:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -59085,7 +59325,7 @@
     },
     {
       "time": "2026/11/17 03:04:59",
-      "spot": 738.0,
+      "spot": 738,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -59230,7 +59470,7 @@
     },
     {
       "time": "2026/11/17 03:33:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -59425,7 +59665,7 @@
     },
     {
       "time": "2026/11/17 04:12:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -59440,7 +59680,7 @@
     },
     {
       "time": "2026/11/17 04:15:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -59600,7 +59840,7 @@
     },
     {
       "time": "2026/11/17 04:48:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -59635,7 +59875,7 @@
     },
     {
       "time": "2026/11/17 04:55:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -59800,7 +60040,7 @@
     },
     {
       "time": "2026/11/17 05:28:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -59995,7 +60235,7 @@
     },
     {
       "time": "2026/11/17 06:07:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -60110,7 +60350,7 @@
     },
     {
       "time": "2026/11/17 06:42:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -60620,7 +60860,7 @@
     },
     {
       "time": "2026/11/17 07:50:13",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Authenticated SPY Magic underlying quote"
     },
     {
@@ -61005,7 +61245,7 @@
     },
     {
       "time": "2026/11/17 08:40:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -61583,12 +61823,12 @@
     },
     {
       "time": "2026/11/17 10:07:59",
-      "spot": 732.0,
+      "spot": 732,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/17 10:08:59",
-      "spot": 732.0,
+      "spot": 732,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -61633,7 +61873,7 @@
     },
     {
       "time": "2026/11/17 10:15:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -61798,7 +62038,7 @@
     },
     {
       "time": "2026/11/17 10:47:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -62413,7 +62653,7 @@
     },
     {
       "time": "2026/11/17 12:41:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -62998,7 +63238,7 @@
     },
     {
       "time": "2026/11/17 14:35:59",
-      "spot": 736.0,
+      "spot": 736,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -63038,12 +63278,12 @@
     },
     {
       "time": "2026/11/17 14:43:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/17 14:44:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -63053,7 +63293,7 @@
     },
     {
       "time": "2026/11/17 14:46:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -63393,7 +63633,7 @@
     },
     {
       "time": "2026/11/17 15:54:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -63583,7 +63823,7 @@
     },
     {
       "time": "2026/11/17 16:33:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -63773,7 +64013,7 @@
     },
     {
       "time": "2026/11/18 01:11:59",
-      "spot": 736.0,
+      "spot": 736,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -64253,7 +64493,7 @@
     },
     {
       "time": "2026/11/18 02:56:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -64523,7 +64763,7 @@
     },
     {
       "time": "2026/11/18 03:54:59",
-      "spot": 735.0,
+      "spot": 735,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -64713,12 +64953,12 @@
     },
     {
       "time": "2026/11/18 04:33:59",
-      "spot": 735.0,
+      "spot": 735,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/18 04:34:59",
-      "spot": 735.0,
+      "spot": 735,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -64913,7 +65153,7 @@
     },
     {
       "time": "2026/11/18 05:11:59",
-      "spot": 734.0,
+      "spot": 734,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -64993,7 +65233,7 @@
     },
     {
       "time": "2026/11/18 05:27:59",
-      "spot": 734.0,
+      "spot": 734,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -65752,7 +65992,7 @@
     },
     {
       "time": "2026/11/18 07:41:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -66171,7 +66411,7 @@
     },
     {
       "time": "2026/11/18 08:57:59",
-      "spot": 728.0,
+      "spot": 728,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -66296,7 +66536,7 @@
     },
     {
       "time": "2026/11/18 09:17:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -66346,7 +66586,7 @@
     },
     {
       "time": "2026/11/18 09:26:59",
-      "spot": 733.0,
+      "spot": 733,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -66841,7 +67081,7 @@
     },
     {
       "time": "2026/11/18 11:01:59",
-      "spot": 732.0,
+      "spot": 732,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -66931,7 +67171,7 @@
     },
     {
       "time": "2026/11/18 11:18:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -67301,7 +67541,7 @@
     },
     {
       "time": "2026/11/18 12:24:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -67816,7 +68056,7 @@
     },
     {
       "time": "2026/11/18 13:56:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -67916,12 +68156,12 @@
     },
     {
       "time": "2026/11/18 14:20:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/18 14:21:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -68021,17 +68261,17 @@
     },
     {
       "time": "2026/11/18 14:41:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/18 14:43:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/18 14:44:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -68086,7 +68326,7 @@
     },
     {
       "time": "2026/11/18 14:59:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -69036,7 +69276,7 @@
     },
     {
       "time": "2026/11/19 02:10:59",
-      "spot": 738.0,
+      "spot": 738,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -69481,7 +69721,7 @@
     },
     {
       "time": "2026/11/19 03:47:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -69616,7 +69856,7 @@
     },
     {
       "time": "2026/11/19 04:14:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -69691,7 +69931,7 @@
     },
     {
       "time": "2026/11/19 04:29:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -69771,7 +70011,7 @@
     },
     {
       "time": "2026/11/19 04:44:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -69816,7 +70056,7 @@
     },
     {
       "time": "2026/11/19 04:53:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -69936,7 +70176,7 @@
     },
     {
       "time": "2026/11/19 05:16:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -70341,7 +70581,7 @@
     },
     {
       "time": "2026/11/19 06:46:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -71191,7 +71431,7 @@
     },
     {
       "time": "2026/11/19 09:10:59",
-      "spot": 719.0,
+      "spot": 719,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -72466,7 +72706,7 @@
     },
     {
       "time": "2026/11/19 13:05:59",
-      "spot": 715.0,
+      "spot": 715,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -72521,7 +72761,7 @@
     },
     {
       "time": "2026/11/19 13:16:59",
-      "spot": 715.0,
+      "spot": 715,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -72786,7 +73026,7 @@
     },
     {
       "time": "2026/11/19 14:09:59",
-      "spot": 715.0,
+      "spot": 715,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -72826,7 +73066,7 @@
     },
     {
       "time": "2026/11/19 14:17:59",
-      "spot": 715.0,
+      "spot": 715,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -73271,7 +73511,7 @@
     },
     {
       "time": "2026/11/19 15:45:59",
-      "spot": 715.0,
+      "spot": 715,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -73291,7 +73531,7 @@
     },
     {
       "time": "2026/11/19 15:49:59",
-      "spot": 715.0,
+      "spot": 715,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -73391,7 +73631,7 @@
     },
     {
       "time": "2026/11/19 16:09:59",
-      "spot": 716.0,
+      "spot": 716,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -73501,7 +73741,7 @@
     },
     {
       "time": "2026/11/19 16:32:59",
-      "spot": 715.0,
+      "spot": 715,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -73656,7 +73896,7 @@
     },
     {
       "time": "2026/11/20 01:03:59",
-      "spot": 713.0,
+      "spot": 713,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -74111,7 +74351,7 @@
     },
     {
       "time": "2026/11/20 02:34:59",
-      "spot": 714.0,
+      "spot": 714,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -74276,7 +74516,7 @@
     },
     {
       "time": "2026/11/20 03:08:59",
-      "spot": 713.0,
+      "spot": 713,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -74336,7 +74576,7 @@
     },
     {
       "time": "2026/11/20 03:22:59",
-      "spot": 712.0,
+      "spot": 712,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -74446,7 +74686,7 @@
     },
     {
       "time": "2026/11/20 03:46:59",
-      "spot": 712.0,
+      "spot": 712,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -74711,7 +74951,7 @@
     },
     {
       "time": "2026/11/20 04:38:59",
-      "spot": 710.0,
+      "spot": 710,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -75111,7 +75351,7 @@
     },
     {
       "time": "2026/11/20 05:55:59",
-      "spot": 710.0,
+      "spot": 710,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -75346,7 +75586,7 @@
     },
     {
       "time": "2026/11/20 06:47:15",
-      "spot": 714.0,
+      "spot": 714,
       "source": "Authenticated SPY Magic underlying quote"
     },
     {
@@ -76301,7 +76541,7 @@
     },
     {
       "time": "2026/11/20 09:03:59",
-      "spot": 701.0,
+      "spot": 701,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -76606,7 +76846,7 @@
     },
     {
       "time": "2026/11/20 09:45:59",
-      "spot": 700.0,
+      "spot": 700,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -78175,7 +78415,7 @@
     },
     {
       "time": "2026/11/20 13:18:59",
-      "spot": 692.0,
+      "spot": 692,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -78375,7 +78615,7 @@
     },
     {
       "time": "2026/11/20 13:54:59",
-      "spot": 694.0,
+      "spot": 694,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -78695,7 +78935,7 @@
     },
     {
       "time": "2026/11/20 14:58:59",
-      "spot": 696.0,
+      "spot": 696,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -78855,7 +79095,7 @@
     },
     {
       "time": "2026/11/20 15:30:59",
-      "spot": 698.0,
+      "spot": 698,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -78870,12 +79110,12 @@
     },
     {
       "time": "2026/11/20 15:33:59",
-      "spot": 698.0,
+      "spot": 698,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/20 15:34:59",
-      "spot": 698.0,
+      "spot": 698,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -78895,7 +79135,7 @@
     },
     {
       "time": "2026/11/20 15:38:59",
-      "spot": 698.0,
+      "spot": 698,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -79660,7 +79900,7 @@
     },
     {
       "time": "2026/11/23 02:10:59",
-      "spot": 709.0,
+      "spot": 709,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -80400,7 +80640,7 @@
     },
     {
       "time": "2026/11/23 04:37:59",
-      "spot": 707.0,
+      "spot": 707,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -80710,7 +80950,7 @@
     },
     {
       "time": "2026/11/23 05:35:59",
-      "spot": 707.0,
+      "spot": 707,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -81015,7 +81255,7 @@
     },
     {
       "time": "2026/11/23 06:45:59",
-      "spot": 718.0,
+      "spot": 718,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -81170,7 +81410,7 @@
     },
     {
       "time": "2026/11/23 07:07:59",
-      "spot": 722.0,
+      "spot": 722,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -81873,7 +82113,7 @@
     },
     {
       "time": "2026/11/23 08:53:59",
-      "spot": 722.0,
+      "spot": 722,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -82233,7 +82473,7 @@
     },
     {
       "time": "2026/11/23 10:02:59",
-      "spot": 723.0,
+      "spot": 723,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -82593,7 +82833,7 @@
     },
     {
       "time": "2026/11/23 11:09:59",
-      "spot": 723.0,
+      "spot": 723,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -83438,7 +83678,7 @@
     },
     {
       "time": "2026/11/23 13:40:59",
-      "spot": 723.0,
+      "spot": 723,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -83638,7 +83878,7 @@
     },
     {
       "time": "2026/11/23 14:21:59",
-      "spot": 724.0,
+      "spot": 724,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -83693,12 +83933,12 @@
     },
     {
       "time": "2026/11/23 14:34:59",
-      "spot": 724.0,
+      "spot": 724,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/23 14:35:59",
-      "spot": 724.0,
+      "spot": 724,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -84048,7 +84288,7 @@
     },
     {
       "time": "2026/11/23 15:48:59",
-      "spot": 721.0,
+      "spot": 721,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -84103,7 +84343,7 @@
     },
     {
       "time": "2026/11/23 16:00:59",
-      "spot": 722.0,
+      "spot": 722,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -84133,7 +84373,7 @@
     },
     {
       "time": "2026/11/23 16:06:59",
-      "spot": 722.0,
+      "spot": 722,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -84148,7 +84388,7 @@
     },
     {
       "time": "2026/11/23 16:09:59",
-      "spot": 722.0,
+      "spot": 722,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -84238,7 +84478,7 @@
     },
     {
       "time": "2026/11/23 16:28:59",
-      "spot": 724.0,
+      "spot": 724,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -84273,7 +84513,7 @@
     },
     {
       "time": "2026/11/23 16:35:59",
-      "spot": 723.0,
+      "spot": 723,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -84463,7 +84703,7 @@
     },
     {
       "time": "2026/11/24 01:13:59",
-      "spot": 720.0,
+      "spot": 720,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -85133,7 +85373,7 @@
     },
     {
       "time": "2026/11/24 03:31:59",
-      "spot": 716.0,
+      "spot": 716,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -85543,7 +85783,7 @@
     },
     {
       "time": "2026/11/24 04:51:59",
-      "spot": 716.0,
+      "spot": 716,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -86028,7 +86268,7 @@
     },
     {
       "time": "2026/11/24 06:36:59",
-      "spot": 714.0,
+      "spot": 714,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -86768,7 +87008,7 @@
     },
     {
       "time": "2026/11/24 08:16:59",
-      "spot": 713.0,
+      "spot": 713,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -86838,7 +87078,7 @@
     },
     {
       "time": "2026/11/24 08:27:59",
-      "spot": 715.0,
+      "spot": 715,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -87333,7 +87573,7 @@
     },
     {
       "time": "2026/11/24 09:49:59",
-      "spot": 719.0,
+      "spot": 719,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -87707,7 +87947,7 @@
     },
     {
       "time": "2026/11/24 10:41:59",
-      "spot": 719.0,
+      "spot": 719,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -87792,7 +88032,7 @@
     },
     {
       "time": "2026/11/24 10:56:00",
-      "spot": 717.0,
+      "spot": 717,
       "source": "Authenticated SPY Magic underlying quote"
     },
     {
@@ -88092,7 +88332,7 @@
     },
     {
       "time": "2026/11/24 11:51:59",
-      "spot": 717.0,
+      "spot": 717,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -88277,7 +88517,7 @@
     },
     {
       "time": "2026/11/24 12:25:59",
-      "spot": 716.0,
+      "spot": 716,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -88697,7 +88937,7 @@
     },
     {
       "time": "2026/11/24 13:40:59",
-      "spot": 718.0,
+      "spot": 718,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -88792,7 +89032,7 @@
     },
     {
       "time": "2026/11/24 13:59:59",
-      "spot": 718.0,
+      "spot": 718,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -88892,12 +89132,12 @@
     },
     {
       "time": "2026/11/24 14:19:59",
-      "spot": 718.0,
+      "spot": 718,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/24 14:20:59",
-      "spot": 718.0,
+      "spot": 718,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -88927,7 +89167,7 @@
     },
     {
       "time": "2026/11/24 14:26:59",
-      "spot": 718.0,
+      "spot": 718,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -89092,7 +89332,7 @@
     },
     {
       "time": "2026/11/24 15:02:59",
-      "spot": 719.0,
+      "spot": 719,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -89412,7 +89652,7 @@
     },
     {
       "time": "2026/11/24 16:09:59",
-      "spot": 716.0,
+      "spot": 716,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -89522,7 +89762,7 @@
     },
     {
       "time": "2026/11/24 16:25:59",
-      "spot": 717.0,
+      "spot": 717,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -89577,7 +89817,7 @@
     },
     {
       "time": "2026/11/24 16:36:59",
-      "spot": 716.0,
+      "spot": 716,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -89812,7 +90052,7 @@
     },
     {
       "time": "2026/11/25 01:24:59",
-      "spot": 710.0,
+      "spot": 710,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -90102,7 +90342,7 @@
     },
     {
       "time": "2026/11/25 02:23:59",
-      "spot": 708.0,
+      "spot": 708,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -90662,7 +90902,7 @@
     },
     {
       "time": "2026/11/25 04:15:59",
-      "spot": 705.0,
+      "spot": 705,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -90702,7 +90942,7 @@
     },
     {
       "time": "2026/11/25 04:22:59",
-      "spot": 705.0,
+      "spot": 705,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -90732,7 +90972,7 @@
     },
     {
       "time": "2026/11/25 04:28:59",
-      "spot": 705.0,
+      "spot": 705,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -90832,7 +91072,7 @@
     },
     {
       "time": "2026/11/25 04:47:59",
-      "spot": 705.0,
+      "spot": 705,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -90937,7 +91177,7 @@
     },
     {
       "time": "2026/11/25 05:08:59",
-      "spot": 705.0,
+      "spot": 705,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -90992,7 +91232,7 @@
     },
     {
       "time": "2026/11/25 05:17:59",
-      "spot": 705.0,
+      "spot": 705,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -91067,7 +91307,7 @@
     },
     {
       "time": "2026/11/25 05:32:59",
-      "spot": 704.0,
+      "spot": 704,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -91277,7 +91517,7 @@
     },
     {
       "time": "2026/11/25 06:12:59",
-      "spot": 704.0,
+      "spot": 704,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -91462,12 +91702,12 @@
     },
     {
       "time": "2026/11/25 06:55:03",
-      "spot": 700.0,
+      "spot": 700,
       "source": "Authenticated SPY Magic underlying quote"
     },
     {
       "time": "2026/11/25 06:55:59",
-      "spot": 701.0,
+      "spot": 701,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -91652,7 +91892,7 @@
     },
     {
       "time": "2026/11/25 07:23:59",
-      "spot": 699.0,
+      "spot": 699,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -92876,7 +93116,7 @@
     },
     {
       "time": "2026/11/25 10:46:59",
-      "spot": 717.0,
+      "spot": 717,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -93166,7 +93406,7 @@
     },
     {
       "time": "2026/11/25 11:40:59",
-      "spot": 718.0,
+      "spot": 718,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -93756,7 +93996,7 @@
     },
     {
       "time": "2026/11/25 13:28:59",
-      "spot": 717.0,
+      "spot": 717,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -93876,7 +94116,7 @@
     },
     {
       "time": "2026/11/25 13:52:59",
-      "spot": 716.0,
+      "spot": 716,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -93971,12 +94211,12 @@
     },
     {
       "time": "2026/11/25 14:11:59",
-      "spot": 716.0,
+      "spot": 716,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/25 14:13:59",
-      "spot": 716.0,
+      "spot": 716,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -94246,7 +94486,7 @@
     },
     {
       "time": "2026/11/25 15:09:59",
-      "spot": 717.0,
+      "spot": 717,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -94281,7 +94521,7 @@
     },
     {
       "time": "2026/11/25 15:17:59",
-      "spot": 717.0,
+      "spot": 717,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -94301,7 +94541,7 @@
     },
     {
       "time": "2026/11/25 15:21:59",
-      "spot": 717.0,
+      "spot": 717,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -94326,7 +94566,7 @@
     },
     {
       "time": "2026/11/25 15:27:59",
-      "spot": 717.0,
+      "spot": 717,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -94501,7 +94741,7 @@
     },
     {
       "time": "2026/11/25 16:02:59",
-      "spot": 719.0,
+      "spot": 719,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -94721,7 +94961,7 @@
     },
     {
       "time": "2026/11/25 16:46:59",
-      "spot": 720.0,
+      "spot": 720,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -94881,7 +95121,7 @@
     },
     {
       "time": "2026/11/27 01:18:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -94911,7 +95151,7 @@
     },
     {
       "time": "2026/11/27 01:24:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -95361,7 +95601,7 @@
     },
     {
       "time": "2026/11/27 03:01:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -95516,7 +95756,7 @@
     },
     {
       "time": "2026/11/27 03:37:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -95951,7 +96191,7 @@
     },
     {
       "time": "2026/11/27 05:05:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -96001,12 +96241,12 @@
     },
     {
       "time": "2026/11/27 05:15:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/27 05:16:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -96201,12 +96441,12 @@
     },
     {
       "time": "2026/11/27 05:55:59",
-      "spot": 728.0,
+      "spot": 728,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/27 05:56:59",
-      "spot": 728.0,
+      "spot": 728,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -97016,12 +97256,12 @@
     },
     {
       "time": "2026/11/27 08:48:59",
-      "spot": 727.0,
+      "spot": 727,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/27 08:49:59",
-      "spot": 727.0,
+      "spot": 727,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -97751,7 +97991,7 @@
     },
     {
       "time": "2026/11/27 11:23:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -97761,17 +98001,17 @@
     },
     {
       "time": "2026/11/27 11:25:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/27 11:26:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/27 11:27:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -97786,7 +98026,7 @@
     },
     {
       "time": "2026/11/27 11:30:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -97901,7 +98141,7 @@
     },
     {
       "time": "2026/11/27 11:53:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -97921,12 +98161,12 @@
     },
     {
       "time": "2026/11/27 11:57:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/27 11:58:59",
-      "spot": 729.0,
+      "spot": 729,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -98101,12 +98341,12 @@
     },
     {
       "time": "2026/11/27 12:34:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/27 12:35:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -98221,7 +98461,7 @@
     },
     {
       "time": "2026/11/27 12:59:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -98231,7 +98471,7 @@
     },
     {
       "time": "2026/11/27 13:01:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -98296,7 +98536,7 @@
     },
     {
       "time": "2026/11/27 13:14:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -98341,7 +98581,7 @@
     },
     {
       "time": "2026/11/27 13:23:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -98496,7 +98736,7 @@
     },
     {
       "time": "2026/11/27 13:57:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -98671,7 +98911,7 @@
     },
     {
       "time": "2026/11/30 01:32:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -98946,7 +99186,7 @@
     },
     {
       "time": "2026/11/30 02:35:59",
-      "spot": 732.0,
+      "spot": 732,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -99271,7 +99511,7 @@
     },
     {
       "time": "2026/11/30 03:50:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -99336,7 +99576,7 @@
     },
     {
       "time": "2026/11/30 04:04:59",
-      "spot": 730.0,
+      "spot": 730,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -99601,7 +99841,7 @@
     },
     {
       "time": "2026/11/30 04:57:59",
-      "spot": 732.0,
+      "spot": 732,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -99611,7 +99851,7 @@
     },
     {
       "time": "2026/11/30 04:59:59",
-      "spot": 732.0,
+      "spot": 732,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -99716,7 +99956,7 @@
     },
     {
       "time": "2026/11/30 05:21:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -100396,7 +100636,7 @@
     },
     {
       "time": "2026/11/30 07:17:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -100406,7 +100646,7 @@
     },
     {
       "time": "2026/11/30 07:18:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -100716,7 +100956,7 @@
     },
     {
       "time": "2026/11/30 07:47:02",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Authenticated SPY Magic underlying quote"
     },
     {
@@ -100966,7 +101206,7 @@
     },
     {
       "time": "2026/11/30 08:20:59",
-      "spot": 733.0,
+      "spot": 733,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -101086,7 +101326,7 @@
     },
     {
       "time": "2026/11/30 08:36:59",
-      "spot": 731.0,
+      "spot": 731,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -102230,7 +102470,7 @@
     },
     {
       "time": "2026/11/30 11:49:59",
-      "spot": 733.0,
+      "spot": 733,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -102460,7 +102700,7 @@
     },
     {
       "time": "2026/11/30 12:32:59",
-      "spot": 734.0,
+      "spot": 734,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -102705,7 +102945,7 @@
     },
     {
       "time": "2026/11/30 13:13:32",
-      "spot": 733.0
+      "spot": 733
     },
     {
       "time": "2026/11/30 13:13:59",
@@ -102829,7 +103069,7 @@
     },
     {
       "time": "2026/11/30 13:37:59",
-      "spot": 733.0,
+      "spot": 733,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -103349,7 +103589,7 @@
     },
     {
       "time": "2026/11/30 15:30:59",
-      "spot": 734.0,
+      "spot": 734,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -103364,7 +103604,7 @@
     },
     {
       "time": "2026/11/30 15:33:59",
-      "spot": 734.0,
+      "spot": 734,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -103374,7 +103614,7 @@
     },
     {
       "time": "2026/11/30 15:35:59",
-      "spot": 734.0,
+      "spot": 734,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -103389,12 +103629,12 @@
     },
     {
       "time": "2026/11/30 15:40:59",
-      "spot": 734.0,
+      "spot": 734,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/11/30 15:41:59",
-      "spot": 734.0,
+      "spot": 734,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -103639,7 +103879,7 @@
     },
     {
       "time": "2026/11/30 16:31:59",
-      "spot": 734.0,
+      "spot": 734,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -103933,7 +104173,7 @@
     },
     {
       "time": "2026/12/01 01:36:59",
-      "spot": 735.0,
+      "spot": 735,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -104063,7 +104303,7 @@
     },
     {
       "time": "2026/12/01 02:03:59",
-      "spot": 735.0,
+      "spot": 735,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -104093,12 +104333,12 @@
     },
     {
       "time": "2026/12/01 02:09:59",
-      "spot": 735.0,
+      "spot": 735,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/12/01 02:10:59",
-      "spot": 735.0,
+      "spot": 735,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -104863,7 +105103,7 @@
     },
     {
       "time": "2026/12/01 04:51:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -104898,7 +105138,7 @@
     },
     {
       "time": "2026/12/01 04:58:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -104998,7 +105238,7 @@
     },
     {
       "time": "2026/12/01 05:18:59",
-      "spot": 736.0,
+      "spot": 736,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -105058,7 +105298,7 @@
     },
     {
       "time": "2026/12/01 05:30:59",
-      "spot": 736.0,
+      "spot": 736,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -105423,7 +105663,7 @@
     },
     {
       "time": "2026/12/01 06:55:54",
-      "spot": 738.0,
+      "spot": 738,
       "source": "Authenticated SPY Magic underlying quote"
     },
     {
@@ -105438,7 +105678,7 @@
     },
     {
       "time": "2026/12/01 06:57:59",
-      "spot": 738.0,
+      "spot": 738,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -105543,7 +105783,7 @@
     },
     {
       "time": "2026/12/01 07:16:59",
-      "spot": 734.0,
+      "spot": 734,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -105718,7 +105958,7 @@
     },
     {
       "time": "2026/12/01 07:47:59",
-      "spot": 738.0,
+      "spot": 738,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -106468,7 +106708,7 @@
     },
     {
       "time": "2026/12/01 09:54:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -107458,7 +107698,7 @@
     },
     {
       "time": "2026/12/01 12:48:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -107803,7 +108043,7 @@
     },
     {
       "time": "2026/12/01 13:48:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -107838,7 +108078,7 @@
     },
     {
       "time": "2026/12/01 13:55:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -107858,7 +108098,7 @@
     },
     {
       "time": "2026/12/01 13:59:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -107958,7 +108198,7 @@
     },
     {
       "time": "2026/12/01 14:21:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -107978,12 +108218,12 @@
     },
     {
       "time": "2026/12/01 14:25:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/12/01 14:26:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -108133,7 +108373,7 @@
     },
     {
       "time": "2026/12/01 14:56:59",
-      "spot": 738.0,
+      "spot": 738,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -108213,7 +108453,7 @@
     },
     {
       "time": "2026/12/01 15:12:59",
-      "spot": 738.0,
+      "spot": 738,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -108358,7 +108598,7 @@
     },
     {
       "time": "2026/12/01 15:43:59",
-      "spot": 738.0,
+      "spot": 738,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -108433,7 +108673,7 @@
     },
     {
       "time": "2026/12/01 15:59:59",
-      "spot": 738.0,
+      "spot": 738,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -108803,7 +109043,7 @@
     },
     {
       "time": "2026/12/02 01:26:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -108878,7 +109118,7 @@
     },
     {
       "time": "2026/12/02 01:41:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -109153,7 +109393,7 @@
     },
     {
       "time": "2026/12/02 02:53:59",
-      "spot": 737.0,
+      "spot": 737,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -109268,7 +109508,7 @@
     },
     {
       "time": "2026/12/02 03:26:59",
-      "spot": 738.0,
+      "spot": 738,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -109503,7 +109743,7 @@
     },
     {
       "time": "2026/12/02 04:16:59",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -109893,12 +110133,12 @@
     },
     {
       "time": "2026/12/02 05:34:59",
-      "spot": 741.0,
+      "spot": 741,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
       "time": "2026/12/02 05:35:59",
-      "spot": 741.0,
+      "spot": 741,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -110048,7 +110288,7 @@
     },
     {
       "time": "2026/12/02 06:05:59",
-      "spot": 740.0,
+      "spot": 740,
       "source": "Yahoo SPY completed 1-minute close including extended hours"
     },
     {
@@ -110103,7 +110343,7 @@
     },
     {
       "time": "2026/12/02 06:31:51",
-      "spot": 739.0,
+      "spot": 739,
       "source": "Authenticated SPY Magic underlying quote"
     },
     {
@@ -110808,19 +111048,33 @@
     {
       "time": "2026/12/02 07:38:59",
       "spot": 737.7000122070312
+    },
+    {
+      "time": "2026/12/07 08:29:40",
+      "spot": 720.51,
+      "source": "SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/12/07 09:34:07",
+      "spot": 719.54,
+      "source": "SPY Magic underlying quote"
+    },
+    {
+      "time": "2026/12/07 10:39:43",
+      "spot": 721.5,
+      "source": "SPY Magic underlying quote"
     }
   ],
-  "latest_session_alert_count": 76,
+  "latest_session_alert_count": 123,
   "coverage_note": "December 2 daily calculation. Authenticated Magic alerts plus completed Yahoo one-minute closes including extended hours. Earlier price exclusions preserved. Brief intraminute crossings may be missed; partial source alert window.",
   "classification_version": "otm-sequence-v2",
-  "latest_alert_time": "2026/12/02 07:37:06",
+  "latest_alert_time": "2026/12/07 10:39:43",
   "latest_capture_summary": {
-    "date": "2026-12-02",
-    "alerts": 235,
-    "new_alerts": 36,
+    "date": "2026-12-07",
+    "alerts": 123,
     "complete_session": false
   },
-  "evaluated_at": "2026/12/02 07:38:59",
+  "evaluated_at": "2026/12/07 10:39:43",
   "capture_history": [
     {
       "date": "2026-10-30",
@@ -110897,6 +111151,7 @@
   ],
   "publication_mode": "approved_signals",
   "public_price_evidence_note": "Retained price observations supporting qualification timestamps, first observed crossings, expiration checks, and the latest board price. Full collection history remains private.",
-  "publication_revision": 13,
-  "published_at": "2026-12-02T15:39:22.099730+00:00"
+  "publication_revision": 14,
+  "published_at": "2026-12-07T18:40:00Z",
+  "qualification_refresh_note": "December 7 qualifications and retirements use the captured SPY Magic underlying quotes through 10:39:43 a.m. Pacific. Intraminute crossings between alerts and historical carryover outcomes remain subject to minute-bar reconciliation."
 }
