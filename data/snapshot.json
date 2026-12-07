@@ -1,6 +1,6 @@
 {
   "research_as_of": "2026-11-13",
-  "flow_imported_at": "2026-12-02T15:39:19.097435+00:00",
+  "flow_imported_at": "2026-12-07T17:13:51.589979+00:00",
   "events_checked_at": "2026-11-13T16:21:49.004860+00:00",
   "events": [
     {
@@ -78,7 +78,7 @@
       "title": "Investor Day",
       "date": "2026-11-12",
       "end_date": "2026-11-12",
-      "time": "9:30 AM\u201312:00 PM PT",
+      "time": "9:30 AM–12:00 PM PT",
       "category": "Investor / analyst",
       "url": "https://ir.atimaterials.com/news-events/news-details/2026/ATI-to-host-Investor-Day-on-November-12-2026/default.aspx",
       "summary": "Growth opportunities and new financial targets.",
@@ -134,7 +134,7 @@
       "title": "Investor Day",
       "date": "2026-11-17",
       "end_date": "2026-11-17",
-      "time": "5:45\u20139:00 AM PT",
+      "time": "5:45–9:00 AM PT",
       "category": "Investor / analyst",
       "url": "https://investors.bldr.com/news/news-details/2026/Builders-FirstSource-to-Host-2026-Investor-Day/default.aspx",
       "summary": "Management presents growth strategy, digital initiatives, capital allocation and long-term targets, with Q&A.",
@@ -162,10 +162,10 @@
     },
     {
       "ticker": "ONTO",
-      "title": "Momentum Unleashed \u00b7 Analyst Event",
+      "title": "Momentum Unleashed · Analyst Event",
       "date": "2026-12-17",
       "end_date": "2026-12-17",
-      "time": "6:30\u201310:00 AM PT",
+      "time": "6:30–10:00 AM PT",
       "category": "Investor / analyst",
       "url": "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Opens-Registration-for-December-2026-Analyst-Event/default.aspx",
       "summary": "Executive presentations on market opportunities, products and margins, followed by Q&A and technology sessions.",
@@ -176,14 +176,14 @@
     },
     {
       "ticker": "ABVX",
-      "title": "UEG Week \u00b7 obefazimod clinical presentations",
+      "title": "UEG Week · obefazimod clinical presentations",
       "date": "2026-10-17",
       "end_date": "2026-10-20",
       "time": "See scientific agenda",
       "category": "Clinical / scientific data",
       "url": "https://ir.abivax.com/news-releases/news-release-details/abivax-present-data-obefazimod-united-european-gastroenterology",
       "summary": "Company-announced obefazimod research presentations at UEG Week in Barcelona. This is a scientific meeting, not an investor day.",
-      "note": "Company release was visible in search indexing but direct access returned 403. Organizer https://ueg.eu/week confirms October 17\u201320. No outcome or new efficacy result is assumed.",
+      "note": "Company release was visible in search indexing but direct access returned 403. Organizer https://ueg.eu/week confirms October 17–20. No outcome or new efficacy result is assumed.",
       "status": "Confirmed",
       "earnings_related": false,
       "verified_on": "2026-10-15"
@@ -204,7 +204,7 @@
     },
     {
       "ticker": "CRSP",
-      "title": "ACR \u00b7 zugo-cel clinical-data poster",
+      "title": "ACR · zugo-cel clinical-data poster",
       "date": "2026-11-08",
       "end_date": "2026-11-08",
       "time": "7:30 AM PT",
@@ -218,7 +218,7 @@
     },
     {
       "ticker": "CRSP",
-      "title": "AHA \u00b7 CTX310 late-breaking clinical data",
+      "title": "AHA · CTX310 late-breaking clinical data",
       "date": "2026-11-09",
       "end_date": "2026-11-09",
       "time": "6:00 AM PT",
@@ -280,7 +280,7 @@
     },
     {
       "ticker": "ESTC",
-      "title": "Elastic AI event \u00b7 San Francisco",
+      "title": "Elastic AI event · San Francisco",
       "date": "2026-11-04",
       "end_date": "2026-11-04",
       "time": "See official agenda",
@@ -348,7 +348,7 @@
       "time": "See official agenda",
       "category": "Company / technology",
       "url": "https://www.nvidia.com/en-eu/gtc/faq/",
-      "summary": "Workshops October 20, Jensen Huang keynote October 21, conference and exhibits October 21\u201322. Technical/customer event; attendance is confirmed, but no financial-guidance announcement is promised.",
+      "summary": "Workshops October 20, Jensen Huang keynote October 21, conference and exhibits October 21–22. Technical/customer event; attendance is confirmed, but no financial-guidance announcement is promised.",
       "note": "Event falls within at least one captured contract window. Timing overlap does not establish trade intent or causation.",
       "status": "Confirmed",
       "earnings_related": false,
@@ -356,7 +356,7 @@
     },
     {
       "ticker": "NVDA",
-      "title": "SC26 \u00b7 NVIDIA appearance",
+      "title": "SC26 · NVIDIA appearance",
       "date": "2026-11-15",
       "end_date": "2026-11-20",
       "time": "See official agenda",
@@ -429,7 +429,7 @@
     },
     {
       "ticker": "SMCI",
-      "title": "GTC Berlin \u00b7 Supermicro appearance",
+      "title": "GTC Berlin · Supermicro appearance",
       "date": "2026-10-20",
       "end_date": "2026-10-22",
       "time": "See official agenda",
@@ -443,7 +443,7 @@
     },
     {
       "ticker": "SMCI",
-      "title": "Intel AI Summit Seoul \u00b7 Supermicro appearance",
+      "title": "Intel AI Summit Seoul · Supermicro appearance",
       "date": "2026-11-12",
       "end_date": "2026-11-12",
       "time": "See official agenda",
@@ -457,7 +457,7 @@
     },
     {
       "ticker": "SMCI",
-      "title": "SC26 \u00b7 Supermicro appearance",
+      "title": "SC26 · Supermicro appearance",
       "date": "2026-11-15",
       "end_date": "2026-11-20",
       "time": "See official agenda",
@@ -471,7 +471,7 @@
     },
     {
       "ticker": "SMCI",
-      "title": "GITEX \u00b7 Supermicro appearance",
+      "title": "GITEX · Supermicro appearance",
       "date": "2026-12-07",
       "end_date": "2026-12-11",
       "time": "See official agenda",
@@ -485,7 +485,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "TERATEC Forum \u00b7 AMD participation",
+      "title": "TERATEC Forum · AMD participation",
       "date": "2026-10-20",
       "end_date": "2026-10-21",
       "time": "See official agenda",
@@ -499,7 +499,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "PyTorch North America \u00b7 AMD participation",
+      "title": "PyTorch North America · AMD participation",
       "date": "2026-10-20",
       "end_date": "2026-10-21",
       "time": "See official agenda",
@@ -513,7 +513,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "Microsoft AI Tour London \u00b7 AMD participation",
+      "title": "Microsoft AI Tour London · AMD participation",
       "date": "2026-10-21",
       "end_date": "2026-10-21",
       "time": "See official agenda",
@@ -527,7 +527,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "Oracle AI World \u00b7 AMD participation",
+      "title": "Oracle AI World · AMD participation",
       "date": "2026-10-25",
       "end_date": "2026-10-28",
       "time": "See official agenda",
@@ -541,7 +541,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "Embedded AI Working Group \u00b7 AMD participation",
+      "title": "Embedded AI Working Group · AMD participation",
       "date": "2026-11-03",
       "end_date": "2026-11-04",
       "time": "See official agenda",
@@ -561,7 +561,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "SPWG \u00b7 AMD participation",
+      "title": "SPWG · AMD participation",
       "date": "2026-11-03",
       "end_date": "2026-11-05",
       "time": "See official agenda",
@@ -581,7 +581,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "SC26 \u00b7 AMD participation",
+      "title": "SC26 · AMD participation",
       "date": "2026-11-16",
       "end_date": "2026-11-19",
       "time": "See official agenda",
@@ -616,7 +616,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "Microsoft Ignite \u00b7 AMD participation",
+      "title": "Microsoft Ignite · AMD participation",
       "date": "2026-11-17",
       "end_date": "2026-11-20",
       "time": "See official agenda",
@@ -651,7 +651,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "AWS re:Invent \u00b7 AMD participation",
+      "title": "AWS re:Invent · AMD participation",
       "date": "2026-12-01",
       "end_date": "2026-12-05",
       "time": "See official agenda",
@@ -682,7 +682,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "Adopt AI \u00b7 AMD participation",
+      "title": "Adopt AI · AMD participation",
       "date": "2026-12-03",
       "end_date": "2026-12-04",
       "time": "See official agenda",
@@ -713,7 +713,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "NeurIPS \u00b7 AMD participation",
+      "title": "NeurIPS · AMD participation",
       "date": "2026-12-06",
       "end_date": "2026-12-12",
       "time": "See official agenda",
@@ -744,7 +744,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "GITEX \u00b7 AMD participation",
+      "title": "GITEX · AMD participation",
       "date": "2026-12-08",
       "end_date": "2026-12-11",
       "time": "See official agenda",
@@ -775,7 +775,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "CES \u00b7 AMD participation",
+      "title": "CES · AMD participation",
       "date": "2027-01-06",
       "end_date": "2027-01-09",
       "time": "See official agenda",
@@ -834,7 +834,7 @@
     },
     {
       "ticker": "AMD",
-      "title": "Cisco Live EMEA \u00b7 AMD participation",
+      "title": "Cisco Live EMEA · AMD participation",
       "date": "2027-02-08",
       "end_date": "2027-02-12",
       "time": "See official agenda",
@@ -865,21 +865,21 @@
     },
     {
       "ticker": "SOUN",
-      "title": "Money20/20 USA \u00b7 SoundHound demos",
+      "title": "Money20/20 USA · SoundHound demos",
       "date": "2026-10-19",
       "end_date": "2026-10-21",
       "time": "See official exhibitor schedule",
       "category": "Company / technology",
       "url": "https://www.soundhound.com/newsroom/soundhound-ai-to-showcase-ai-agents-for-banking-and-financial-services-at-money20-20-usa-2026",
       "summary": "Industry exhibition with OASYS banking-agent demonstrations. A product showcase, not an investor day or promised guidance.",
-      "note": "October 20 FARCRY ULTRA captured an approximately $86K ask-side aggregate in April 16, 2027 $10 calls at 10:33:15 PT. The trade printed during the October 19\u201321 booth window; its long expiration includes many later drivers. Single observed direction in this three-filter session capture, not proof of broad bullish consensus or event causation.",
+      "note": "October 20 FARCRY ULTRA captured an approximately $86K ask-side aggregate in April 16, 2027 $10 calls at 10:33:15 PT. The trade printed during the October 19–21 booth window; its long expiration includes many later drivers. Single observed direction in this three-filter session capture, not proof of broad bullish consensus or event causation.",
       "status": "Confirmed",
       "earnings_related": false,
       "verified_on": "2026-10-20"
     },
     {
       "ticker": "RKLB",
-      "title": "Electron \u00b7 We're Not Hawking Around",
+      "title": "Electron · We're Not Hawking Around",
       "date": "2026-10-21",
       "end_date": "2026-10-21",
       "time": "NET date; launch time not confirmed",
@@ -894,7 +894,7 @@
     },
     {
       "ticker": "RKLB",
-      "title": "Electron \u00b7 The Sea God Surveys",
+      "title": "Electron · The Sea God Surveys",
       "date": "2026-11-04",
       "end_date": "2026-11-04",
       "time": "NET date; launch time not confirmed",
@@ -915,7 +915,7 @@
     },
     {
       "ticker": "RKLB",
-      "title": "Electron \u00b7 The Mountain God Rises",
+      "title": "Electron · The Mountain God Rises",
       "date": "2026-11-10",
       "end_date": "2026-11-10",
       "time": "NET date; launch time not confirmed",
@@ -939,7 +939,7 @@
       "status": "Confirmed",
       "earnings_related": false,
       "verified_on": "2026-10-22",
-      "title": "ESMO \u00b7 Phase 3 intismeran melanoma data presentation",
+      "title": "ESMO · Phase 3 intismeran melanoma data presentation",
       "date": "2026-10-24",
       "end_date": "2026-10-24",
       "time": "7:30 a.m. Pacific / 10:30 a.m. EDT / 4:30 p.m. CEST",
@@ -953,7 +953,7 @@
       "status": "Confirmed",
       "earnings_related": false,
       "verified_on": "2026-10-22",
-      "title": "ESMO \u00b7 Moderna investor webcast",
+      "title": "ESMO · Moderna investor webcast",
       "date": "2026-10-24",
       "end_date": "2026-10-24",
       "time": "10 a.m. Pacific / 1 p.m. EDT / 7 p.m. CEST",
@@ -973,7 +973,7 @@
       "time": "6:00 AM PT",
       "category": "Analyst / investor day",
       "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000147/exhibit9912026q2pressrelea.htm",
-      "summary": "Moderna\u2019s investor relations calendar lists Analyst Day at 9:00 AM Eastern on November 12. This investor event follows the separate November 6 earnings release.",
+      "summary": "Moderna’s investor relations calendar lists Analyst Day at 9:00 AM Eastern on November 12. This investor event follows the separate November 6 earnings release.",
       "note": "In the October 22 capture, the November 13 $180 puts and November 20 $150 puts span Analyst Day; the October 30 $235 calls expire before it. Timing overlap does not establish trade intent.",
       "research_history": [
         {
@@ -984,7 +984,7 @@
     },
     {
       "ticker": "COHR",
-      "title": "Technical Global Symposium \u00b7 Coherent CTO panel",
+      "title": "Technical Global Symposium · Coherent CTO panel",
       "date": "2026-11-17",
       "end_date": "2026-11-17",
       "time": "See official agenda",
@@ -1010,7 +1010,7 @@
     },
     {
       "ticker": "MRVL",
-      "title": "WISH Conference \u00b7 Marvell participation",
+      "title": "WISH Conference · Marvell participation",
       "date": "2026-11-10",
       "end_date": "2026-11-10",
       "time": "See official agenda",
@@ -1034,7 +1034,7 @@
     },
     {
       "ticker": "MRVL",
-      "title": "SC26 \u00b7 Marvell participation",
+      "title": "SC26 · Marvell participation",
       "date": "2026-11-15",
       "end_date": "2026-11-20",
       "time": "See official agenda",
@@ -1073,7 +1073,7 @@
     },
     {
       "ticker": "VRT",
-      "title": "Baird Global Industrial Conference \u00b7 CEO/CFO fireside chat",
+      "title": "Baird Global Industrial Conference · CEO/CFO fireside chat",
       "date": "2026-11-10",
       "end_date": "2026-11-10",
       "time": "5:55 AM PT",
@@ -1093,13 +1093,13 @@
     },
     {
       "ticker": "MRVL",
-      "title": "IEEE ARGENCON \u00b7 Marvell participation",
+      "title": "IEEE ARGENCON · Marvell participation",
       "date": "2026-11-11",
       "end_date": "2026-11-13",
       "time": "See event agenda",
       "category": "Industry / technical conference",
       "url": "https://www.marvell.com/company/events.html",
-      "summary": "Marvell lists the conference in C\u00f3rdoba, Argentina.",
+      "summary": "Marvell lists the conference in Córdoba, Argentina.",
       "note": "Calendar listing only; no trade intent inferred.",
       "status": "Confirmed",
       "earnings_related": false,
@@ -1107,7 +1107,7 @@
     },
     {
       "ticker": "MRVL",
-      "title": "IEEE WinTechCon \u00b7 Marvell participation",
+      "title": "IEEE WinTechCon · Marvell participation",
       "date": "2026-11-18",
       "end_date": "2026-11-19",
       "time": "See event agenda",
@@ -1138,7 +1138,7 @@
     },
     {
       "ticker": "TSM",
-      "title": "Monthly sales release \u00b7 November 2026 revenue",
+      "title": "Monthly sales release · November 2026 revenue",
       "date": "2026-12-10",
       "end_date": "2026-12-10",
       "time": "9:30 PM PT on December 9 (1:30 PM Taipei December 10)",
@@ -1159,13 +1159,13 @@
     },
     {
       "ticker": "COHR",
-      "title": "Neuroscience 2026 \u00b7 Coherent exhibition",
+      "title": "Neuroscience 2026 · Coherent exhibition",
       "date": "2026-11-14",
       "end_date": "2026-11-18",
       "time": "See organizer schedule",
       "category": "Industry exhibition",
       "url": "https://www.coherent.com/events",
-      "summary": "Coherent lists booth 2229 at Neuroscience 2026 in Washington, DC, November 14\u201318. Product exhibition, not an investor day or guidance commitment.",
+      "summary": "Coherent lists booth 2229 at Neuroscience 2026 in Washington, DC, November 14–18. Product exhibition, not an investor day or guidance commitment.",
       "status": "Confirmed",
       "earnings_related": false,
       "verified_on": "2026-11-13",
@@ -1185,13 +1185,13 @@
     },
     {
       "ticker": "NVDA",
-      "title": "SC26 \u00b7 Ian Buck special address",
+      "title": "SC26 · Ian Buck special address",
       "date": "2026-11-16",
       "end_date": "2026-11-16",
-      "time": "2:00\u20133:00 PM PT",
+      "time": "2:00–3:00 PM PT",
       "category": "Technical talk / industry address",
       "url": "https://www.nvidia.com/en-us/events/supercomputing/",
-      "summary": "NVIDIA lists Ian Buck\u2019s SC26 special address at 4\u20135 PM Central on November 16. Technical industry presentation, not an earnings call or promised guidance update.",
+      "summary": "NVIDIA lists Ian Buck’s SC26 special address at 4–5 PM Central on November 16. Technical industry presentation, not an earnings call or promised guidance update.",
       "status": "Confirmed",
       "earnings_related": false,
       "verified_on": "2026-11-13",
@@ -1216,183 +1216,61 @@
   ],
   "flow_scope": "Latest authenticated capture merged with available local history; summary-only publication. Raw flow is excluded except Whispers candidates.",
   "scan_coverage": {
-    "date": "2026-12-02",
+    "date": "2026-12-07",
     "filters": [
-      {
-        "filter": "orange",
-        "rows": 250,
-        "accepted": 238,
-        "excluded": 12,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 07:28:59",
-        "oldest": "2026-11-27 08:51:31",
-        "complete_session": false,
-        "dec02_rows": 14
-      },
-      {
-        "filter": "meme",
-        "rows": 250,
-        "accepted": 239,
-        "excluded": 11,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 07:27:11",
-        "oldest": "2026-11-30 06:39:28",
-        "complete_session": false,
-        "dec02_rows": 16
-      },
-      {
-        "filter": "news",
-        "rows": 75,
-        "accepted": 75,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-01 11:56:24",
-        "oldest": "2026-10-05 07:14:29",
-        "complete_session": false,
-        "dec02_rows": 0,
-        "excluded": 0
-      },
-      {
-        "filter": "nautilus",
-        "rows": 132,
-        "accepted": 131,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 07:30:08",
-        "oldest": "2026-11-16 07:11:41",
-        "complete_session": false,
-        "dec02_rows": 3,
-        "excluded": 1
-      },
       {
         "filter": "farcry",
         "rows": 250,
-        "accepted": 247,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 07:37:50",
-        "oldest": "2026-11-23 09:17:14",
-        "complete_session": false,
-        "dec02_rows": 13,
-        "excluded": 3
+        "accepted": 250,
+        "captured_at": "2026-12-07T17:13:51.589979+00:00",
+        "newest": "2026-12-07 08:54:30",
+        "oldest": "2026-11-30 06:36:22",
+        "complete_session": false
+      },
+      {
+        "filter": "nautilus",
+        "rows": 129,
+        "accepted": 129,
+        "captured_at": "2026-12-07T17:13:51.589979+00:00",
+        "newest": "2026-12-07 08:25:07",
+        "oldest": "2026-11-23 06:50:52",
+        "complete_session": false
       },
       {
         "filter": "psu",
         "rows": 250,
-        "accepted": 247,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 07:35:03",
-        "oldest": "2026-11-24 11:01:39",
-        "complete_session": false,
-        "dec02_rows": 10,
-        "excluded": 3
-      },
-      {
-        "filter": "wf",
-        "rows": 250,
-        "accepted": 249,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 07:36:21",
-        "oldest": "2026-11-30 12:52:38",
-        "complete_session": false,
-        "dec02_rows": 29,
-        "excluded": 1
+        "accepted": 250,
+        "captured_at": "2026-12-07T17:13:51.589979+00:00",
+        "newest": "2026-12-07 08:57:16",
+        "oldest": "2026-12-01 07:26:26",
+        "complete_session": false
       },
       {
         "filter": "bat",
         "rows": 250,
-        "accepted": 248,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 07:08:34",
-        "oldest": "2026-11-20 07:34:59",
-        "complete_session": false,
-        "dec02_rows": 2,
-        "excluded": 2
+        "accepted": 250,
+        "captured_at": "2026-12-07T17:13:51.589979+00:00",
+        "newest": "2026-12-07 08:39:06",
+        "oldest": "2026-11-25 06:59:49",
+        "complete_session": false
       },
       {
         "filter": "freelance",
+        "rows": 164,
+        "accepted": 164,
+        "captured_at": "2026-12-07T17:13:51.589979+00:00",
+        "newest": "2026-12-07 08:39:06",
+        "oldest": "2026-11-23 07:02:44",
+        "complete_session": false
+      },
+      {
+        "filter": "wf",
         "rows": 250,
         "accepted": 250,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 07:30:08",
-        "oldest": "2026-11-19 07:31:02",
-        "complete_session": false,
-        "dec02_rows": 4,
-        "excluded": 0
-      },
-      {
-        "filter": "Founder NAUTILUS",
-        "rows": 18,
-        "accepted": 18,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-01 07:19:25",
-        "oldest": "2026-11-16 07:11:41",
-        "complete_session": false,
-        "dec02_rows": 0,
-        "excluded": 0
-      },
-      {
-        "filter": "Founder FARCRY ULTRA",
-        "rows": 19,
-        "accepted": 19,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 07:18:17",
-        "oldest": "2026-11-16 07:48:46",
-        "complete_session": false,
-        "dec02_rows": 2,
-        "excluded": 0
-      },
-      {
-        "filter": "Founder PSU",
-        "rows": 34,
-        "accepted": 34,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 06:44:03",
-        "oldest": "2026-11-16 07:11:41",
-        "complete_session": false,
-        "dec02_rows": 1,
-        "excluded": 0
-      },
-      {
-        "filter": "Founder WF PSU",
-        "rows": 240,
-        "accepted": 240,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 06:32:53",
-        "oldest": "2026-11-16 06:37:57",
-        "complete_session": false,
-        "dec02_rows": 1,
-        "excluded": 0
-      },
-      {
-        "filter": "Founder BAT",
-        "rows": 65,
-        "accepted": 65,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-01 09:28:34",
-        "oldest": "2026-11-16 10:18:18",
-        "complete_session": false,
-        "dec02_rows": 0,
-        "excluded": 0
-      },
-      {
-        "filter": "Founder Freelance Ultra",
-        "rows": 65,
-        "accepted": 65,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-01 10:47:55",
-        "oldest": "2026-11-19 06:35:28",
-        "complete_session": false,
-        "dec02_rows": 0,
-        "excluded": 0
-      },
-      {
-        "filter": "magic",
-        "rows": 235,
-        "accepted": 235,
-        "captured_at": "2026-12-02T15:39:19.097435+00:00",
-        "newest": "2026-12-02 07:37:06",
-        "oldest": "2026-10-05 07:18:56",
-        "complete_session": false,
-        "dec02_rows": 76,
-        "excluded": 0
+        "captured_at": "2026-12-07T17:13:51.589979+00:00",
+        "newest": "2026-12-07 09:09:19",
+        "oldest": "2026-12-04 07:26:49",
+        "complete_session": false
       }
     ],
     "method": "Exact CSV export and rendered alert capture"
@@ -3301,111 +3179,74 @@
         }
       ],
       "complete_session": false
+    },
+    {
+      "date": "2026-12-07",
+      "captured_at": "2026-12-07T17:13:51.589979+00:00",
+      "filters": [
+        {
+          "filter": "farcry",
+          "rows": 250,
+          "accepted": 250,
+          "captured_at": "2026-12-07T17:13:51.589979+00:00",
+          "newest": "2026-12-07 08:54:30",
+          "oldest": "2026-11-30 06:36:22",
+          "complete_session": false
+        },
+        {
+          "filter": "nautilus",
+          "rows": 129,
+          "accepted": 129,
+          "captured_at": "2026-12-07T17:13:51.589979+00:00",
+          "newest": "2026-12-07 08:25:07",
+          "oldest": "2026-11-23 06:50:52",
+          "complete_session": false
+        },
+        {
+          "filter": "psu",
+          "rows": 250,
+          "accepted": 250,
+          "captured_at": "2026-12-07T17:13:51.589979+00:00",
+          "newest": "2026-12-07 08:57:16",
+          "oldest": "2026-12-01 07:26:26",
+          "complete_session": false
+        },
+        {
+          "filter": "bat",
+          "rows": 250,
+          "accepted": 250,
+          "captured_at": "2026-12-07T17:13:51.589979+00:00",
+          "newest": "2026-12-07 08:39:06",
+          "oldest": "2026-11-25 06:59:49",
+          "complete_session": false
+        },
+        {
+          "filter": "freelance",
+          "rows": 164,
+          "accepted": 164,
+          "captured_at": "2026-12-07T17:13:51.589979+00:00",
+          "newest": "2026-12-07 08:39:06",
+          "oldest": "2026-11-23 07:02:44",
+          "complete_session": false
+        },
+        {
+          "filter": "wf",
+          "rows": 250,
+          "accepted": 250,
+          "captured_at": "2026-12-07T17:13:51.589979+00:00",
+          "newest": "2026-12-07 09:09:19",
+          "oldest": "2026-12-04 07:26:49",
+          "complete_session": false
+        }
+      ],
+      "complete_session": false
     }
   ],
   "publication_mode": "dashboard_summaries",
   "event_matches": [
     {
       "ticker": "AMD",
-      "title": "AWS re:Invent \u00b7 AMD participation",
-      "date": "2026-12-01",
-      "end_date": "2026-12-05",
-      "time": "See official agenda",
-      "category": "Industry / technical appearance",
-      "url": "https://www.amd.com/en/corporate/events.html",
-      "summary": "Technical/customer event; attendance is confirmed, but no financial-guidance announcement is promised.",
-      "note": "Event falls within at least one captured contract window. Timing overlap does not establish trade intent or causation.",
-      "status": "Confirmed",
-      "earnings_related": false,
-      "verified_on": "2026-11-13",
-      "research_history": [
-        {
-          "checked_on": "2026-11-12",
-          "previous_verified_on": "2026-10-20",
-          "note": "Rechecked official event source. Participation and timing do not establish a price catalyst."
-        },
-        {
-          "checked_on": "2026-11-13",
-          "previous_verified_on": "2026-11-12",
-          "note": "Official dated source rechecked. Event timing does not imply trade intent."
-        }
-      ],
-      "flow_overlap_check": {
-        "checked_on": "2026-11-13",
-        "observations": 22,
-        "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
-      },
-      "flow_summary": {
-        "observations": 104,
-        "calls": 52,
-        "puts": 52,
-        "call_premium": 14512475.0,
-        "put_premium": 12169310.0
-      },
-      "contracts": 75,
-      "days_until": -1,
-      "direction": "Mixed",
-      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
-      "previous_capture_flow_summary": {
-        "observations": 95,
-        "calls": 47,
-        "puts": 48,
-        "call_premium": 12997100.0,
-        "put_premium": 10797247.0
-      }
-    },
-    {
-      "ticker": "AMD",
-      "title": "Adopt AI \u00b7 AMD participation",
-      "date": "2026-12-03",
-      "end_date": "2026-12-04",
-      "time": "See official agenda",
-      "category": "Industry / technical appearance",
-      "url": "https://www.amd.com/en/corporate/events.html",
-      "summary": "Technical/customer event; attendance is confirmed, but no financial-guidance announcement is promised.",
-      "note": "Event falls within at least one captured contract window. Timing overlap does not establish trade intent or causation.",
-      "status": "Confirmed",
-      "earnings_related": false,
-      "verified_on": "2026-11-13",
-      "research_history": [
-        {
-          "checked_on": "2026-11-12",
-          "previous_verified_on": "2026-10-20",
-          "note": "Rechecked official event source. Participation and timing do not establish a price catalyst."
-        },
-        {
-          "checked_on": "2026-11-13",
-          "previous_verified_on": "2026-11-12",
-          "note": "Official dated source rechecked. Event timing does not imply trade intent."
-        }
-      ],
-      "flow_overlap_check": {
-        "checked_on": "2026-11-13",
-        "observations": 26,
-        "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
-      },
-      "flow_summary": {
-        "observations": 120,
-        "calls": 55,
-        "puts": 65,
-        "call_premium": 15087970.0,
-        "put_premium": 15372246.0
-      },
-      "contracts": 89,
-      "days_until": 1,
-      "direction": "Mixed",
-      "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
-      "previous_capture_flow_summary": {
-        "observations": 111,
-        "calls": 50,
-        "puts": 61,
-        "call_premium": 13572595.0,
-        "put_premium": 14000183.0
-      }
-    },
-    {
-      "ticker": "AMD",
-      "title": "NeurIPS \u00b7 AMD participation",
+      "title": "NeurIPS · AMD participation",
       "date": "2026-12-06",
       "end_date": "2026-12-12",
       "time": "See official agenda",
@@ -3434,27 +3275,27 @@
         "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
       },
       "flow_summary": {
-        "observations": 81,
-        "calls": 41,
-        "puts": 40,
-        "call_premium": 13312702.0,
-        "put_premium": 7274396.0
+        "observations": 95,
+        "calls": 54,
+        "puts": 41,
+        "call_premium": 17559642,
+        "put_premium": 7325496
       },
-      "contracts": 55,
-      "days_until": 4,
+      "contracts": 62,
+      "days_until": -1,
       "direction": "Mixed",
       "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
       "previous_capture_flow_summary": {
-        "observations": 77,
-        "calls": 39,
-        "puts": 38,
-        "call_premium": 12155712.0,
-        "put_premium": 6390251.0
+        "observations": 81,
+        "calls": 41,
+        "puts": 40,
+        "call_premium": 13312702,
+        "put_premium": 7274396
       }
     },
     {
       "ticker": "SMCI",
-      "title": "GITEX \u00b7 Supermicro appearance",
+      "title": "GITEX · Supermicro appearance",
       "date": "2026-12-07",
       "end_date": "2026-12-11",
       "time": "See official agenda",
@@ -3466,27 +3307,27 @@
       "earnings_related": false,
       "verified_on": "2026-10-21",
       "flow_summary": {
-        "observations": 11,
+        "observations": 13,
         "calls": 6,
-        "puts": 5,
-        "call_premium": 845040.0,
-        "put_premium": 1024262.0
+        "puts": 7,
+        "call_premium": 845040,
+        "put_premium": 1138376
       },
-      "contracts": 7,
-      "days_until": 5,
+      "contracts": 9,
+      "days_until": 0,
       "direction": "Mixed",
       "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
       "previous_capture_flow_summary": {
-        "observations": 7,
-        "calls": 2,
+        "observations": 11,
+        "calls": 6,
         "puts": 5,
-        "call_premium": 357300.0,
-        "put_premium": 1024262.0
+        "call_premium": 845040,
+        "put_premium": 1024262
       }
     },
     {
       "ticker": "AMD",
-      "title": "GITEX \u00b7 AMD participation",
+      "title": "GITEX · AMD participation",
       "date": "2026-12-08",
       "end_date": "2026-12-11",
       "time": "See official agenda",
@@ -3515,27 +3356,27 @@
         "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
       },
       "flow_summary": {
-        "observations": 98,
-        "calls": 47,
-        "puts": 51,
-        "call_premium": 13610490.0,
-        "put_premium": 12138620.0
+        "observations": 114,
+        "calls": 60,
+        "puts": 54,
+        "call_premium": 17857430,
+        "put_premium": 12289796
       },
-      "contracts": 69,
-      "days_until": 6,
+      "contracts": 78,
+      "days_until": 1,
       "direction": "Mixed",
       "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
       "previous_capture_flow_summary": {
-        "observations": 92,
-        "calls": 45,
-        "puts": 47,
-        "call_premium": 12453500.0,
-        "put_premium": 10766557.0
+        "observations": 98,
+        "calls": 47,
+        "puts": 51,
+        "call_premium": 13610490,
+        "put_premium": 12138620
       }
     },
     {
       "ticker": "TSM",
-      "title": "Monthly sales release \u00b7 November 2026 revenue",
+      "title": "Monthly sales release · November 2026 revenue",
       "date": "2026-12-10",
       "end_date": "2026-12-10",
       "time": "9:30 PM PT on December 9 (1:30 PM Taipei December 10)",
@@ -3554,30 +3395,30 @@
         }
       ],
       "flow_summary": {
-        "observations": 66,
-        "calls": 28,
+        "observations": 68,
+        "calls": 30,
         "puts": 38,
-        "call_premium": 6373603.0,
-        "put_premium": 4874170.0
+        "call_premium": 7467258,
+        "put_premium": 4874170
       },
-      "contracts": 42,
-      "days_until": 8,
+      "contracts": 43,
+      "days_until": 3,
       "direction": "Mixed",
       "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
       "previous_capture_flow_summary": {
-        "observations": 63,
-        "calls": 26,
-        "puts": 37,
-        "call_premium": 6236878.0,
-        "put_premium": 4788670.0
+        "observations": 66,
+        "calls": 28,
+        "puts": 38,
+        "call_premium": 6373603,
+        "put_premium": 4874170
       }
     },
     {
       "ticker": "ONTO",
-      "title": "Momentum Unleashed \u00b7 Analyst Event",
+      "title": "Momentum Unleashed · Analyst Event",
       "date": "2026-12-17",
       "end_date": "2026-12-17",
-      "time": "6:30\u201310:00 AM PT",
+      "time": "6:30–10:00 AM PT",
       "category": "Investor / analyst",
       "url": "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Opens-Registration-for-December-2026-Analyst-Event/default.aspx",
       "summary": "Executive presentations on market opportunities, products and margins, followed by Q&A and technology sessions.",
@@ -3586,27 +3427,27 @@
       "earnings_related": false,
       "verified_on": "2026-10-29",
       "flow_summary": {
-        "observations": 6,
-        "calls": 4,
+        "observations": 7,
+        "calls": 5,
         "puts": 2,
-        "call_premium": 2779458.0,
+        "call_premium": 2834058,
         "put_premium": 1291000
       },
-      "contracts": 4,
-      "days_until": 15,
+      "contracts": 5,
+      "days_until": 10,
       "direction": "Mixed",
       "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
       "previous_capture_flow_summary": {
         "observations": 6,
         "calls": 4,
         "puts": 2,
-        "call_premium": 2779458.0,
+        "call_premium": 2779458,
         "put_premium": 1291000
       }
     },
     {
       "ticker": "AMD",
-      "title": "CES \u00b7 AMD participation",
+      "title": "CES · AMD participation",
       "date": "2027-01-06",
       "end_date": "2027-01-09",
       "time": "See official agenda",
@@ -3635,27 +3476,27 @@
         "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
       },
       "flow_summary": {
-        "observations": 33,
-        "calls": 30,
+        "observations": 41,
+        "calls": 38,
         "puts": 3,
-        "call_premium": 11605932.0,
-        "put_premium": 888610.0
+        "call_premium": 14415607,
+        "put_premium": 888610
       },
-      "contracts": 27,
-      "days_until": 35,
+      "contracts": 30,
+      "days_until": 30,
       "direction": "Mixed",
       "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
       "previous_capture_flow_summary": {
-        "observations": 32,
-        "calls": 29,
+        "observations": 33,
+        "calls": 30,
         "puts": 3,
-        "call_premium": 11397042.0,
-        "put_premium": 888610.0
+        "call_premium": 11605932,
+        "put_premium": 888610
       }
     },
     {
       "ticker": "AMD",
-      "title": "Cisco Live EMEA \u00b7 AMD participation",
+      "title": "Cisco Live EMEA · AMD participation",
       "date": "2027-02-08",
       "end_date": "2027-02-12",
       "time": "See official agenda",
@@ -3684,36 +3525,36 @@
         "scope": "Saved observations printed on or before event start and expiring on or after event end. Observations may aggregate overlapping trades; timing overlap does not establish causation."
       },
       "flow_summary": {
-        "observations": 28,
-        "calls": 25,
+        "observations": 31,
+        "calls": 28,
         "puts": 3,
-        "call_premium": 8764154.0,
-        "put_premium": 888610.0
+        "call_premium": 9673779,
+        "put_premium": 888610
       },
-      "contracts": 24,
-      "days_until": 68,
+      "contracts": 26,
+      "days_until": 63,
       "direction": "Mixed",
       "flow_coverage": "Merged available local history plus latest exports. Earlier aggregate-only captures preserved separately; not a complete historical total.",
       "previous_capture_flow_summary": {
-        "observations": 27,
-        "calls": 24,
+        "observations": 28,
+        "calls": 25,
         "puts": 3,
-        "call_premium": 8555264.0,
-        "put_premium": 888610.0
+        "call_premium": 8764154,
+        "put_premium": 888610
       }
     }
   ],
   "flow_counts": {
-    "available_distinct_records": 6513,
-    "latest_capture_distinct_records": 1199,
-    "records": 6513,
-    "companies": 800
+    "available_distinct_records": 7241,
+    "latest_capture_distinct_records": 917,
+    "records": 7241,
+    "companies": 853
   },
   "news_finder_capture": {
-    "checked_at": "2026-12-02T15:39:19.097435+00:00",
-    "observations": 75,
-    "latest_alert": "2026/12/01 11:56:24",
-    "coverage": "Authenticated configured alert window; source summaries only; not added to individual-flow totals."
+    "checked_at": "2026-12-07T17:13:51.589979+00:00",
+    "observations": 0,
+    "latest_alert": "2026/12/04 07:52:28",
+    "coverage": "Saved News Finder alert window checked December 7. Zero December 7 alerts in the captured window."
   },
   "checked_at": "2026-11-23T16:36:31.229907+00:00",
   "source_monitor_checked_at": "2026-11-18T15:47:31.680517+00:00"
