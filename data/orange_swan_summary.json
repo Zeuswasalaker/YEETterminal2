@@ -1,7 +1,7 @@
 {
-  "captured_on": "2026-12-07",
+  "captured_on": "2026-12-09",
   "source_url": "https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&limit=250&min_ask_perc=0.7&min_dte=2&min_premium=10000&ticker_symbol=SMH%2CBABA%2CJD%2CSPY%2CQQQ&vol_greater_oi=true&watchlist_name=Orange%20Swan%20BETA",
-  "coverage": "Authenticated December 7 partial alert capture. Displayed premiums are rounded.",
+  "coverage": "Authenticated December 8 and 9 alert windows. Displayed premiums are rounded.",
   "summary": [
     {
       "date": "2026-10-09",
@@ -1026,6 +1026,62 @@
       "prints": 6,
       "premium": 486000,
       "call_prints": 5
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "BABA",
+      "call_premium": 0,
+      "prints": 1,
+      "premium": 41000.0,
+      "call_prints": 0
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "QQQ",
+      "call_premium": 2042000.0,
+      "prints": 19,
+      "premium": 2890000.0,
+      "call_prints": 11
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "SMH",
+      "call_premium": 0,
+      "prints": 2,
+      "premium": 624000.0,
+      "call_prints": 0
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "SPY",
+      "call_premium": 1089000.0,
+      "prints": 41,
+      "premium": 3810000.0,
+      "call_prints": 14
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "QQQ",
+      "call_premium": 1409000.0,
+      "prints": 12,
+      "premium": 2230000.0,
+      "call_prints": 7
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "SMH",
+      "call_premium": 2705000.0,
+      "prints": 10,
+      "premium": 2717000.0,
+      "call_prints": 9
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "SPY",
+      "call_premium": 8176000.0,
+      "prints": 36,
+      "premium": 9035000.0,
+      "call_prints": 20
     }
   ],
   "capture_history": [
@@ -2539,14 +2595,24 @@
       "newest": "2026-12-02 07:28:59",
       "oldest": "2026-11-27 08:51:31",
       "complete_session": false
+    },
+    {
+      "filter": "orange",
+      "rows": 122,
+      "accepted": 121,
+      "excluded": 1,
+      "captured_at": "2026-12-10T12:31:21.588213+00:00",
+      "newest": "2026/12/09 13:01:56",
+      "oldest": "2026/12/08 06:30:17",
+      "complete_session": false
     }
   ],
-  "source_time": "2026/12/07 09:00:01",
+  "source_time": "2026/12/09 13:01:56",
   "source_timezone": "America/Los_Angeles",
   "capture_type": "Authenticated rendered alert table",
-  "captured_rows": 250,
-  "retained_rows": 246,
-  "excluded_rows": 3,
+  "captured_rows": 122,
+  "retained_rows": 121,
+  "excluded_rows": 1,
   "session_coverage": {
     "2026-10-19": "108 qualifying alerts through 13:00:27 Pacific; all five tracked symbols represented. BABA and JD have only one alert each.",
     "2026-10-16": "Friday session falls inside the captured first-page window; 201 qualifying alerts.",
@@ -2575,9 +2641,11 @@
     "2026-11-27": "81 qualifying captured alerts; partial session window.",
     "2026-12-01": "124 qualifying captured alerts; partial session window.",
     "2026-12-02": "14 qualifying captured alerts; partial session window.",
-    "2026-12-07": "72 qualifying captured alerts through 09:00 Pacific."
+    "2026-12-07": "72 qualifying captured alerts through 09:00 Pacific.",
+    "2026-12-08": "63 qualifying alerts in the captured window.",
+    "2026-12-09": "58 qualifying alerts in the captured window."
   },
   "exclusion_note": "3 rows in this capture fail displayed side/ask thresholds and are retained separately. Legacy aggregates are not added to overlapping raw records.",
-  "captured_at": "2026-12-07T17:02:00Z",
-  "published_at": "2026-12-07T17:02:00Z"
+  "captured_at": "2026-12-10T12:31:21.588213+00:00",
+  "published_at": "2026-12-10T12:31:21.588213+00:00"
 }
