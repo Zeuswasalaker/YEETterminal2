@@ -1,6 +1,6 @@
 {
   "source_url": "https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&limit=250&min_ask_perc=0.7&min_dte=2&min_premium=10000&ticker_symbol=SPY%2CQQQ%2CIWM%2CGME%2CDAN%2CHOOD%2CIREN%2CWEN%2CCRWV%2CSOUN%2CRIVN%2CAMC%2CHTZ%2CKOSS%2COPEN%2CBYND%2CDJT%2CPLTR%2CRKLB%2CACHR%2CLCID&vol_greater_oi=true&watchlist_name=MEME%20SWAN",
-  "coverage": "Authenticated December 8 and 9 alert windows. Displayed premiums are rounded.",
+  "coverage": "Authenticated December 14 partial alert capture. Displayed premiums are rounded.",
   "session_coverage": {
     "2026-11-10": "November 10 authenticated partial session, 04:48:41–08:48:16 Pacific: 49 displayed alerts for this date, 48 retained after the displayed ask check. Historical samples retained; premiums are rounded and alerts may overlap.",
     "2026-11-11": "127 alerts in latest capture, 06:41:19 through 13:08:47 PT; partial session",
@@ -19,7 +19,8 @@
     "2026-12-02": "16 qualifying captured alerts; partial session window.",
     "2026-12-07": "78 qualifying captured alerts through 09:00 Pacific.",
     "2026-12-08": "78 qualifying alerts in the captured window.",
-    "2026-12-09": "61 qualifying alerts in the captured window."
+    "2026-12-09": "61 qualifying alerts in the captured window.",
+    "2026-12-14": "74 qualifying alerts in captured window."
   },
   "capture_history": [
     {
@@ -155,8 +156,8 @@
       "complete_session": false
     }
   ],
-  "captured_at": "2026-12-10T12:31:21.588213+00:00",
-  "source_time": "2026/12/09 13:01:56",
+  "captured_at": "2026-12-14T16:33:00Z",
+  "source_time": "2026/12/14 08:32:30",
   "summary": [
     {
       "date": "2026-11-02",
@@ -1637,65 +1638,65 @@
     {
       "date": "2026-12-08",
       "ticker": "CRWV",
-      "call_premium": 354000.0,
+      "call_premium": 354000,
       "observations": 2,
       "calls": 2,
       "puts": 0,
-      "put_premium": 0.0
+      "put_premium": 0
     },
     {
       "date": "2026-12-08",
       "ticker": "IREN",
-      "call_premium": 194000.0,
+      "call_premium": 194000,
       "observations": 4,
       "calls": 4,
       "puts": 0,
-      "put_premium": 0.0
+      "put_premium": 0
     },
     {
       "date": "2026-12-08",
       "ticker": "IWM",
-      "call_premium": 884000.0,
+      "call_premium": 884000,
       "observations": 8,
       "calls": 2,
       "puts": 6,
-      "put_premium": 244000.0
+      "put_premium": 244000
     },
     {
       "date": "2026-12-08",
       "ticker": "QQQ",
-      "call_premium": 2042000.0,
+      "call_premium": 2042000,
       "observations": 19,
       "calls": 11,
       "puts": 8,
-      "put_premium": 848000.0
+      "put_premium": 848000
     },
     {
       "date": "2026-12-08",
       "ticker": "RIVN",
-      "call_premium": 126000.0,
+      "call_premium": 126000,
       "observations": 4,
       "calls": 4,
       "puts": 0,
-      "put_premium": 0.0
+      "put_premium": 0
     },
     {
       "date": "2026-12-08",
       "ticker": "SPY",
-      "call_premium": 1089000.0,
+      "call_premium": 1089000,
       "observations": 41,
       "calls": 14,
       "puts": 27,
-      "put_premium": 2721000.0
+      "put_premium": 2721000
     },
     {
       "date": "2026-12-09",
       "ticker": "CRWV",
-      "call_premium": 96000.0,
+      "call_premium": 96000,
       "observations": 2,
       "calls": 1,
       "puts": 1,
-      "put_premium": 17000.0
+      "put_premium": 17000
     },
     {
       "date": "2026-12-09",
@@ -1704,45 +1705,90 @@
       "observations": 1,
       "calls": 0,
       "puts": 1,
-      "put_premium": 45000.0
+      "put_premium": 45000
     },
     {
       "date": "2026-12-09",
       "ticker": "IREN",
-      "call_premium": 71000.0,
+      "call_premium": 71000,
       "observations": 3,
       "calls": 2,
       "puts": 1,
-      "put_premium": 11000.0
+      "put_premium": 11000
     },
     {
       "date": "2026-12-09",
       "ticker": "IWM",
-      "call_premium": 331000.0,
+      "call_premium": 331000,
       "observations": 7,
       "calls": 3,
       "puts": 4,
-      "put_premium": 361000.0
+      "put_premium": 361000
     },
     {
       "date": "2026-12-09",
       "ticker": "QQQ",
-      "call_premium": 1409000.0,
+      "call_premium": 1409000,
       "observations": 12,
       "calls": 7,
       "puts": 5,
-      "put_premium": 821000.0
+      "put_premium": 821000
     },
     {
       "date": "2026-12-09",
       "ticker": "SPY",
-      "call_premium": 8176000.0,
+      "call_premium": 8176000,
       "observations": 36,
       "calls": 20,
       "puts": 16,
-      "put_premium": 859000.0
+      "put_premium": 859000
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "GME",
+      "call_premium": 38000,
+      "put_premium": 21000,
+      "observations": 4,
+      "calls": 3,
+      "puts": 1
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "SPY",
+      "call_premium": 3234000,
+      "put_premium": 2693000,
+      "observations": 36,
+      "calls": 6,
+      "puts": 30
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "IWM",
+      "call_premium": 147000,
+      "put_premium": 157000,
+      "observations": 7,
+      "calls": 2,
+      "puts": 5
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "QQQ",
+      "call_premium": 185000,
+      "put_premium": 2227000,
+      "observations": 22,
+      "calls": 3,
+      "puts": 19
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "CRWV",
+      "call_premium": 89000,
+      "put_premium": 47000,
+      "observations": 5,
+      "calls": 4,
+      "puts": 1
     }
   ],
   "publication_mode": "dashboard_summaries",
-  "published_at": "2026-12-10T12:31:21.588213+00:00"
+  "published_at": "2026-12-14T16:33:00Z"
 }
