@@ -106,14 +106,14 @@ def posture(valid):
     change = float(latest.PARI-valid.iloc[-1-bars].PARI) if bars else 0.0
     direction = 'RISING' if change > 2 else 'FALLING' if change < -2 else 'FLAT'
     if not bars:
-        return 'WAIT FOR MORE DATA', 'One reading is not enough to establish a direction.', '#94a9b5', 'UNAVAILABLE', change, bars
+        return 'WAIT FOR MORE DATA', 'One reading is not enough to establish a direction.', '#c8c8c1', 'UNAVAILABLE', change, bars
     if latest.PARI > 50 and latest.Momentum > 0 and direction == 'RISING':
-        return 'LEAN BULLISH', 'Look for bullish confirmation. PARI is improving and price momentum is positive.', '#a5ed3c', direction, change, bars
+        return 'LEAN BULLISH', 'Look for bullish confirmation. PARI is improving and price momentum is positive.', '#f6f4e9', direction, change, bars
     if latest.PARI < 50 and latest.Momentum < 0 and direction == 'FALLING':
-        return 'STAY DEFENSIVE', 'Favor caution with new longs. PARI is weakening alongside negative price momentum.', '#f4ac84', direction, change, bars
+        return 'STAY DEFENSIVE', 'Favor caution with new longs. PARI is weakening alongside negative price momentum.', '#f6f4e9', direction, change, bars
     if direction == 'FLAT':
-        return 'BE PATIENT', 'PARI is holding steady. Wait for a clearer shift before treating this as directional confirmation.', '#21c9ab', direction, change, bars
-    return 'WAIT FOR CONFIRMATION', 'The score and price momentum are mixed. Let price confirm the direction before acting on this reading.', '#e7cf83', direction, change, bars
+        return 'BE PATIENT', 'PARI is holding steady. Wait for a clearer shift before treating this as directional confirmation.', '#92928f', direction, change, bars
+    return 'WAIT FOR CONFIRMATION', 'The score and price momentum are mixed. Let price confirm the direction before acting on this reading.', '#f6f4e9', direction, change, bars
 
 
 def trend_chart(valid, count):
@@ -122,32 +122,23 @@ def trend_chart(valid, count):
     plot = pd.DataFrame({'Bar': range(len(recent)), 'PARI': recent.PARI.values,
                          'Timestamp': [str(x) for x in recent.index]})
     change = plot.PARI.iloc[-1] - plot.PARI.iloc[0]
-    color = '#a5ed3c' if change > 2 else '#f4ac84' if change < -2 else '#21c9ab'
+    color = '#f6f4e9' if abs(change) > 2 else '#92928f'
     base = alt.Chart(plot).encode(
         x=alt.X('Bar:Q', axis=alt.Axis(title=None, labels=False, ticks=False, grid=False)),
-        y=alt.Y('PARI:Q', scale=alt.Scale(domain=[0,100]), axis=alt.Axis(title=None, values=[0,25,50,75,100], gridColor='#24434d', labelColor='#8ca5ae')),
+        y=alt.Y('PARI:Q', scale=alt.Scale(domain=[0,100]), axis=alt.Axis(title=None, values=[0,25,50,75,100], gridColor='#30302f', labelColor='#c8c8c1')),
         tooltip=[alt.Tooltip('Timestamp:N', title='Bar start'), alt.Tooltip('PARI:Q', format='.2f')])
-    reference = alt.Chart(pd.DataFrame({'Level':[50]})).mark_rule(color='#69818a', strokeDash=[4,6], opacity=.5).encode(y='Level:Q')
+    reference = alt.Chart(pd.DataFrame({'Level':[50]})).mark_rule(color='#92928f', strokeDash=[4,6], opacity=.5).encode(y='Level:Q')
     line = base.mark_line(color=color, strokeWidth=2.5)
     point = base.transform_filter(alt.datum.Bar == len(plot)-1).mark_point(color=color, filled=True, size=75)
-    return (reference+line+point).properties(height=240).configure_view(stroke=None).configure(background='#112b37')
+    return (reference+line+point).properties(height=240).configure_view(stroke=None).configure(background='#101010')
 
 
 def _render(admin=None):
     import streamlit as st
     st.title('PARI')
-    st.markdown('''<style>
-.pari-kicker{font:700 11px Arial,sans-serif;letter-spacing:.18em;color:#20cba6;text-transform:uppercase;margin-bottom:9px}
-.pari-snapshot{padding:25px 30px;border-radius:20px;background:linear-gradient(120deg,#1c4148,#102d38);border:1px solid #32c6a544;box-shadow:0 14px 35px #0003;margin:8px 0 24px}
-.pari-action{font:800 clamp(24px,4vw,38px) Arial,sans-serif;letter-spacing:-.035em;margin-bottom:9px}
-.pari-copy{color:#aac3c9;font-size:16px;line-height:1.6;max-width:850px}
-.pari-stats{color:#67d9be;font-size:14px;margin-top:15px;font-weight:600}
-[data-testid="stMetricValue"]{color:#a5ed3c;font-family:Arial,sans-serif;font-weight:800}
-[data-testid="stMetricLabel"]{color:#81b6bc}
-</style>''', unsafe_allow_html=True)
     st.markdown('<div class="pari-kicker">SPY / PRICE ACTION / FIVE TIMEFRAMES</div>', unsafe_allow_html=True)
     snapshot = st.empty()
-    snapshot.markdown('<div class="pari-snapshot"><div class="pari-kicker">CURRENT POSTURE</div><div class="pari-action" style="color:#21c9ab">NO READING AVAILABLE</div><div class="pari-copy">Choose a timeframe to see the latest available reading.</div></div>', unsafe_allow_html=True)
+    snapshot.markdown('<div class="pari-snapshot"><div class="pari-kicker">CURRENT POSTURE</div><div class="pari-action" style="color:#92928f">NO READING AVAILABLE</div><div class="pari-copy">Choose a timeframe to see the latest available reading.</div></div>', unsafe_allow_html=True)
     frame = st.radio('Timeframe', list(FRAMES), horizontal=True)
     source='Yahoo SPY'
     upload=None
@@ -210,7 +201,7 @@ def _render(admin=None):
                 st.caption('Actual PARI readings. Dashed line = 50. Fixed 0–100 scale keeps small moves in perspective. Bars are evenly spaced across session breaks; hover for timestamps. Color describes the net change across the visible window.')
                 with st.expander('Distribution & underlying readings'):
                     histogram = pd.cut(valid.PARI, bins=range(0, 101, 5), include_lowest=True).value_counts(sort=False)
-                    st.bar_chart(pd.DataFrame({'Readings': histogram.values}, index=[str(x) for x in histogram.index]), color='#21c9ab')
+                    st.bar_chart(pd.DataFrame({'Readings': histogram.values}, index=[str(x) for x in histogram.index]), color='#92928f')
                     st.dataframe(valid.tail(30), use_container_width=True)
                 st.caption('Checks automatically every five minutes while this page is open. Yahoo prices may be delayed. Bar timestamps identify the candle data; saved readings are explicitly marked when the live feed fails.')
                 st.download_button('Download calculated PARI CSV', df.to_csv().encode(), f'SPY_PARI_{frame.replace(" ", "_")}.csv', 'text/csv')

@@ -42,7 +42,7 @@ def cumulative(raw, days):
 
 
 def render_summary(snap):
-    st.title('🚀 MEME LAB')
+    st.title('MEME LAB')
     st.write('Meme Swan compares options activity with SPY, QQQ and IWM. The score combines call share of premium (70%) and call share of alerts (30%). Above 50 leans calls; below 50 leans puts.')
     st.caption(snap.get('coverage',''))
     if snap.get('source_url'):st.link_button('Open Meme Swan ↗',snap['source_url'])
@@ -60,7 +60,7 @@ def render_summary(snap):
     a.metric('Broad flow',f"{base['score']:.1f}/100" if base else '—')
     b.metric('Meme basket',f"{memes['score']:.1f}/100" if memes else '—')
     c.metric('Meme vs broad',f"{memes['score']-base['score']:+.1f} pts" if memes and base else '—')
-    st.subheader('👑 Meme Swan leaderboard')
+    st.subheader('Meme Swan leaderboard')
     options={'Last 2 captured sessions':2,'Last 3 captured sessions':3,'All captured sessions':len(days)}
     window=st.selectbox('Leaderboard window',list(options));selected=days[:options[window]]
     rows=frame[frame.date.isin(selected)]
@@ -75,7 +75,7 @@ def render_summary(snap):
         board.append(item)
     board.sort(key=lambda r:(-r['Score'],-r['Sessions'],-r['Alerts'],-r['Premium (approx.)'],r['Ticker']))
     if board:
-        leader=board[0];st.success(f"👑 TOP MEME · {leader['Ticker']} · {leader['Score']:.1f}/100")
+        leader=board[0];st.success(f"TOP MEME · {leader['Ticker']} · {leader['Score']:.1f}/100")
         st.dataframe(pd.DataFrame(board),hide_index=True,use_container_width=True)
     else:st.info('No qualifying meme observations in this window.')
     st.caption('Scores pool the captured premium and observation counts across sessions. They describe flow direction, not success probabilities.')
@@ -88,7 +88,7 @@ def render():
     founders = load('founders.json')
     rambo = load('snapshot.json')
     today = datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
-    st.title('🚀 MEME LAB')
+    st.title('MEME LAB')
     st.write('Which memes are running with the market, and which are doing their own thing? Meme Swan compares filtered options alerts with SPY, QQQ and IWM. The score combines call share of premium (70%) and call share of alerts (30%). Above 50 leans calls; below 50 leans puts. The leaderboard pools the captured alerts across sessions, and the session columns show whether the lean held up day to day. This is a flow read, not a price forecast.')
     if snap.get('source_url'):
         st.link_button('Open Meme Swan ↗', snap['source_url'])
@@ -106,7 +106,7 @@ def render():
         f"{basket['score']:.1f}/100" if basket else '—',
         f"{basket['score']-base['score']:+.1f} pts" if basket and base else '—')):
         col.metric(label, value)
-    st.subheader('👑 Meme Swan leaderboard')
+    st.subheader('Meme Swan leaderboard')
     window_options = {'Last 2 captured sessions': 2, 'Last 3 captured sessions': 3, 'All captured sessions': len(days)}
     window_label = st.selectbox('Leaderboard window', list(window_options))
     window_days = days[:window_options[window_label]]
@@ -115,9 +115,9 @@ def render():
         leader = leaderboard[0]
         ticker_label = escape(str(leader['Ticker']))
         st.markdown(
-            f'<div style="background:linear-gradient(120deg,#fff0b0,#d6a849);color:#382609;'
-            f'padding:18px 22px;border-radius:16px;border:1px solid #f8dc91;margin:8px 0 14px;">'
-            f'<strong>👑 TOP MEME · {ticker_label}</strong><br>'
+            f'<div style="background:linear-gradient(120deg,#f6f4e9,#c8c8c1);color:#101010;'
+            f'padding:18px 22px;border-radius:0;border:1px solid #f6f4e9;margin:8px 0 14px;">'
+            f'<strong>TOP MEME · {ticker_label}</strong><br>'
             f'<span style="font-size:25px;font-weight:800">{leader["Score"]:.1f}/100</span>'
             f' &nbsp;·&nbsp; {leader["Alerts"]} alerts across {leader["Sessions"]} of {len(window_days)} sessions'
             f' &nbsp;·&nbsp; ${leader["Premium (approx.)"]:,.0f} in displayed premium</div>',
@@ -126,14 +126,14 @@ def render():
         baseline = f" · broad flow {pooled_base['score']:.1f}/100" if pooled_base else ''
         st.caption(f'{window_days[-1]} to {window_days[0]}{baseline}. Each dated column shows that session’s score; blanks mean no qualifying alerts were captured.')
         table = pd.DataFrame(leaderboard)
-        table.loc[0, 'Ticker'] = '👑 ' + table.loc[0, 'Ticker']
+        table.loc[0, 'Ticker'] = '' + table.loc[0, 'Ticker']
         formats = {c: st.column_config.NumberColumn(format='%.1f') for c in ['Score','Vs broad (pts)','Call premium %',*window_days]}
         formats['Premium (approx.)'] = st.column_config.NumberColumn(format='dollar')
         st.dataframe(table, hide_index=True, width='stretch', column_config=formats)
         st.caption('Ranked by pooled score. Ties favor more sessions, then more alerts and premium. Check the session and alert counts: one alert can top the board. Repeated alerts may overlap.')
     else:
         st.info('No qualifying meme alerts in this window.')
-    st.subheader('🔎 Session consoles')
+    st.subheader('Session consoles')
     st.caption('The consoles below use the individual session selected above. Saved Founder and RAMBO orders are separate from Meme Swan scores.')
     watch = ['GME'] + [r['Ticker'] for r in leaderboard if r['Ticker'] != 'GME'][:6]
     for ticker, pane in zip(watch, st.tabs(watch)):
@@ -160,7 +160,7 @@ def console(ticker, alerts, base, founders, rambo, today):
               if e.get('ticker') == ticker and e.get('status') == 'Confirmed' and not e.get('earnings_related')]
     events = list({(e.get('date'), e.get('title')):e for e in events}.values())
     with a:
-        st.markdown('**📅 RAMBO & company events**')
+        st.markdown('**RAMBO & company events**')
         upcoming = [e for e in events if e.get('end_date',e['date']) >= today]
         if not upcoming:
             st.caption('No upcoming non-earnings event in saved coverage.')
@@ -173,7 +173,7 @@ def console(ticker, alerts, base, founders, rambo, today):
         if company.get('ir_url'):
             st.link_button('Investor relations ↗', company['ir_url'])
     with b:
-        st.markdown('**🐋 Saved Founder / RAMBO orders**')
+        st.markdown('**Saved Founder / RAMBO orders**')
         orders = {}
         for r in founders.get('flows', []) + rambo.get('prints', []):
             if r.get('ticker',r.get('underlying_symbol')) != ticker:

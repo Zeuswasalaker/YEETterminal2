@@ -51,13 +51,13 @@ def historical_scores(flow, prices, window=PRICE_LOOKBACK, minimum=MIN_PRICE_SES
     return out
 
 def hero(value=None, level='SPY Magic / index update pending', detail='The score compares SPY Magic whale direction with the index move. A matched reading is not currently connected; historical flow is not required.', direction=''):
-    accent = '#b9ef76' if direction.startswith('Bullish') else '#ff9b9b' if direction.startswith('Bearish') else '#efd58a'
-    background = '#214b3a,#122e36' if direction.startswith('Bullish') else '#572f38,#242d38' if direction.startswith('Bearish') else '#49412d,#172f36'
+    accent = '#f6f4e9'
+    background = '#30302f,#101010'
     number='—' if value is None else f'{value:.1f}<span style="font-size:22px"> / 100</span>'
     position = 0 if value is None else max(0, min(100, value))
     pointer = '' if value is None else f'<span style="position:absolute;left:{position}%;top:-12px;transform:translateX(-50%);font-size:26px;color:#fff">▼</span>'
-    scale = f'<div role="img" aria-label="Divergence scale, {value if value is not None else "unavailable"} out of 100" style="position:relative;height:20px;border-radius:12px;background:linear-gradient(90deg,#398a73,#e8c66c,#e17c49,#b84062);margin:22px 12px 8px">{pointer}</div><div style="display:flex;justify-content:space-between;font-size:12px;color:#d5dfcb"><span>0 · matching leans</span><span>50 · substantial gap</span><span>100 · opposite extremes</span></div>'
-    st.markdown(f'<div style="padding:26px;border-radius:24px;background:linear-gradient(120deg,{background});border:1px solid #b9ef7666;box-shadow:0 6px 0 #071d24;margin-bottom:24px"><div style="color:#b9ef76;font-weight:900;letter-spacing:.12em">INDEX WARI v2 · WHALE / PRICE GAP</div><div style="font-size:64px;font-weight:900;color:#efd58a;line-height:1.2">{number}</div><div style="font-size:25px;font-weight:800;color:{accent}">{html.escape(level)}</div><p style="font-size:17px;color:#e2ebd4">{html.escape(direction)}</p><p style="color:#c0d3c8">{html.escape(detail)}</p>{scale}</div>',unsafe_allow_html=True)
+    scale = f'<div role="img" aria-label="Divergence scale, {value if value is not None else "unavailable"} out of 100" style="position:relative;height:20px;border-radius:0;background:linear-gradient(90deg,#393938,#858582,#eeeee6);margin:22px 12px 8px">{pointer}</div><div style="display:flex;justify-content:space-between;font-size:12px;color:#f6f4e9"><span>0 · matching leans</span><span>50 · substantial gap</span><span>100 · opposite extremes</span></div>'
+    st.markdown(f'<div style="padding:26px;border-radius:0;background:linear-gradient(120deg,{background});border:1px solid #f6f4e966;margin-bottom:24px"><div style="color:#f6f4e9;font-weight:900;letter-spacing:.12em">INDEX WARI v2 · WHALE / PRICE GAP</div><div style="font-size:64px;font-weight:900;color:#f6f4e9;line-height:1.2">{number}</div><div style="font-size:25px;font-weight:800;color:{accent}">{html.escape(level)}</div><p style="font-size:17px;color:#f6f4e9">{html.escape(direction)}</p><p style="color:#f6f4e9">{html.escape(detail)}</p>{scale}</div>',unsafe_allow_html=True)
 
 def render():
     st.fragment(run_every="30s")(_render)()
@@ -97,7 +97,7 @@ def _render():
                     detail=f'{day.date()}: calls received {row.call_share:.0%} of observed premium. SPY moved {row["return"]:+.2%}, or {pz:+.1f} times its usual daily volatility. The score measures the distance between whale lean and volatility-normalized price lean, including differences within aligned readings.'
                     with top.container(): hero(v,level,detail,direction)
                     has_reading=True
-                    st.line_chart(usable[['Index WARI']],color='#b9ef76')
+                    st.line_chart(usable[['Index WARI']],color='#f6f4e9')
                     st.caption('Price baseline: prior 60 index returns, minimum 20. Flow and price must cover the same completed session.')
                 else: st.info('A matched flow session and at least 20 prior index returns with nonzero volatility are needed.')
         except (ValueError,KeyError,TypeError) as exc: st.error(str(exc))
@@ -107,10 +107,10 @@ def _render():
     st.markdown('### Read it in ten seconds')
     a,b,c=st.columns(3)
     for col,title,copy,color in [
-        (a,'📞 Bullish disagreement','Whales lean toward calls while SPY falls. Watch for a bounce confirmation.','#274f3b'),
-        (b,'🩸 Bearish disagreement','Whales lean toward puts while SPY rises. Watch for the rally to weaken.','#56313c'),
-        (c,'🔀 Mixed / aligned','No clear opposing signal. A low score does not mean bullish or bearish.','#49432f')]:
-        col.markdown(f'<div style="padding:20px;border-radius:19px;background:linear-gradient(135deg,{color},#162d34);border:1px solid #e5cd8055;box-shadow:0 5px 0 #081d25;min-height:160px"><strong style="font-size:19px;color:#f0dfaa">{title}</strong><p style="color:#dce7d6">{copy}</p></div>',unsafe_allow_html=True)
+        (a,'Bullish disagreement','Whales lean toward calls while SPY falls. Watch for a bounce confirmation.','#30302f'),
+        (b,'Bearish disagreement','Whales lean toward puts while SPY rises. Watch for the rally to weaken.','#30302f'),
+        (c,'Mixed / aligned','No clear opposing signal. A low score does not mean bullish or bearish.','#30302f')]:
+        col.markdown(f'<div style="padding:20px;border-radius:0;background:linear-gradient(135deg,{color},#101010);border:1px solid #f6f4e955;min-height:160px"><strong style="font-size:19px;color:#f6f4e9">{title}</strong><p style="color:#f6f4e9">{copy}</p></div>',unsafe_allow_html=True)
     st.markdown('**The idea:** an unusually call-heavy day while the index sells off is a bullish disagreement to investigate. Unusually put-heavy activity while the index rallies is the reverse. A high score measures a larger normalized flow/price gap, not the probability of a reversal.')
     with st.expander('What goes into the score?'):
         st.write('WARI v2: flow lean F = 2 × call-premium share − 1. Price lean P = tanh(SPY return / prior daily-return standard deviation). Score = 50 × |F − P|. Both leans run from −1 to +1. Aligned readings can have a nonzero strength gap; only identical normalized leans score zero.')
@@ -130,9 +130,9 @@ def render_wari10():
     if not 0<=value<=10 or abs(value-10*share)>1e-8:
         st.error('WARI-10 inputs failed validation.')
         return True
-    color='#b9ef76' if value>5 else '#ff9b9b' if value<5 else '#efd58a'
+    color='#f6f4e9'
     label='CALL-WEIGHTED' if value>5 else 'PUT-WEIGHTED' if value<5 else 'BALANCED'
-    st.markdown(f'<div style="padding:28px;border-radius:24px;background:#15323a;border:1px solid {color}"><div style="color:#b9ef76;font-weight:900;letter-spacing:.12em">WARI-10 · WHALE ALERT RISK INDICATOR</div><div style="font-size:66px;font-weight:900;color:{color}">{value:.1f}<span style="font-size:25px"> / 10</span></div><strong style="font-size:24px;color:{color}">{label}</strong><p style="color:#dce7d6">DTE urgency · strike-to-stock distance · premium conviction · call/put pressure</p><div style="height:16px;border-radius:10px;background:linear-gradient(90deg,#a73a48,#e4b966,#8ac95d);position:relative"><span style="position:absolute;left:{value*10:.1f}%;top:-10px;color:white">▼</span></div><p style="color:#bdcfc4">0 · put pressure &nbsp;&nbsp; 5 · balanced &nbsp;&nbsp; 10 · call pressure</p></div>',unsafe_allow_html=True)
+    st.markdown(f'<div style="padding:28px;border-radius:0;background:#101010;border:1px solid {color}"><div style="color:#f6f4e9;font-weight:900;letter-spacing:.12em">WARI-10 · WHALE ALERT RISK INDICATOR</div><div style="font-size:66px;font-weight:900;color:{color}">{value:.1f}<span style="font-size:25px"> / 10</span></div><strong style="font-size:24px;color:{color}">{label}</strong><p style="color:#f6f4e9">DTE urgency · strike-to-stock distance · premium conviction · call/put pressure</p><div style="height:16px;border-radius:0;background:linear-gradient(90deg,#393938,#858582,#eeeee6);position:relative"><span style="position:absolute;left:{value*10:.1f}%;top:-10px;color:white">▼</span></div><p style="color:#f6f4e9">0 · put pressure &nbsp;&nbsp; 5 · balanced &nbsp;&nbsp; 10 · call pressure</p></div>',unsafe_allow_html=True)
     contract_count = f"{r['unique_contracts']}{'+' if r.get('unique_contracts_is_lower_bound') else ''}"
     st.caption(f"Captured {day} through {r['flow_as_of'][11:]} Pacific · {r['alerts']} alerts · {contract_count} contracts · partial window")
     a,b,c=st.columns(3)
@@ -196,7 +196,7 @@ def render_matched_snapshot(top):
             if row['alerts']<20:
                 st.warning(f"Only {row['alerts']} saved alerts in this partial session. This score is sensitive to each order; it is not a settled session signal.")
             a,b,c=st.columns(3)
-            a.metric('📞 Call share of premium',f"{row['call_share']:.0%}")
+            a.metric('Call share of premium',f"{row['call_share']:.0%}")
             b.metric('SPY versus previous close',f"{row['index_return']:+.2%}")
             c.metric('Saved Magic alerts',str(row['alerts']))
         st.caption(f"Prior-price baseline: {row['baseline_sessions']} daily returns ending {row['baseline_end']}; daily volatility {row['return_std']:.2%}. Historical flow is not required. Intraday readings use daily volatility as a reference and are provisional.")
@@ -246,14 +246,14 @@ def render_saved_snapshot(top):
             return
         share=calls/(calls+puts)
         direction='Bullish whale lean' if share>=.6 else 'Bearish whale lean' if share<=.4 else 'Mixed whale lean'
-        color='#b9ef76' if share>=.6 else '#ff9b9b' if share<=.4 else '#efd58a'
-        bg='#214b3a' if share>=.6 else '#572f38' if share<=.4 else '#49412d'
+        color='#f6f4e9'
+        bg='#30302f'
         with top.container():
-            st.markdown(f'<div style="padding:27px;border-radius:24px;background:linear-gradient(125deg,{bg},#122e36);border:1px solid {color};box-shadow:0 6px 0 #071d24"><div style="color:#efd58a;font-weight:900;letter-spacing:.09em">INDEX WARI · SAVED WHALE SNAPSHOT</div><h2 style="color:{color}!important">{direction.upper()}</h2><div style="font-size:52px;font-weight:900;color:{color}">{share:.0%} calls</div><p style="color:#e1e8d6">The saved observations lean toward {"calls" if share>=.6 else "puts" if share<=.4 else "neither side clearly"}. This describes whale activity; price confirmation determines whether it is a divergence.</p><div style="height:19px;border-radius:12px;background:linear-gradient(90deg,#b44859 {100*(1-share):.1f}%,#83c867 {100*(1-share):.1f}%);"></div><p style="font-size:12px;color:#bdcfc4">Observed {html.escape(day)} Pacific · latest saved observation per contract · rounded premiums · not live or complete session totals</p></div>',unsafe_allow_html=True)
+            st.markdown(f'<div style="padding:27px;border-radius:0;background:linear-gradient(125deg,{bg},#101010);border:1px solid {color};box-shadow:0 6px 0 #101010"><div style="color:#f6f4e9;font-weight:900;letter-spacing:.09em">INDEX WARI · SAVED WHALE SNAPSHOT</div><h2 style="color:{color}!important">{direction.upper()}</h2><div style="font-size:52px;font-weight:900;color:{color}">{share:.0%} calls</div><p style="color:#f6f4e9">The saved observations lean toward {"calls" if share>=.6 else "puts" if share<=.4 else "neither side clearly"}. This describes whale activity; price confirmation determines whether it is a divergence.</p><div style="height:19px;border-radius:0;background:linear-gradient(90deg,#555553 {100*(1-share):.1f}%,#f6f4e9 {100*(1-share):.1f}%);"></div><p style="font-size:12px;color:#f6f4e9">Observed {html.escape(day)} Pacific · latest saved observation per contract · rounded premiums · not live or complete session totals</p></div>',unsafe_allow_html=True)
             st.caption('Divergence score: unavailable until matched index prices and SPY Magic session observations are connected. The call percentage above is a separate snapshot, not the divergence score.')
         a,b,c=st.columns(3)
-        a.metric('📞 Calls in this snapshot',f'${calls:,.0f}')
-        b.metric('🩸 Puts in this snapshot',f'${puts:,.0f}')
+        a.metric('Calls in this snapshot',f'${calls:,.0f}')
+        b.metric('Puts in this snapshot',f'${puts:,.0f}')
         c.metric('Saved contract observations',str(len(sample)))
     except (ValueError,KeyError,TypeError,OSError):
         return
@@ -268,7 +268,7 @@ def broad_gap(magic_call_share, broad_call_share):
 
 def render_broad_comparison(top):
     path=ROOT/'data/wari_comparison.json'
-    st.markdown('### 🐋 Magic versus the rest of SPY')
+    st.markdown('### Magic versus the rest of SPY')
     if not path.exists():
         st.markdown('**Broad SPY comparison: not yet captured.** This view will show whether Magic is more bullish or bearish than the broader SPY options activity over the same window.')
         st.caption('The saved contract lean above is not a broad-market comparison. Orange Swan’s filtered SPY alerts are not substituted for broad SPY flow.')

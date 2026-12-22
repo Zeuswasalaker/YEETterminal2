@@ -50,14 +50,14 @@ def score(df):
 
 def gauge(value):
     marker = '' if value is None else f'<span style="position:absolute;left:{max(1,min(99,value))}%;top:-8px;color:#fff;font-size:25px;text-shadow:0 2px 4px #000">▼</span>'
-    st.markdown(f'<div style="position:relative;height:24px;border-radius:14px;background:linear-gradient(90deg,#a73a48,#e4b966,#8ac95d);margin:22px 8px 8px">{marker}</div><div style="display:flex;justify-content:space-between;color:#d9dfc2;font-weight:800"><span>🩸 Put-heavy</span><span>Mixed bag</span><span>Call-heavy 📞</span></div>', unsafe_allow_html=True)
+    st.markdown(f'<div style="position:relative;height:24px;border-radius:0;background:linear-gradient(90deg,#393938,#858582,#eeeee6);margin:22px 8px 8px">{marker}</div><div style="display:flex;justify-content:space-between;color:#f6f4e9;font-weight:800"><span>Put-heavy</span><span>Mixed bag</span><span>Call-heavy </span></div>', unsafe_allow_html=True)
 
 
 def render(mode='wari'):
     if mode == 'orange':
-        st.markdown('<h1 class="rambo-title">Orange Swan 🍊</h1><div class="subhead">Who’s breaking from the pack?</div>', unsafe_allow_html=True)
+        st.markdown('<h1 class="rambo-title">Orange Swan </h1><div class="subhead">Who’s breaking from the pack?</div>', unsafe_allow_html=True)
     else:
-        st.markdown('<h1 class="rambo-title">WARI 🐋</h1><div class="subhead">Whale Alert Risk Indicator</div>', unsafe_allow_html=True)
+        st.markdown('<h1 class="rambo-title">WARI </h1><div class="subhead">Whale Alert Risk Indicator</div>', unsafe_allow_html=True)
         st.write('Powered by SPY Magic. Watch where the whale activity leans, then check whether SPY price agrees.')
     upload = None
     orange_upload = None
@@ -125,11 +125,11 @@ def render(mode='wari'):
             for day, group in df.groupby('date'):
                 rows.append({'Session':day,'Whale direction':score(group)['score']})
             if not snapshot_mode:
-                st.line_chart(pd.DataFrame(rows).set_index('Session'), y='Whale direction', color='#b8ee69')
+                st.line_chart(pd.DataFrame(rows).set_index('Session'), y='Whale direction', color='#f6f4e9')
         else:
             st.markdown('### Waiting for the SPY Magic snapshot')
             st.write('The latest SPY Magic observation is unavailable in this session.')
-        st.markdown('**🤝 Agreement:** calls and rising prices, or puts and falling prices. **👀 Plot twist:** call-heavy activity while price falls, or put-heavy activity while price rises. Neither guarantees the next move.')
+        st.markdown('**Agreement:** calls and rising prices, or puts and falling prices. **Plot twist:** call-heavy activity while price falls, or put-heavy activity while price rises. Neither guarantees the next move.')
         prices_path = ROOT / 'data/wari_prices.csv'
         if not today.empty and prices_path.exists():
             try:
@@ -145,7 +145,7 @@ def render(mode='wari'):
                     if px.empty or pd.isna(px.iloc[-1]['return']): continue
                     s=score(group)['score']; r=float(px.iloc[-1]['return'])
                     contrary=(s>=60 and r<0) or (s<=40 and r>0)
-                    records.append({'Ticker':'$'+ticker,'Whale direction':round(s,1),'Price change':f'{r:+.2%}','Read':'👀 Opposite directions' if contrary else 'Mixed' if 40<s<60 or r==0 else '🤝 Same direction'})
+                    records.append({'Ticker':'$'+ticker,'Whale direction':round(s,1),'Price change':f'{r:+.2%}','Read':'Opposite directions' if contrary else 'Mixed' if 40<s<60 or r==0 else 'Same direction'})
                 if records: st.dataframe(records,hide_index=True,width='stretch')
             except (ValueError, KeyError, TypeError): st.caption('Price comparison unavailable: reference data could not be validated.')
     with st.expander('How we read it'):
@@ -168,21 +168,21 @@ def render_orange(orange_df):
     else:
         today = orange_df
         st.caption('Waiting for an Orange Swan snapshot.')
-    st.markdown('### 🍊 Orange Swan · who is breaking from the pack?')
+    st.markdown('### Orange Swan · who is breaking from the pack?')
     st.write('SPY and QQQ set the broad-market reference. SMH represents semis; BABA and JD are two China-linked names, not the entire Chinese market. We watch for their flow to pull apart.')
     st.link_button('Open the Orange Swan filter ↗', ORANGE_URL)
     st.caption('Filter: ask share ≥70% · premium ≥$10,000 · ≥2 DTE · OTM · single-leg · volume above open interest. The linked view caps results at 250; it is not a complete historical dataset.')
     broad = today.loc[today['ticker'].isin(['SPY','QQQ'])] if not today.empty else today
     base = score(broad)
     cards=st.columns(3)
-    for col,(name,tickers) in zip(cards,[('🌎 Broad market',['SPY','QQQ']),('🔌 Semis',['SMH']),('🐉 China names',['BABA','JD'])]):
+    for col,(name,tickers) in zip(cards,[('Broad market',['SPY','QQQ']),('Semis',['SMH']),('China names',['BABA','JD'])]):
         subset=today.loc[today['ticker'].isin(tickers)] if not today.empty else today
         s=score(subset)
         with col.container(border=True):
             st.markdown('**'+name+'**')
             st.caption(' / '.join('$'+t for t in tickers))
             st.metric('Whale direction', '—' if s is None else f"{s['score']:.0f} / 100")
-            if s and base and name!='🌎 Broad market':
+            if s and base and name!='Broad market':
                 gap=s['score']-base['score']
                 st.caption(f'{gap:+.0f} points versus broad flow · '+('meaningful split to investigate' if abs(gap)>=20 else 'no large split'))
             if s: st.caption(f"{s['prints']} prints · ${s['premium']:,.0f}")
@@ -233,19 +233,19 @@ def render_orange_saved():
         raw = 100*(.7*sample.call_premium.sum()/p + .3*sample.call_prints.sum()/n)
         return orange_score(sample.call_premium.sum(),p,sample.call_prints.sum(),n), int(n), p, raw
     broad = grouped(['SPY','QQQ'])
-    groups = [('🌎 Broad market',['SPY','QQQ']),('🔌 Semis',['SMH']),('🐉 China names',['BABA','JD'])]
+    groups = [('Broad market',['SPY','QQQ']),('Semis',['SMH']),('China names',['BABA','JD'])]
     for col,(title,symbols) in zip(st.columns(3),groups):
         with col.container(border=True):
             st.markdown('**'+title+'**')
-            st.markdown('<div style="height:7px;border-radius:8px;background:linear-gradient(90deg,#9be46b,#d9bd6c,#d9646a);margin-bottom:16px"></div>',unsafe_allow_html=True)
+            st.markdown('<div style="height:7px;border-radius:0;background:linear-gradient(90deg,#393938,#858582,#eeeee6);margin-bottom:16px"></div>',unsafe_allow_html=True)
             reading = grouped(symbols)
             if reading:
                 value,n,premium,raw = reading
                 st.metric('Orange Swan score',f'{value:.1f} / 100')
                 st.caption(f'{n} alerts · ${premium:,.0f} observed premium')
                 st.caption(f'Raw directional mix: {raw:.1f}/100 · evidence-adjusted score v3')
-                st.markdown('**📞 BULLISH lean**' if value>=60 else '**🩸 BEARISH lean**' if value<=40 else '**🔀 MIXED**')
-                if broad and title!='🌎 Broad market':
+                st.markdown('**BULLISH lean**' if value>=60 else '**BEARISH lean**' if value<=40 else '**MIXED**')
+                if broad and title!='Broad market':
                     st.caption(f'{value-broad[0]:+.1f} points versus broad-market flow')
                 if n<20:
                     st.caption('Small sample: fewer than 20 alerts; individual orders can swing the reading.')

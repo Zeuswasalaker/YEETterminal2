@@ -43,7 +43,7 @@ def render(data, company_heading):
     events = month_events(events, first.year, first.month)
     if ticker != 'All tickers':
         events = [e for e in events if e['ticker'] == ticker]
-    st.caption('📞 Calls spotted · 🩸 Puts spotted · 🔀 Both · A calendar match is a research lead, not proof of why somebody traded.')
+    st.caption('Calls spotted · Puts spotted · Both · A calendar match is a research lead, not proof of why somebody traded.')
     for col, name in zip(st.columns(7), ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']):
         col.markdown('**' + name + '**')
     for week in calendar.Calendar().monthdatescalendar(first.year, first.month):
@@ -53,7 +53,7 @@ def render(data, company_heading):
                     st.caption(str(day.day))
                     continue
                 hits = [e for e in events if e['date'] <= day.isoformat() <= e.get('end_date', e['date'])]
-                if st.button(('📍 ' if day == now else '') + str(day.day) + (f' · {len(hits)}' if hits else ''), key='cal_'+day.isoformat(), width='stretch', help='Open events for '+day.isoformat()):
+                if st.button(('• ' if day == now else '') + str(day.day) + (f' · {len(hits)}' if hits else ''), key='cal_'+day.isoformat(), width='stretch', help='Open events for '+day.isoformat()):
                     st.session_state.rambo_day = day.isoformat()
                 for symbol in dict.fromkeys(e['ticker'] for e in hits):
                     asset = ROOT/'assets'/(symbol.lower()+'-logo.png')
@@ -71,7 +71,7 @@ def render(data, company_heading):
         with st.container(border=True):
             st.markdown(company_heading(event['ticker']), unsafe_allow_html=True)
             st.subheader(event['title'])
-            st.write(f"📅 {event['date']} → {event['end_date']} · {event.get('time', 'Time not announced')}")
+            st.write(f"{event['date']} → {event['end_date']} · {event.get('time', 'Time not announced')}")
             st.caption(event['category']+' · Verified '+event.get('verified_on', 'date not recorded'))
             st.write(event['summary'])
             st.write(event.get('note', ''))

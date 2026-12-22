@@ -128,7 +128,7 @@ def order_row(ticker, p):
             'Filters': p.get('filters','')}
 
 def render():
-    st.title('🤫 Wells Fargo Whispers')
+    st.title('Wells Fargo Whispers')
     st.caption('Same contract and side, same day, up to 10 minutes between prints counts as one group across filters. Each group shows the latest time and largest single premium. Groups estimate order activity, not unique buyers.')
     published=load('whispers_candidates.json')
     if published:
@@ -142,7 +142,7 @@ def render():
                 ticker=candidate['ticker'];orders=candidate['orders']
                 kind='calls' if orders[0]['type'].lower().startswith('c') else 'puts'
                 with st.container(border=True):
-                    st.subheader(('📞 ' if kind=='calls' else '🩸 ')+ticker)
+                    st.subheader(ticker)
                     st.write(f"{len(orders)} grouped {kind} · ${sum(p['premium'] for p in orders):,.0f} estimated premium")
                     if key=='pending':st.caption('Market cap or earnings coverage through expiry still needs verification.')
                     if candidate['events']:st.caption('RAMBO: '+', '.join(e['title'] for e in candidate['events']))
@@ -178,7 +178,7 @@ def render():
         direction = 'calls' if orders[0]['type'].lower().startswith('c') else 'puts'
         status = 'Top Whisper' if rows else 'Top flow lead · verification pending'
         with st.container(border=True):
-            st.subheader(f'⭐ {status}: {ticker}')
+            st.subheader(f'{status}: {ticker}')
             st.write(f"**{len(orders)} grouped {direction}** across "
                      f"**{len({p['date'] for p in orders})} sessions** · "
                      f"**${sum(p['premium'] for p in orders):,.0f}** in approximate premium.")
@@ -201,10 +201,10 @@ def render():
     for ticker, orders, events in rows:
         calls = orders[0]['type'].lower().startswith('c')
         with st.container(border=True):
-            st.subheader(('📞 ' if calls else '🩸 ') + ticker)
+            st.subheader(ticker)
             st.caption(f"${caps[ticker]/1e9:g}B displayed market cap · {len(orders)} grouped {'call' if calls else 'put'} orders")
             for e in events:
-                st.write(f"🪃 {e['date']} · {e['title']}")
+                st.write(f"{e['date']} · {e['title']}")
                 if e.get('url'):
                     st.link_button('Company source ↗',e['url'])
             if not events:
