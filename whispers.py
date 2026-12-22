@@ -26,47 +26,57 @@ def load(name):
     except (OSError, ValueError):
         return {}
 
+MAX_FILL_GAP = timedelta(minutes=10)
+
+
 def distinct_orders(orders):
-    """Treat nearby copies of the same economic print as one observation."""
-    # A displayed aggregate and its component are one corroboration, even
-    # when their quantities and premiums differ across filters.
-    aggregates = [p for p in orders if p.get('is_agg') is True and tape_time(p.get('time',''))]
-    def covered_by_aggregate(p):
-        if p.get('is_agg') is True or not tape_time(p.get('time','')):
-            return False
-        for a in aggregates:
-            if (a.get('date'), a.get('underlying_symbol'), a.get('type'), a.get('strike'), a.get('expiry')) != (p.get('date'), p.get('underlying_symbol'), p.get('type'), p.get('strike'), p.get('expiry')):
-                continue
-            delta = abs((datetime.strptime(tape_time(a['time']), '%H:%M:%S') - datetime.strptime(tape_time(p['time']), '%H:%M:%S')).total_seconds())
-            if delta <= 60 and float(p.get('size',0)) <= float(a.get('size',0)):
-                return True
-        return False
-    orders = [p for p in orders if not covered_by_aggregate(p)]
-    accepted = []
-    seen_ids = set()
-    times = {}
-    for original in sorted(orders, key=lambda p: (p.get('date',''),tape_time(p.get('time','')) or '')):
-        normalized = tape_time(original.get('time',''))
-        if normalized is None:
+    """Group a chain of nearby executions without assuming a broker identity."""
+    contracts = {}
+    seen = {}
+    for row in orders:
+        clock = tape_time(row.get('time'))
+        if not clock:
             continue
-        p = dict(original, time=normalized)
-        record_id = p.get('record_id')
-        if record_id and record_id in seen_ids:
+        key = (row['date'], row.get('underlying_symbol', '').strip().upper(),
+               row.get('side', 'ASK').upper(), row['type'][0].upper(),
+               float(row['strike']), row['expiry'])
+        filters = {name.strip() for name in (row.get('filters') or '').split(',') if name.strip()}
+        record_id = row.get('record_id')
+        if record_id and (key, record_id) in seen:
+            seen[key, record_id].update(filters)
             continue
         if record_id:
-            seen_ids.add(record_id)
-        key = (p.get('date'), p['type'].lower()[0], p.get('strike'), p.get('expiry'), p.get('size'), p.get('premium'))
-        try:
-            t = datetime.strptime(p.get('time',''), '%H:%M:%S')
-        except ValueError:
-            # No timestamp to establish an independent print.
-            t = None
-        prior = times.get(key, [])
-        if prior and (t is None or any(a is None or abs((t-a).total_seconds()) <= 60 for a in prior)):
-            continue
-        times.setdefault(key, []).append(t)
-        accepted.append(p)
-    return accepted
+            seen[key, record_id] = filters
+        stamp = datetime.strptime(clock, '%H:%M:%S')
+        contracts.setdefault(key, []).append((stamp, row, filters))
+
+    groups = []
+    for fills in contracts.values():
+        previous = None
+        for stamp, row, filters in sorted(fills, key=lambda fill: fill[0]):
+            if previous is None or stamp - previous > MAX_FILL_GAP:
+                groups.append([])
+            groups[-1].append((stamp, row, filters))
+            previous = stamp
+
+    result = []
+    for group in groups:
+        # Components can overlap aggregate prints. Use a conservative premium.
+        _, largest, _ = max(group, key=lambda fill: float(fill[1]['premium']))
+        names = set().union(*(filters for _, _, filters in group))
+        result.append(dict(largest, time=group[-1][0].strftime('%H:%M:%S'),
+                           filters=', '.join(sorted(names))))
+    return sorted(result, key=lambda row: (row['date'], row['time']))
+
+
+def screened_candidates(candidates):
+    screened = []
+    for candidate in candidates:
+        orders = distinct_orders(candidate['orders'])
+        if len(orders) >= MIN_ORDERS:
+            screened.append(dict(candidate, orders=orders))
+    return screened
+
 
 def leads(prints, caps, events, day, today, min_dte=MIN_DTE, pending=False, earnings_days=None, earnings_checked_through=None):
     earnings_days = earnings_days or {}
@@ -113,31 +123,32 @@ def leads(prints, caps, events, day, today, min_dte=MIN_DTE, pending=False, earn
 
 def order_row(ticker, p):
     return {'Contract': f"{ticker} {p['strike']:g}{p['type'][0].lower()} {datetime.fromisoformat(p['expiry']).strftime('%-m/%-d/%Y')}",
-            'Printed (PT)': f"{p['date']} {p.get('time','')}",
-            'Premium': str(p.get('premium_display') or f"${p['premium']:,.0f}"),
+            'Last print (PT)': f"{p['date']} {p.get('time','')}",
+            'Peak print': str(p.get('premium_display') or f"${p['premium']:,.0f}"),
             'Filters': p.get('filters','')}
 
 def render():
     st.title('🤫 Wells Fargo Whispers')
+    st.caption('Same contract and side, same day, up to 10 minutes between prints counts as one group across filters. Each group shows the latest time and largest single premium. Groups estimate order activity, not unique buyers.')
     published=load('whispers_candidates.json')
     if published:
-        st.write('Smaller names with at least three distinct orders backing the same direction, with time left for the thesis to play out.')
+        st.write('Smaller names with at least three order groups backing the same direction, with time left for the thesis to play out.')
         st.caption(f"Checked {published['as_of']} · Minimum {published['min_dte']} calendar days to expiry · Saved candidate list")
         for label,key in [('Qualified Whispers','qualified'),('Flow leads · verification pending','pending')]:
             st.subheader(label)
-            candidates=published.get(key,[])
+            candidates = screened_candidates(published.get(key, []))
             if not candidates:st.info('No candidates in this group.')
             for candidate in candidates:
                 ticker=candidate['ticker'];orders=candidate['orders']
                 kind='calls' if orders[0]['type'].lower().startswith('c') else 'puts'
                 with st.container(border=True):
                     st.subheader(('📞 ' if kind=='calls' else '🩸 ')+ticker)
-                    st.write(f"{len(orders)} distinct {kind} · ${sum(p['premium'] for p in orders):,.0f} observed premium")
+                    st.write(f"{len(orders)} grouped {kind} · ${sum(p['premium'] for p in orders):,.0f} estimated premium")
                     if key=='pending':st.caption('Market cap or earnings coverage through expiry still needs verification.')
                     if candidate['events']:st.caption('RAMBO: '+', '.join(e['title'] for e in candidate['events']))
                     st.dataframe([order_row(ticker,p) for p in reversed(orders)],hide_index=True,use_container_width=True)
         return
-    st.write('Smaller names with at least three distinct orders backing the same direction, and time left for the thesis to play out. Newest qualifying order comes first. A verified non-earnings catalyst breaks ties but is optional.')
+    st.write('Smaller names with at least three order groups backing the same direction, and time left for the thesis to play out. Newest qualifying order comes first. A verified non-earnings catalyst breaks ties but is optional.')
     s, meta = load('snapshot.json'), load('whispers.json')
     today = datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
     prints = s.get('prints',[])
@@ -156,11 +167,11 @@ def render():
             caps.update(session.get('caps',{}))
     st.caption(f'Saved RAMBO sample: {days[-1]} through {days[0]}.')
     min_dte = st.slider('Minimum calendar days to expiry', min_value=2, max_value=30, value=MIN_DTE)
-    st.caption('Three distinct ask-side orders must each clear the expiry buffer. Orders spanning a known earnings date are excluded. Opposing ask-side flow anywhere in the selected window disqualifies the ticker. Duplicate filter hits count once. Qualified Whispers require verified market cap up to $20B and earnings coverage through expiry.')
+    st.caption('Three ask-side order groups must each clear the expiry buffer. Orders spanning a known earnings date are excluded. Opposing ask-side flow anywhere in the selected window disqualifies the ticker. Duplicate filter hits count once. Qualified Whispers require verified market cap up to $20B and earnings coverage through expiry.')
     rows = leads(prints, caps, s.get('events',[]), day, today, min_dte, earnings_days=earnings_days, earnings_checked_through=meta.get('earnings_checked_through',{}))
     if not rows:
         st.info('No fully verified Whispers in this window.')
-    pending = leads(prints, caps, s.get('events',[]), day, today, min_dte, pending=True, earnings_days=earnings_days)
+    pending = leads(prints, caps, s.get('events',[]), day, today, min_dte, pending=True, earnings_days=earnings_days, earnings_checked_through=meta.get('earnings_checked_through',{}))
     top = rows[0] if rows else (pending[0] if pending else None)
     if top:
         ticker, orders, events = top
@@ -168,7 +179,7 @@ def render():
         status = 'Top Whisper' if rows else 'Top flow lead · verification pending'
         with st.container(border=True):
             st.subheader(f'⭐ {status}: {ticker}')
-            st.write(f"**{len(orders)} distinct {direction}** across "
+            st.write(f"**{len(orders)} grouped {direction}** across "
                      f"**{len({p['date'] for p in orders})} sessions** · "
                      f"**${sum(p['premium'] for p in orders):,.0f}** in approximate premium.")
             if events:
@@ -191,7 +202,7 @@ def render():
         calls = orders[0]['type'].lower().startswith('c')
         with st.container(border=True):
             st.subheader(('📞 ' if calls else '🩸 ') + ticker)
-            st.caption(f"${caps[ticker]/1e9:g}B displayed market cap · {len(orders)} distinct {'call' if calls else 'put'} orders")
+            st.caption(f"${caps[ticker]/1e9:g}B displayed market cap · {len(orders)} grouped {'call' if calls else 'put'} orders")
             for e in events:
                 st.write(f"🪃 {e['date']} · {e['title']}")
                 if e.get('url'):
