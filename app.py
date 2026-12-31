@@ -62,7 +62,7 @@ if st.session_state.get('workspace_page') in (None, 'PARI'):
 
 with st.sidebar:
     masthead()
-    for label,hint,key in [('Prestige','SPY contract watchlist','prestige'),('RAMBO','Company events and whale activity','rambo'),('RAMBO Calendar','Browse catalysts by date','calendar'),('Index WARI','Whale activity versus index price','wari'),('Orange Swan','Semis and China versus the market','orange'),('MEME LAB','Meme Swan and the GME console','rocket'),('Wells Fargo Whispers','Smaller names with one-sided flow','whispers'),('Filter Control','All ten Unusual Whales source screens','filter_control'),('Changelog','What changed in the Terminal','changelog')]:
+    for label,hint,key in [('Prestige','SPY contract watchlist','prestige'),('RAMBO','Company events and whale activity','rambo'),('RAMBO Calendar','Browse catalysts by date','calendar'),('Index WARI','Whale activity versus index price','wari'),('Sector WARI','Sector ETF options pressure','sector_wari'),('Orange Swan','Semis and China versus the market','orange'),('MEME LAB','Meme Swan and the GME console','rocket'),('Wells Fargo Whispers','Smaller names with one-sided flow','whispers'),('Filter Control','All ten Unusual Whales source screens','filter_control'),('Changelog','What changed in the Terminal','changelog')]:
         with st.container(key='nav_'+key):
             if st.button(label,key='go_'+key,width='stretch',help=hint):
                 st.session_state.workspace_page=label
@@ -75,7 +75,7 @@ with st.sidebar:
                 if st.button(label,key='admin_nav_'+label,width='stretch',disabled=True):
                     st.session_state.workspace_page=label
 page=st.session_state.workspace_page
-selected={'Prestige':'prestige','RAMBO':'rambo','RAMBO Calendar':'calendar','WARI':'wari','Index WARI':'wari','Orange Swan':'orange','MEME LAB':'rocket','Wells Fargo Whispers':'whispers','Changelog':'changelog','Filter Control':'filter_control','OG/Founder Perks':'founders'}.get(page)
+selected={'Prestige':'prestige','RAMBO':'rambo','RAMBO Calendar':'calendar','WARI':'wari','Index WARI':'wari','Sector WARI':'sector_wari','Orange Swan':'orange','MEME LAB':'rocket','Wells Fargo Whispers':'whispers','Changelog':'changelog','Filter Control':'filter_control','OG/Founder Perks':'founders'}.get(page)
 if selected:
     st.html(f'<style>[data-testid="stSidebar"] .st-key-nav_{selected} button {{background:var(--paper);color:var(--ink)}}</style>')
 
@@ -118,6 +118,9 @@ elif page in ('WARI','Index WARI'):
     import importlib
     import index_wari
     importlib.reload(index_wari).render()
+elif page=='Sector WARI':
+    from sector_wari import render
+    render()
 elif page=='Orange Swan':
     from wari import render
     render(mode='orange')
