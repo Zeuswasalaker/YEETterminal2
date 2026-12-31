@@ -2,6 +2,7 @@
 import streamlit as st
 
 RELEASES = [
+    ('December 31, 2026', 'Intraday Terminal refresh', [["Index WARI","3.49 out of 10 through 8:17 a.m. Pacific. The captured SPY Magic window included 72 alerts and leaned toward puts."],["Orange Swan and Meme Lab","39 Orange Swan alerts and 53 Meme Swan alerts in the captured December 31 windows."],["Prestige","The January 4 SPY $725 put was retired after SPY was observed below its strike. The latest saved price check is $722.95 at 8:04 a.m. Pacific."],["RAMBO and Founder flow","Six CSV exports contained 1,040 distinct records after deduplication. RAMBO matched 30 observations to AMD at CES and five to AMD at Cisco Live EMEA. Founder flow covers nine registered symbols."],["Wells Fargo Whispers","Six leads met the published criteria, including the existing earnings checks. Ten additional leads still lacked confirmed earnings coverage."],["News Finder","The latest observed alert was the December 30 AGNC February 19 $7 put, with approximately $105,000 in alert premium at 10:50 a.m. Pacific."]]),
     ('December 4, 2026', 'SPY Magic morning flow through 7:47 a.m. Pacific', [
         ('SPY Magic', '41 verified alerts. Premarket: 7 call alerts, $1.74M in premium. After the open: 21 put alerts, $1.36M, versus 13 call alerts, $1.14M. Totals use rounded source premiums.'),
         ('Morning read', 'Put premium led after the bell. The December 7 732P printed $479K across three alerts. The December 7 732C later printed $546K across three alerts with SPY near 730.'),
