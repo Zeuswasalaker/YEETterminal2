@@ -57,12 +57,12 @@ if 'snapshot' not in st.session_state or st.session_state.get('snapshot_revision
 data=st.session_state.snapshot
 today=datetime.now(ZoneInfo('America/Los_Angeles')).date().isoformat()
 
-if 'workspace_page' not in st.session_state:
+if st.session_state.get('workspace_page') in (None, 'PARI'):
     st.session_state.workspace_page='Prestige'
 
 with st.sidebar:
     masthead()
-    for label,hint,key in [('Prestige','SPY contract watchlist','prestige'),('RAMBO','Company events and whale activity','rambo'),('PARI','What price action is saying','pari'),('RAMBO Calendar','Browse catalysts by date','calendar'),('Index WARI','Whale activity versus index price','wari'),('Orange Swan','Semis and China versus the market','orange'),('MEME LAB','Meme Swan and the GME console','rocket'),('Wells Fargo Whispers','Smaller names with one-sided flow','whispers'),('Filter Control','All ten Unusual Whales source screens','filter_control'),('Changelog','What changed in the Terminal','changelog')]:
+    for label,hint,key in [('Prestige','SPY contract watchlist','prestige'),('RAMBO','Company events and whale activity','rambo'),('RAMBO Calendar','Browse catalysts by date','calendar'),('Index WARI','Whale activity versus index price','wari'),('Orange Swan','Semis and China versus the market','orange'),('MEME LAB','Meme Swan and the GME console','rocket'),('Wells Fargo Whispers','Smaller names with one-sided flow','whispers'),('Filter Control','All ten Unusual Whales source screens','filter_control'),('Changelog','What changed in the Terminal','changelog')]:
         with st.container(key='nav_'+key):
             if st.button(label,key='go_'+key,width='stretch',help=hint):
                 st.session_state.workspace_page=label
@@ -75,7 +75,7 @@ with st.sidebar:
                 if st.button(label,key='admin_nav_'+label,width='stretch',disabled=True):
                     st.session_state.workspace_page=label
 page=st.session_state.workspace_page
-selected={'Prestige':'prestige','RAMBO':'rambo','PARI':'pari','RAMBO Calendar':'calendar','WARI':'wari','Index WARI':'wari','Orange Swan':'orange','MEME LAB':'rocket','Wells Fargo Whispers':'whispers','Changelog':'changelog','Filter Control':'filter_control','OG/Founder Perks':'founders'}.get(page)
+selected={'Prestige':'prestige','RAMBO':'rambo','RAMBO Calendar':'calendar','WARI':'wari','Index WARI':'wari','Orange Swan':'orange','MEME LAB':'rocket','Wells Fargo Whispers':'whispers','Changelog':'changelog','Filter Control':'filter_control','OG/Founder Perks':'founders'}.get(page)
 if selected:
     st.html(f'<style>[data-testid="stSidebar"] .st-key-nav_{selected} button {{background:var(--paper);color:var(--ink)}}</style>')
 
@@ -262,9 +262,6 @@ elif page=='Prestige':
     import importlib
     import prestige
     importlib.reload(prestige).render(admin)
-else:
-    from pari import render
-    render(admin)
 
 
 
