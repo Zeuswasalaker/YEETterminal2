@@ -6,6 +6,7 @@ from zoneinfo import ZoneInfo
 import json
 from pathlib import Path
 import streamlit as st
+import published_data
 
 SOURCES = [
     ("Orange Swan","Alerts","SMH/BABA/JD/SPY/QQQ, ask-side OTM, vol > OI","https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&limit=250&min_ask_perc=0.7&min_dte=2&min_premium=10000&ticker_symbol=SMH%2CBABA%2CJD%2CSPY%2CQQQ&vol_greater_oi=true&watchlist_name=Orange%20Swan%20BETA"),
@@ -26,10 +27,13 @@ def render():
     st.caption("Canonical Unusual Whales source links. Verified imports retain the original filter configuration and observation dates.")
     runs=sorted((Path(__file__).parent/'data'/'refresh_runs').glob('*.json'))
     latest=json.loads(runs[-1].read_text()) if runs else {}
-    if latest.get('source_checksums'):
+    report=published_data.load('refresh_status.json')
+    if report.get('checked_at', '') > latest.get('captured_at', '') and 'unique_flow_records' in report:
+        latest={**report, 'captured_at':report['checked_at']}
+    if 'unique_flow_records' in latest:
         st.caption('Latest capture: '+latest['captured_at']+' · source times below are Pacific.')
         st.dataframe([{'Filter':r['filter'],'Captured rows':r['rows'],'Accepted':r['accepted'],
-                       'Excluded':r['excluded'],'Newest observation':r['newest'],'Oldest observation':r['oldest']}
+                       'Excluded':r.get('excluded', r['rows']-r['accepted']),'Newest observation':r['newest'],'Oldest observation':r['oldest']}
                       for r in latest['filters']],hide_index=True,use_container_width=True)
         st.caption(f"{latest['unique_flow_records']} distinct flow records after removing {latest['overlapping_flow_appearances_removed']} duplicate filter appearances. Source windows are limited samples; aggregate/component overlap can remain.")
     st.info("Saved captures update when verified observations are imported and published. These links do not start a continuous live sync.")
