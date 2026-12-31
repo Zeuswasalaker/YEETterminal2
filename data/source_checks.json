@@ -1,8 +1,8 @@
 {
   "https://www.semtech.com/company/press/semtech-corporation-to-host-data-center-analyst-day-on-october-15-2026": {
     "ticker": "SMTC",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "65f0de5b962a2a64d9c557e19d858a12973aaaa61e2aed4f7e006e8bfd69851e",
     "changed": false,
     "status": "Page fetched",
@@ -10,8 +10,8 @@
   },
   "https://ir.navitassemi.com/events-presentations": {
     "ticker": "NVTS",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "8d18f99cca55bf33070a108d340ae1aaecca837296a7c168786dc8c0d2dd2bfb",
     "changed": false,
     "status": "Page fetched",
@@ -25,8 +25,8 @@
   },
   "https://www.cloudflare.com/events/": {
     "ticker": "NET",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "6cd42737529f05402c84ef0ef8c964f5df0fed9a750e66d16d1fdf40d373da97",
     "changed": false,
     "status": "Page fetched",
@@ -34,8 +34,8 @@
   },
   "https://www.oracle.com/ai-world/": {
     "ticker": "ORCL",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "a7762231af933837b159ca8a96e61df3aa3c487320d0b558fd420357a5987647",
     "changed": false,
     "status": "Page fetched",
@@ -43,8 +43,8 @@
   },
   "https://ir.atimaterials.com/news-events/news-details/2026/ATI-to-host-Investor-Day-on-November-12-2026/default.aspx": {
     "ticker": "ATI",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "4ea2f005fb706c36e359757cea6d6f608df070212a9112c120f01fef4752d081",
     "changed": false,
     "status": "Page fetched",
@@ -52,8 +52,8 @@
   },
   "https://towersemi.com/2026/09/23/09232026/": {
     "ticker": "COHR",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "b64726ff6945e1e461bd8a3fe2d899bc4b4f41f9daefbc1e3e1253c3ca8ad8ce",
     "changed": false,
     "status": "Page fetched",
@@ -61,8 +61,8 @@
   },
   "https://immunitybio.com/immunitybio-to-participate-in-the-piper-sandler-virtual-oncology-symposium/": {
     "ticker": "IBRX",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "7fd561688decf1908632f639beada95b73567c3d934ea896e39bb839952abea9",
     "changed": false,
     "status": "Page fetched",
@@ -70,8 +70,8 @@
   },
   "https://investors.bldr.com/news/news-details/2026/Builders-FirstSource-to-Host-2026-Investor-Day/default.aspx": {
     "ticker": "BLDR",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "0fb28afb384c644dbee58d2a1e3df9f4128bc86241628ee036dc40953cf94af8",
     "changed": false,
     "status": "Page fetched",
@@ -79,8 +79,8 @@
   },
   "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Opens-Registration-for-December-2026-Analyst-Event/default.aspx": {
     "ticker": "ONTO",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "630373f41367487b2b630c04211c080a251283214844891bbd7b3f77ec6a13f2",
     "changed": false,
     "status": "Page fetched",
@@ -88,7 +88,7 @@
   },
   "https://ir.abivax.com/news-releases/news-release-details/abivax-present-data-obefazimod-united-european-gastroenterology": {
     "ticker": "ABVX",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "last_success": "2026-12-29T20:46:32.515151+00:00",
     "hash": "d28671816d36a6491d6c842259d00c6a58444b14b0f63aadc2f71ad38304d2bc",
     "changed": false,
@@ -98,7 +98,7 @@
   },
   "https://max.adobe.com/": {
     "ticker": "ADBE",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "last_success": "2026-11-09T22:58:43.617980+00:00",
     "hash": "d76a7c66e6be309e150e4aecaf08cd6228f6266447a1304b58e188c0cca804d2",
     "changed": false,
@@ -108,7 +108,7 @@
   },
   "https://ir.crisprtx.com/news-releases/news-release-details/crispr-therapeutics-present-clinical-data-zugocabtagene-geleucel": {
     "ticker": "CRSP",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "last_success": "2026-12-29T20:46:32.515151+00:00",
     "hash": "12a83be45dee74122e5640e4d969adff7f307f760d44d01c1a680487a18fb03d",
     "changed": false,
@@ -118,7 +118,7 @@
   },
   "https://ir.crisprtx.com/news-releases/news-release-details/crispr-therapeutics-present-late-breaking-data-american-heart-0": {
     "ticker": "CRSP",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "last_success": "2026-12-29T20:46:32.515151+00:00",
     "hash": "57026b408819554607493dbe15f8364f7954194ef8b9436ec09121869d69de0d",
     "changed": false,
@@ -128,8 +128,8 @@
   },
   "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-to-host-qubits-asia-2026-in-seoul/": {
     "ticker": "QBTS",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "a94ee1bca2de3b291bdab70b6dbc23db86742f406cbacb0c3f835f8ae2573de0",
     "changed": false,
     "status": "Page fetched",
@@ -137,14 +137,14 @@
   },
   "https://www.servicenow.com/events/nowdev.html": {
     "ticker": "NOW",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "status": "Fetch failed",
     "error": "403 Client Error: Forbidden for url: https://www.servicenow.com/events/nowdev.html"
   },
   "https://www.elastic.co/events/elasticon": {
     "ticker": "ESTC",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "25f0650f217df549c6a00e62702e8c7094d211f55a81a0ecfa5cfb7d67ac49ed",
     "changed": false,
     "status": "Page fetched",
@@ -152,19 +152,19 @@
   },
   "https://www.strategy.com/mstr/vote": {
     "ticker": "MSTR",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "status": "Fetch failed",
     "error": "403 Client Error: Forbidden for url: https://www.strategy.com/mstr/vote"
   },
   "https://www.sec.gov/Archives/edgar/data/912093/000162828026064524/viav-20261002.htm": {
     "ticker": "VIAV",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "status": "Fetch failed",
     "error": "403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/912093/000162828026064524/viav-20261002.htm"
   },
   "https://investor.tsmc.com/english/financial-calendar": {
     "ticker": "TSM",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "last_success": "2026-12-26T02:18:40.293492+00:00",
     "hash": "a5f2a9aba095c8d304c2962ce205e218de78d0a147c6e0353b7819a0b92be960",
     "changed": false,
@@ -174,8 +174,8 @@
   },
   "https://www.nvidia.com/en-eu/gtc/faq/": {
     "ticker": "NVDA",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "f42e16523433f67e8d1bd3a1c9e74fc41b92bb2aefcdba9faa2f3998e66a47ed",
     "changed": false,
     "status": "Page fetched",
@@ -183,8 +183,8 @@
   },
   "https://www.nvidia.com/en-us/events/supercomputing/": {
     "ticker": "NVDA",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "5d436640bd83f62de104811fc33b1c9339ef1075502e0a564bee7b13482b69a0",
     "changed": false,
     "status": "Page fetched",
@@ -192,8 +192,8 @@
   },
   "https://investor.accenture.com/news-and-events/events-calendar": {
     "ticker": "ACN",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "e28dfe65270152e0d8042da0dc67973859732add80e5282fef8dce2d2383c503",
     "changed": false,
     "status": "Page fetched",
@@ -201,7 +201,7 @@
   },
   "https://www.supermicro.com/en/newsroom": {
     "ticker": "SMCI",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "last_success": "2026-11-23T16:35:21.822187+00:00",
     "status": "Fetch failed",
     "hash": "c99d72ec9b610fca5d931cbdfbb3fd48fb0a7d3dc3095e30c5739626fbc46e7d",
@@ -211,8 +211,8 @@
   },
   "https://www.amd.com/en/corporate/events.html": {
     "ticker": "AMD",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "3b61770552d6301981864c1a7560d80abfc47186da9354dc04a1cfbf68ad8804",
     "changed": false,
     "status": "Page fetched",
@@ -220,7 +220,7 @@
   },
   "https://www.sec.gov/Archives/edgar/data/2023554/000130817926000423/sndk-20261005.htm": {
     "ticker": "SNDK",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "last_success": "2026-11-23T16:35:21.822187+00:00",
     "status": "Fetch failed",
     "hash": "9b7b9084395e6e0daed330302d1e6f45e38fe3590b7083b21fc1c9d541dece63",
@@ -230,7 +230,7 @@
   },
   "https://www.sec.gov/Archives/edgar/data/1878848/000114036126039451/ny20078226x1_def14a.htm": {
     "ticker": "IREN",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "last_success": "2026-11-23T16:35:21.822187+00:00",
     "status": "Fetch failed",
     "hash": "e947020b6e8d1a5546b7860d6269ba7c73b811f579edde6acf0c713a4edfe159",
@@ -240,8 +240,8 @@
   },
   "https://www.soundhound.com/newsroom/soundhound-ai-to-showcase-ai-agents-for-banking-and-financial-services-at-money20-20-usa-2026": {
     "ticker": "SOUN",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "00eb81918e7ea13ddb4bd73e1dc3e3dbc72215aeb453760ee4b6438d38ed401d",
     "changed": false,
     "status": "Page fetched",
@@ -249,8 +249,8 @@
   },
   "https://rocketlabcorp.com/missions/launches/index.jsp": {
     "ticker": "RKLB",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "c1fcace8b8881053567bf0f44aac0329b24e003649b5fd08b9c04f91af374fef",
     "changed": false,
     "status": "Page fetched",
@@ -258,7 +258,7 @@
   },
   "https://www.nasdaq.com/press-release/moderna-announces-late-breaking-data-be-presented-esmo-congress-2026-2026-09-21": {
     "ticker": "MRNA",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "last_success": "2026-12-17T02:21:36.937605+00:00",
     "hash": "3f112af4402d7c91d2e70a7c4b8c73d1c75fd905ab58095dcab79e8d67c7b858",
     "changed": false,
@@ -268,14 +268,14 @@
   },
   "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000147/exhibit9912026q2pressrelea.htm": {
     "ticker": "MRNA",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
     "status": "Fetch failed",
     "error": "403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1682852/000168285226000147/exhibit9912026q2pressrelea.htm"
   },
   "https://www.marvell.com/company/events.html": {
     "ticker": "MRVL",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "cda729661101b388bb4f97e7e988e1a887e15601ea59b9d48be0c0dd95c8a599",
     "changed": false,
     "status": "Page fetched",
@@ -283,8 +283,8 @@
   },
   "https://www.prnewswire.com/news-releases/vertiv-to-participate-in-upcoming-investor-conference-302917163.html": {
     "ticker": "VRT",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "831fbcb58564ff9800547e819fee85b29ef1d46d9a8a24f5c79d0ebb57890e4b",
     "changed": false,
     "status": "Page fetched",
@@ -292,8 +292,8 @@
   },
   "https://www.coherent.com/events": {
     "ticker": "COHR",
-    "last_attempt": "2026-12-31T02:38:00.340812+00:00",
-    "last_success": "2026-12-31T02:38:00.340812+00:00",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
     "hash": "6ebd058c85d501edbf3322d9210bf6671025864ddc379ff09e47d8989f73a2ac",
     "changed": false,
     "status": "Page fetched",
@@ -379,5 +379,14 @@
     "hash": "a60a0b2357c38ff3dbbc873539b2b4d21b389c854b877f3b84cf92032da1c7f4",
     "changed": false,
     "text_excerpt": "Bloom Energy - Investors Skip to main content Contact Us Investors Investor Navigation \u2630 Overview Bloom Energy empowers businesses and communities to responsibly take charge of their energy. The company\u2019s leading solid oxide platform for distributed generation of electricity and hydrogen is changing the future of energy. Fortune 100 companies around the world turn to Bloom Energy as a trusted partner to deliver lower carbon energy today and a net-zero future. Latest News View All News Latest Events View All Events Bloom Energy Headquarters 4353 North First Street San Jose, CA 95134 USA bloomenergy.com 408-543-1500 investor@bloomenergy.com Terms of Use Privacy Policy Your Privacy Choices Copyright \u00a9 , Bloom Energy Powered By Q4 Inc. 5.192.4.2 (opens in new window)"
+  },
+  "https://www.amd.com/en/corporate/events/ces.html": {
+    "ticker": "AMD",
+    "last_attempt": "2026-12-31T20:31:18.102148+00:00",
+    "last_success": "2026-12-31T20:31:18.102148+00:00",
+    "hash": "766cb6dd2483647210355c79206ef9bf45b21e9ca2221596701b4a0d1f7d2cf3",
+    "changed": false,
+    "status": "Page fetched",
+    "text_excerpt": "AMD at CES 2027 Skip to main content AMD Website Accessibility Statement Join AMD at CES AMD at CES 2027 Join AMD at CES to learn more about the latest advancements in Client, Gaming, Physical AI, Data Center, and Automotive. Watch the Livestream Watch the AMD press conference keynote at CES with Jack Huynh, EVP and GM of the Computing and Graphics Group. Tuesday, January 5, 2027, 10:00 am PT Register for the Livestream Loading... Form submitted Thank you for registering. You will receive registration updates and the latest news about AMD at CES 2027. Featured More devices. More gaming. More possibilities. We're bringing something special to CES. New experiences. New possibilities. And a few surprises. See you in Vegas! \u2014 Jack Huynh (@jackhuynh) Read More on X Connect with AMD at CES Join us in person at the LVCC Campus - Central Plaza January 6-9, 2027 Wednesday, January 6: 10am-6pm Thursday, January 7: 9am-6pm Friday, January 8: 9am-6pm Saturday, January 9: 9am-4pm Discover AMD at our new location in the LVCC Campus - Central Plaza A 20,000+SF flagship experience showcasing 50+ AI technology advancements across Client, Gaming, Physical AI, Data Center, and Automotive. Icon CLIENT Be a One-Person Company See a team of AI agents work together to run a small business for you, tackling complex challenges like billing expertly and securely on an AMD-powered AI PC Icon Gaming Write Your Own Story Be among the first to return to a beloved fantasy world, where choices shape your journey and reputation is everything, powered by the latest AMD Ryzen\u2122 and Radeon\u2122 technologies Icon Enterprise AI Advance Your Business with AI Connect AI infrastructure, applications, and deployment options to your business needs with AMD Icon Data Center Power the AI Experience Explore AMD compute, networking, and software technologies that support your AI workloads Icon Developers Build What\u2019s Next Discover AMD software, tools, and expert guidance to help you build, optimize, and deploy AI applications Icon Edge Bring Intelligence Closer See how AMD brings AI processing closer to devices, data and operations for real-time applications Icon Robotics Advance Physical AI Explore AMD compute, software, and simulation technologies helping developers build and deploy intelligent robots that perceive, reason, and act in the physical world Icon Automotive Drive What\u2019s Next Discover AMD technologies supporting the development of autonomous Physical AI systems for vehicles, alongside intelligent cockpit and advanced driver assistance experiences Icon SPATIAL AI Reason Beyond Text Explore World Labs\u2019 advances with AMD to optimize training and inference while shaping future hardware architectures around spatial and simulation workloads Feedback AMD.com Feedback"
   }
 }
