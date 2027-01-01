@@ -1,9 +1,9 @@
 [theme]
-base = "dark"
-primaryColor = "#e7e5da"
-backgroundColor = "#050505"
-secondaryBackgroundColor = "#171717"
-textColor = "#f6f4e9"
-font = "monospace"
-baseRadius = "none"
-chartCategoricalColors = ["#faf9ef", "#a3a39d", "#737370", "#d1d1cd", "#8c8c88", "#555553", "#bebeb6", "#999993", "#e3e3db", "#656562"]
+base = "light"
+primaryColor = "#246b42"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f3f2"
+textColor = "#17191b"
+font = "sans serif"
+baseRadius = "small"
+chartCategoricalColors = ["#397b55", "#b24b50", "#586b80", "#9b875e", "#858c89", "#6d6581"]
