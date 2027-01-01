@@ -109,7 +109,9 @@ def company_heading(ticker):
 
 def flow_label(direction):
     labels={'Call-side':'Calls spotted','Put-side':'Puts spotted','Mixed':'Calls & puts','Unclear':'Needs a closer look'}
-    return labels.get(direction,html.escape(str(direction)))
+    label=labels.get(direction,html.escape(str(direction)))
+    tone={'Call-side':'call','Put-side':'put'}.get(direction,'neutral')
+    return f'<span class="flow-{tone}">{label}</span>'
 
 if page=='RAMBO Calendar':
     from rambo_calendar import render
