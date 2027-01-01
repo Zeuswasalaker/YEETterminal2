@@ -48,16 +48,16 @@ def render():
     valid = frame.dropna(subset=['WARI / 10']).sort_values('WARI / 10',ascending=False)
     a,b,c = st.columns(3)
     a.metric('Sectors captured',f'{len(valid)} / 11')
-    b.metric('Strongest call lean', '—' if valid.empty or valid.iloc[0]['WARI / 10']<=5 else valid.iloc[0]['ETF'])
-    c.metric('Strongest put lean', '—' if valid.empty or valid.iloc[-1]['WARI / 10']>=5 else valid.iloc[-1]['ETF'])
-    st.dataframe(frame.sort_values('WARI / 10',ascending=False,na_position='last'),hide_index=True,width='stretch',
+    b.metric(':green[Strongest call lean]', '—' if valid.empty or valid.iloc[0]['WARI / 10']<=5 else valid.iloc[0]['ETF'])
+    c.metric(':red[Strongest put lean]', '—' if valid.empty or valid.iloc[-1]['WARI / 10']>=5 else valid.iloc[-1]['ETF'])
+    st.dataframe(frame.sort_values('WARI / 10',ascending=False,na_position='last').style.map(lambda v: 'color: #80d5a0; font-weight: bold' if v=='CALL' else 'color: #f09196; font-weight: bold' if v=='PUT' else 'color: #aeb8b5', subset=['Pressure']),hide_index=True,width='stretch',
         column_config={'WARI / 10':st.column_config.ProgressColumn(min_value=0,max_value=10,format='%.1f'),
                        'Premium':st.column_config.NumberColumn(format='dollar'),
                        'vs Index':st.column_config.NumberColumn(format='%+.1f')})
     if valid.empty:
         st.info('Sector flow has not been published for this session. Missing readings are not neutral scores.')
     else:
-        st.bar_chart(valid.assign(Calls=valid['WARI / 10'].where(valid['WARI / 10']>5), Puts=valid['WARI / 10'].where(valid['WARI / 10']<5), Balanced=valid['WARI / 10'].where(valid['WARI / 10']==5)).set_index('ETF')[['Calls','Puts','Balanced']],color=['#397b55','#b24b50','#858c89'])
+        st.bar_chart(valid.assign(Calls=valid['WARI / 10'].where(valid['WARI / 10']>5), Puts=valid['WARI / 10'].where(valid['WARI / 10']<5), Balanced=valid['WARI / 10'].where(valid['WARI / 10']==5)).set_index('ETF')[['Calls','Puts','Balanced']],color=['#80d5a0','#f09196','#9ba7a2'])
     st.caption('Relative gaps are displayed only when the sector and index capture windows match. ETF flow is a proxy for sector activity, not a census of constituent stocks.')
     with st.expander('Method and coverage'):
         st.write('Sector WARI uses the published weighted call share from the same premium, expiry urgency and strike-distance methodology as Index WARI-10. Scores describe captured options pressure, not expected returns or reversal probabilities. Partial captures and thin samples require caution.')
