@@ -143,7 +143,7 @@ def render():
                 kind='calls' if orders[0]['type'].lower().startswith('c') else 'puts'
                 with st.container(border=True):
                     st.subheader(ticker)
-                    st.write(f"{len(orders)} grouped {kind} · ${sum(p['premium'] for p in orders):,.0f} estimated premium")
+                    st.markdown(f":{'green' if kind=='calls' else 'red'}[**{len(orders)} grouped {kind}**] · ${sum(p['premium'] for p in orders):,.0f} estimated premium")
                     if key=='pending':st.caption('Market cap or earnings coverage through expiry still needs verification.')
                     if candidate['events']:st.caption('RAMBO: '+', '.join(e['title'] for e in candidate['events']))
                     st.dataframe([order_row(ticker,p) for p in reversed(orders)],hide_index=True,use_container_width=True)
