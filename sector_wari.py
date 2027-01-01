@@ -66,6 +66,79 @@ def render_filtered_sample(day, snapshot):
     st.caption('Source summaries are not combined across overlapping tickers. AMD is an event-matched subset, not all AMD flow. Premium totals are captured-window totals, not necessarily trades executed on the selected date. No missing data are imputed.')
 
 
+
+def render_historical_variance(day, index_rows, sector_rows):
+    """Compare like-for-like saved filter summaries, not mixed feed totals."""
+    st.subheader('Historical flow variance')
+    st.caption('Current reading minus the mean of up to 20 earlier qualifying captures. A minimum of five historical captures and three current observations is required for a variance flag. Partial sessions; not time-matched.')
+    history = []
+    baskets = [
+        ('Orange Swan','orange_swan_summary.json', {'Semiconductors (SMH)':{'SMH'},'China internet':{'BABA','JD'}}),
+        ('Meme Swan','meme_swan.json', {'Electric vehicles':{'RIVN','LCID'},'Retail brokerage (HOOD)':{'HOOD'},'Restaurants (WEN)':{'WEN'},'AI / data centers':{'IREN','CRWV'},'Meme retail':{'GME','AMC','KOSS'},'Space / aerospace':{'RKLB','ACHR'}})
+    ]
+    def summarize(items):
+        out={}
+        for date, ticker, calls, premium, n in items:
+            if premium<=0 or n<=0 or not 0<=calls<=premium:
+                continue
+            v=out.setdefault(date,[0,0,0,set()])
+            v[0]+=calls;v[1]+=premium;v[2]+=n;v[3].add(ticker)
+        return out
+    def compare(name, source, samples, weighted=False):
+        if day not in samples:
+            return
+        cur=samples[day]
+        # Compare only dates on which exactly the same observed basket members appeared.
+        past=[(d,v) for d,v in sorted(samples.items()) if d<day and v[2]>=3 and v[3]==cur[3]][-20:]
+        baseline=sum(v[0]/v[1] for d,v in past)/len(past) if len(past)>=5 else None
+        current=cur[0]/cur[1]
+        gap=(current-baseline)*100 if baseline is not None else None
+        status='Thin current sample' if cur[2]<3 else 'Insufficient history' if baseline is None else 'Call shift' if gap>=20 else 'Put shift' if gap<=-20 else 'Within threshold'
+        history.append({'Basket':name,'Source':source,'Names':', '.join(sorted(cur[3])),
+                        'Current':current,'Baseline':baseline,'Shift (pp)':gap,
+                        'Prior captures':len(past),'Observations':cur[2],'Signal':status})
+    for source, filename, groups in baskets:
+        raw=published_data.load(filename).get('summary',[])
+        for name, tickers in groups.items():
+            items=[]
+            for row in raw:
+                if row.get('ticker') not in tickers:
+                    continue
+                calls=row.get('call_premium',0)
+                premium=row.get('premium',calls+row.get('put_premium',0))
+                items.append((row['date'],row['ticker'],calls,premium,row.get('prints',row.get('observations',0))))
+            compare(name,source,summarize(items))
+    for ticker, name in SECTORS.items():
+        items=[]
+        for row in sector_rows:
+            if row.get('ticker')!=ticker:
+                continue
+            try:
+                share=float(row['weighted_call_share']); n=int(row['alerts'])
+                if 0<=share<=1 and n>0 and float(row['premium'])>0:
+                    items.append((row['date'],ticker,share,1,n))
+            except (KeyError,TypeError,ValueError):
+                continue
+        compare(name,'Weighted WARI-10',summarize(items),True)
+    current=next((r for r in index_rows if r['date']==day),None)
+    past=sorted([r for r in index_rows if r['date']<day and r.get('alerts',0)>=3],key=lambda r:r['date'])[-20:]
+    if current and len(past)>=5:
+        baseline=sum(r['score'] for r in past)/len(past)
+        a,b,c=st.columns(3)
+        a.metric('SPY weighted WARI',f"{current['score']:.2f} / 10")
+        b.metric('SPY historical mean',f"{baseline:.2f} / 10")
+        c.metric('SPY change vs mean',f"{current['score']-baseline:+.2f}",delta_color='off')
+    if history:
+        frame=pd.DataFrame(history)
+        frame['Abs shift']=frame['Shift (pp)'].abs()
+        frame=frame.sort_values('Abs shift',ascending=False,na_position='last').drop(columns='Abs shift')
+        st.dataframe(frame.style.map(lambda v:'color: #80d5a0; font-weight:bold' if v=='Call shift' else 'color: #f09196; font-weight:bold' if v=='Put shift' else 'color: #aeb8b5',subset=['Signal']),hide_index=True,width='stretch',
+            column_config={'Current':st.column_config.NumberColumn(format='percent'),'Baseline':st.column_config.NumberColumn(format='percent'),'Shift (pp)':st.column_config.NumberColumn(format='%+.1f')})
+    else:
+        st.info('No comparable historical filter samples for this date.')
+    st.caption('Orange Swan and Meme Swan are premium-only proxies; weighted ETF rows use WARI-10 where available. The 20-percentage-point flag is an exploratory threshold, not a calibrated trading signal. Missing days are excluded, not treated as zero. Single-name samples are not industry-wide readings.')
+
+
 def render():
     st.markdown('<h1 class="rambo-title">SECTOR WARI</h1><div class="subhead">Find the pressure hiding beneath the index.</div>', unsafe_allow_html=True)
     st.caption('Sector ETF options · WARI-10 · 0 put pressure / 5 balanced / 10 call pressure')
@@ -81,6 +154,7 @@ def render():
     if idx:
         st.metric('Index WARI reference', f"{idx['score']:.1f} / 10")
         st.caption('Index capture through '+str(idx.get('flow_as_of','unknown'))+' Pacific')
+    render_historical_variance(day, index.get('wari10_sessions', []), rows)
     render_filtered_sample(day, snapshot)
     st.subheader('Weighted sector ETF readings')
     by_ticker = {r['ticker']:r for r in rows if r['date']==day and r['ticker'] in SECTORS}
