@@ -57,7 +57,7 @@ def render():
     if valid.empty:
         st.info('Sector flow has not been published for this session. Missing readings are not neutral scores.')
     else:
-        st.bar_chart(valid.set_index('ETF')['WARI / 10'],color='#f6f4e9')
+        st.bar_chart(valid.assign(Calls=valid['WARI / 10'].where(valid['WARI / 10']>5), Puts=valid['WARI / 10'].where(valid['WARI / 10']<5), Balanced=valid['WARI / 10'].where(valid['WARI / 10']==5)).set_index('ETF')[['Calls','Puts','Balanced']],color=['#397b55','#b24b50','#858c89'])
     st.caption('Relative gaps are displayed only when the sector and index capture windows match. ETF flow is a proxy for sector activity, not a census of constituent stocks.')
     with st.expander('Method and coverage'):
         st.write('Sector WARI uses the published weighted call share from the same premium, expiry urgency and strike-distance methodology as Index WARI-10. Scores describe captured options pressure, not expected returns or reversal probabilities. Partial captures and thin samples require caution.')
