@@ -10,6 +10,62 @@ SECTORS = {
     'XLU':'Utilities','XLRE':'Real Estate','XLC':'Communication Services'
 }
 
+
+def render_filtered_sample(day, snapshot):
+    """A separate, unweighted sample; never pass it off as sector WARI-10."""
+    founders = published_data.load('founders.json')
+    orange = published_data.load('orange_swan_summary.json')
+    meme = published_data.load('meme_swan.json')
+    groups = {}
+    def add(group, ticker, calls, puts, count, source):
+        if count <= 0 or calls + puts <= 0:
+            return
+        groups.setdefault(group, []).append((ticker, calls, puts, count, source))
+    if str(founders.get('flow_as_of',''))[:10] == day:
+        mapping = {'NVDA':'Semiconductors / equipment','COHR':'Semiconductors / equipment',
+                   'MRNA':'Biotech','META':'Interactive media / streaming',
+                   'NFLX':'Interactive media / streaming','BE':'Fuel cells / clean power'}
+        for ticker, group in mapping.items():
+            row = founders.get('flow_summary',{}).get(ticker,{})
+            add(group,ticker,row.get('call_premium',0),row.get('put_premium',0),row.get('observations',0),'Six broad filters')
+    if str(snapshot.get('flow_imported_at',''))[:10] == day:
+        # RAMBO event matches can repeat the same contracts across events.
+        # Use only the broadest single AMD event cohort, never sum event cohorts.
+        amd = [e.get('flow_summary',{}) for e in snapshot.get('event_matches',[]) if e.get('ticker')=='AMD']
+        if amd:
+            row = max(amd,key=lambda v:v.get('observations',0))
+            add('Semiconductors / equipment','AMD',row.get('call_premium',0),row.get('put_premium',0),row.get('observations',0),'RAMBO event-matched subset')
+    # Industry ETF stands alone: its alert filter differs from the broad CSV filters.
+    for row in orange.get('summary',[]):
+        if row.get('date')==day and row.get('ticker')=='SMH':
+            add('Semiconductor ETF','SMH',row.get('call_premium',0),row.get('premium',0)-row.get('call_premium',0),row.get('prints',0),'Orange Swan')
+    meme_groups={'RIVN':'Electric vehicles','HOOD':'Retail brokerage','WEN':'Restaurants','IREN':'AI / data center infrastructure'}
+    for row in meme.get('summary',[]):
+        ticker=row.get('ticker')
+        if row.get('date')==day and ticker in meme_groups:
+            add(meme_groups[ticker],ticker,row.get('call_premium',0),row.get('put_premium',0),row.get('observations',0),'Meme Swan')
+    if not groups:
+        return
+    st.subheader('Filtered industry flow · available sample')
+    st.caption('Observed call/put premium only. Selected names and partial filter windows, not a weighted WARI-10 reading, a sector-wide census or a matched baseline. Single-name samples cannot establish industry-wide pressure.')
+    result=[]
+    for group, records in groups.items():
+        calls=sum(x[1] for x in records); puts=sum(x[2] for x in records)
+        n=sum(x[3] for x in records)
+        result.append({'Industry / basket':group,'Names':', '.join(x[0] for x in records),
+                       'Call premium':calls,'Put premium':puts,'Call share':calls/(calls+puts),
+                       'Lean':'CALL' if calls>puts else 'PUT' if puts>calls else 'BALANCED',
+                       'Observations':n,'Sources':', '.join(sorted({x[4] for x in records}))})
+    result.sort(key=lambda row:row['Call premium']+row['Put premium'],reverse=True)
+    table=pd.DataFrame(result)
+    st.dataframe(table.style.map(lambda v:'color: #80d5a0; font-weight: bold' if v=='CALL' else 'color: #f09196; font-weight: bold' if v=='PUT' else 'color: #aeb8b5',subset=['Lean']),hide_index=True,width='stretch',
+        column_config={'Call premium':st.column_config.NumberColumn(format='dollar'),
+                       'Put premium':st.column_config.NumberColumn(format='dollar'),
+                       'Call share':st.column_config.NumberColumn(format='percent')})
+    st.bar_chart(table.set_index('Industry / basket')[['Call premium','Put premium']],color=['#80d5a0','#f09196'],stack=False)
+    st.caption('Source summaries are not combined across overlapping tickers. AMD is an event-matched subset, not all AMD flow. Premium totals are captured-window totals, not necessarily trades executed on the selected date. No missing data are imputed.')
+
+
 def render():
     st.markdown('<h1 class="rambo-title">SECTOR WARI</h1><div class="subhead">Find the pressure hiding beneath the index.</div>', unsafe_allow_html=True)
     st.caption('Sector ETF options · WARI-10 · 0 put pressure / 5 balanced / 10 call pressure')
@@ -25,6 +81,8 @@ def render():
     if idx:
         st.metric('Index WARI reference', f"{idx['score']:.1f} / 10")
         st.caption('Index capture through '+str(idx.get('flow_as_of','unknown'))+' Pacific')
+    render_filtered_sample(day, snapshot)
+    st.subheader('Weighted sector ETF readings')
     by_ticker = {r['ticker']:r for r in rows if r['date']==day and r['ticker'] in SECTORS}
     board = []
     for ticker, sector in SECTORS.items():
