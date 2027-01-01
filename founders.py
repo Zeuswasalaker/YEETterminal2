@@ -33,7 +33,7 @@ def render(admin):
             st.warning('Use a valid ticker symbol with letters, numbers, dots or hyphens.')
     ticker=st.pills('Your requested tickers',registry['tickers'],default=registry['tickers'][0],selection_mode='single') or registry['tickers'][0]
     company=snapshot['companies'].get(ticker,{'name':ticker,'ir_url':'','event_note':'Your ticker is on the research list. Company events are still being checked.'})
-    st.markdown(f'<div class="founder-ticker">${escape(ticker)} <span style="font-size:16px;color:#f6f4e9">{escape(company["name"])}</span></div>',unsafe_allow_html=True)
+    st.markdown(f'<div class="founder-ticker">${escape(ticker)} <span style="font-size:16px;color:#535b61">{escape(company["name"])}</span></div>',unsafe_allow_html=True)
     st.caption(('Research pending for '+ticker if company.get('event_note','').startswith('Added to Founder coverage.') else 'Company research checked '+company.get('verified_on',snapshot['research_as_of']))+' · Saved results, not a streaming feed.')
     events=[e for e in snapshot['events'] if e['ticker']==ticker and e['end_date']>=today]
     all_flows=[f for f in snapshot.get('flows',[]) if f['ticker']==ticker]
