@@ -151,3 +151,48 @@
 .stApp .gold-call :is(span, strong, small, div) {color: var(--ink)}
 .stApp .gold-contract strong {font-family: var(--mono)}
 .stApp .gold-contract .gold-strike span {font: inherit}
+
+/* YEET editorial / accessible light theme */
+:root {
+ --paper:#17191b; --ink:#ffffff; --dim:#535b61; --rule:#d5dadd;
+ --surface:#f5f6f5; --call:#246b42; --put:#a13339;
+ --call-bg:#eaf4ed; --put-bg:#faeeee;
+ --display:Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.stApp {font-family:var(--display); font-size:16px}
+.stApp [data-testid="stMainBlockContainer"] {max-width:1200px;padding-top:3.3rem}
+[data-testid="stSidebar"] {background:#f5f6f5}
+[data-testid="stSidebarUserContent"] [data-testid="stVerticalBlock"] {gap:.35rem}
+.stApp h1 {font-size:clamp(2rem,4vw,3.2rem);font-weight:800;letter-spacing:-.035em;border-bottom:1px solid var(--rule);line-height:1.14}
+.stApp h2,.month-heading,.bricks-heading {font-size:clamp(1.35rem,2.5vw,1.8rem);font-weight:750;letter-spacing:-.025em}
+.stApp h3,.soon-title {font-size:1.2rem;font-weight:700;line-height:1.35}
+.terminal-brand {border-block:1px solid var(--rule);letter-spacing:.07em}
+.terminal-brand b {font:800 2.25rem/1.1 var(--display);transform:none;letter-spacing:-.06em}
+[data-testid="stSidebar"] .stButton p {font:600 .95rem/1.4 var(--display);text-transform:none;letter-spacing:0}
+[data-testid="stSidebar"] .stButton button {border:0;border-bottom:1px solid var(--rule);padding:.65rem .7rem}
+.stApp :is(.stButton,.stDownloadButton,.stLinkButton,.stFormSubmitButton) :is(button,a) {border-radius:5px;min-height:44px}
+.stApp :is(.stButton,.stDownloadButton,.stLinkButton,.stFormSubmitButton) :is(button,a):hover {background:#e8ebea;color:#17191b;border-color:#aeb6b4}
+.stApp [data-testid="stMetric"],.card,.soon-card,.founder-card,.founder-preview,.pari-snapshot,.prestige-how {background:#fff;border:1px solid var(--rule);border-radius:5px;padding:1rem;margin-bottom:.65rem}
+.stApp [data-testid="stMetricValue"],.money,.stat-number,.ticker,.founder-ticker {font-size:clamp(1.5rem,3vw,2.35rem);font-weight:750}
+.eyebrow,.pari-kicker,.soon-label,.stat-label,.gold-top,.gold-status,.gold-first>span,.prestige-stat {font:600 .82rem/1.45 var(--display);letter-spacing:.025em}
+.prestige-stats,.rambo-stats {gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.prestige-stat,.rambo-stat {background:#fff;padding:1rem}
+.prestige-stat:first-child {background:#f0f2f1;color:var(--paper)}
+.gold-contract {background:#fff;color:var(--paper);border:1px solid var(--rule);border-top:3px solid #87908e;border-radius:5px;padding:1rem}
+.gold-strike {font:800 clamp(2.5rem,5vw,4rem)/1.1 var(--display);letter-spacing:-.045em}
+.gold-expiry {font:600 1rem/1.4 var(--display)}
+.gold-first,.gold-foot {font:400 .9rem/1.55 var(--display)}
+.gold-call {background:var(--call-bg);border-top-color:var(--call);color:var(--paper)}
+.gold-put {background:var(--put-bg);border-top-color:var(--put);color:var(--paper)}
+.stApp .gold-call :is(span,strong,small,div),.gold-call .gold-top {color:var(--paper)}
+.stApp .gold-call .gold-strike,.stApp .gold-call .gold-strike span,.gold-call .gold-top span:first-child {color:var(--call)}
+.stApp .gold-put .gold-strike,.stApp .gold-put .gold-strike span,.gold-put .gold-top span:first-child {color:var(--put)}
+.gold-status,.pill,.board-counts span {border-radius:3px;background:transparent}
+.stApp .gold-contract strong {font-family:var(--display)}
+[data-testid="stAlert"],[data-testid="stDataFrame"] {filter:none}
+.stApp [data-testid="stCaptionContainer"] p {color:var(--dim);font-size:.88rem}
+.flow-call {color:var(--call);font-weight:700}
+.flow-put {color:var(--put);font-weight:700}
+.flow-neutral {color:var(--dim);font-weight:600}
+[data-testid="stSidebar"] [data-testid="stImage"] img {max-height:100px;object-fit:contain}
+@media(max-width:640px){.stApp [data-testid="stMainBlockContainer"]{padding-inline:1rem;padding-top:2.8rem}.gold-grid{grid-template-columns:1fr}.prestige-stat,.rambo-stat{padding:.75rem}}
