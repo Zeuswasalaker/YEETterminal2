@@ -49,8 +49,8 @@ def score(df):
 
 
 def gauge(value):
-    marker = '' if value is None else f'<span style="position:absolute;left:{max(1,min(99,value))}%;top:-8px;color:#fff;font-size:25px;text-shadow:0 2px 4px #000">▼</span>'
-    st.markdown(f'<div style="position:relative;height:24px;border-radius:0;background:linear-gradient(90deg,#393938,#858582,#eeeee6);margin:22px 8px 8px">{marker}</div><div style="display:flex;justify-content:space-between;color:#f6f4e9;font-weight:800"><span>Put-heavy</span><span>Mixed bag</span><span>Call-heavy </span></div>', unsafe_allow_html=True)
+    marker = '' if value is None else f'<span style="position:absolute;left:{max(1,min(99,value))}%;top:-8px;color:#17191b;font-size:25px;text-shadow:none">▼</span>'
+    st.markdown(f'<div style="position:relative;height:24px;border-radius:0;background:linear-gradient(90deg,#a13339,#e4e7e5,#246b42);margin:22px 8px 8px">{marker}</div><div style="display:flex;justify-content:space-between;color:#17191b;font-weight:800"><span>Put-heavy</span><span>Mixed bag</span><span>Call-heavy </span></div>', unsafe_allow_html=True)
 
 
 def render(mode='wari'):
@@ -125,7 +125,7 @@ def render(mode='wari'):
             for day, group in df.groupby('date'):
                 rows.append({'Session':day,'Whale direction':score(group)['score']})
             if not snapshot_mode:
-                st.line_chart(pd.DataFrame(rows).set_index('Session'), y='Whale direction', color='#f6f4e9')
+                st.line_chart(pd.DataFrame(rows).set_index('Session'), y='Whale direction', color='#17191b')
         else:
             st.markdown('### Waiting for the SPY Magic snapshot')
             st.write('The latest SPY Magic observation is unavailable in this session.')
@@ -237,7 +237,7 @@ def render_orange_saved():
     for col,(title,symbols) in zip(st.columns(3),groups):
         with col.container(border=True):
             st.markdown('**'+title+'**')
-            st.markdown('<div style="height:7px;border-radius:0;background:linear-gradient(90deg,#393938,#858582,#eeeee6);margin-bottom:16px"></div>',unsafe_allow_html=True)
+            st.markdown('<div style="height:7px;border-radius:0;background:linear-gradient(90deg,#a13339,#e4e7e5,#246b42);margin-bottom:16px"></div>',unsafe_allow_html=True)
             reading = grouped(symbols)
             if reading:
                 value,n,premium,raw = reading
