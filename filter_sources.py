@@ -9,6 +9,7 @@ import streamlit as st
 import published_data
 
 SOURCES = [
+    ("Orange Swan Sector WARI","Alerts","Dedicated eleven-sector ETF universe, ask-side OTM, vol > OI","https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&limit=250&min_ask_perc=0.7&min_dte=2&min_premium=10000&ticker_symbol=XLK%2CXLF%2CXLE%2CXLV%2CXLY%2CXLP%2CXLI%2CXLB%2CXLU%2CXLRE%2CXLC&vol_greater_oi=true&watchlist_name=Orange%20Swan%20Sector%20WARI"),
     ("Orange Swan","Alerts","SMH/BABA/JD/SPY/QQQ, ask-side OTM, vol > OI","https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&limit=250&min_ask_perc=0.7&min_dte=2&min_premium=10000&ticker_symbol=SMH%2CBABA%2CJD%2CSPY%2CQQQ&vol_greater_oi=true&watchlist_name=Orange%20Swan%20BETA"),
     ("SPY In the Money Magic","Alerts","SPY near-the-money flow, vol > OI","https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&issue_types[]=ETF&issue_types[]=Index&limit=250&max_diff=0.005&min_dte=1&ticker_symbol=SPY&vol_greater_oi=true&watchlist_name=SPY%20In%20the%20Money%20Magic"),
     ("MEME SWAN","Alerts","Meme universe with SPY/QQQ/IWM benchmarks","https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&limit=250&min_ask_perc=0.7&min_dte=2&min_premium=10000&ticker_symbol=SPY%2CQQQ%2CIWM%2CGME%2CDAN%2CHOOD%2CIREN%2CWEN%2CCRWV%2CSOUN%2CRIVN%2CAMC%2CHTZ%2CKOSS%2COPEN%2CBYND%2CDJT%2CPLTR%2CRKLB%2CACHR%2CLCID&vol_greater_oi=true&watchlist_name=MEME%20SWAN"),
