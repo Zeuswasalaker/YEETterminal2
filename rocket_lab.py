@@ -115,8 +115,8 @@ def render():
         leader = leaderboard[0]
         ticker_label = escape(str(leader['Ticker']))
         st.markdown(
-            f'<div style="background:#f1f3f2;color:#101010;'
-            f'padding:18px 22px;border-radius:0;border:1px solid #d5dadd;margin:8px 0 14px;">'
+            f'<div style="background:#232826;color:#edf0ee;'
+            f'padding:18px 22px;border-radius:0;border:1px solid #343b39;margin:8px 0 14px;">'
             f'<strong>TOP MEME · {ticker_label}</strong><br>'
             f'<span style="font-size:25px;font-weight:800">{leader["Score"]:.1f}/100</span>'
             f' &nbsp;·&nbsp; {leader["Alerts"]} alerts across {leader["Sessions"]} of {len(window_days)} sessions'
