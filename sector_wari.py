@@ -3,6 +3,8 @@ import pandas as pd
 import streamlit as st
 import published_data
 
+SECTOR_SOURCE_URL = 'https://unusualwhales.com/option-flow-alerts?is_bid_side=false&is_multi_leg=false&is_otm=true&limit=250&min_ask_perc=0.7&min_dte=2&min_premium=10000&ticker_symbol=XLK%2CXLF%2CXLE%2CXLV%2CXLY%2CXLP%2CXLI%2CXLB%2CXLU%2CXLRE%2CXLC&vol_greater_oi=true&watchlist_name=Orange%20Swan%20Sector%20WARI'
+
 SECTORS = {
     'XLK':'Technology','XLF':'Financials','XLE':'Energy',
     'XLV':'Health Care','XLY':'Consumer Discretionary',
@@ -141,7 +143,9 @@ def render_historical_variance(day, index_rows, sector_rows):
 
 def render():
     st.markdown('<h1 class="rambo-title">SECTOR WARI</h1><div class="subhead">Find the pressure hiding beneath the index.</div>', unsafe_allow_html=True)
-    st.caption('Sector ETF options · WARI-10 · 0 put pressure / 5 balanced / 10 call pressure')
+    st.caption('Orange Swan Sector WARI · dedicated sector ETF filter · WARI-10')
+    st.link_button('Open Orange Swan Sector WARI in UW', SECTOR_SOURCE_URL)
+    st.caption('The original Orange Swan political basket remains separate. New sector readings require verified captures from the dedicated filter.')
     snapshot = published_data.load('snapshot.json')
     index = published_data.load('index_wari_snapshot.json')
     rows = snapshot.get('sector_wari_sessions', [])
@@ -154,8 +158,9 @@ def render():
     if idx:
         st.metric('Index WARI reference', f"{idx['score']:.1f} / 10")
         st.caption('Index capture through '+str(idx.get('flow_as_of','unknown'))+' Pacific')
-    render_historical_variance(day, index.get('wari10_sessions', []), rows)
-    render_filtered_sample(day, snapshot)
+    with st.expander('Legacy filtered samples (not dedicated Sector WARI)'):
+        render_historical_variance(day, index.get('wari10_sessions', []), rows)
+        render_filtered_sample(day, snapshot)
     st.subheader('Weighted sector ETF readings')
     by_ticker = {r['ticker']:r for r in rows if r['date']==day and r['ticker'] in SECTORS}
     board = []
