@@ -319,7 +319,7 @@ def _render(admin):
                 result='AWAITING RESULT'
                 observed=('ITM checked: '+row['observed_at']+' PT') if hit and row['observed_at'] else 'No confirmed ITM check yet'
                 tiles.append(
-                    '<article class="gold-contract" style="min-height:210px">'
+                    '<article class="gold-contract gold-'+('call' if contract.strip().lower().split()[0].endswith('c') else 'put' if contract.strip().lower().split()[0].endswith('p') else 'neutral')+'" style="min-height:210px">'
                     '<div class="gold-top"><span>STILL OPEN</span><span>$SPY</span></div>'
                     '<div class="gold-strike" style="font-size:32px">'+escape(contract)+'</div>'
                     '<div class="gold-expiry">Expires '+escape(expiry)+'</div>'
