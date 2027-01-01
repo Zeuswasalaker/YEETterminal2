@@ -128,13 +128,13 @@ def order_row(ticker, p):
             'Filters': p.get('filters','')}
 
 def render():
-    st.title('Wells Fargo Whispers')
+    st.title('Really Good Flow')
     st.caption('Same contract and side, same day, up to 10 minutes between prints counts as one group across filters. Each group shows the latest time and largest single premium. Groups estimate order activity, not unique buyers.')
     published=load('whispers_candidates.json')
     if published:
         st.write('Smaller names with at least three order groups backing the same direction, with time left for the thesis to play out.')
         st.caption(f"Checked {published['as_of']} · Minimum {published['min_dte']} calendar days to expiry · Saved candidate list")
-        for label,key in [('Qualified Whispers','qualified'),('Flow leads · verification pending','pending')]:
+        for label,key in [('Qualified tickers','qualified'),('Flow leads · verification pending','pending')]:
             st.subheader(label)
             candidates = screened_candidates(published.get(key, []))
             if not candidates:st.info('No candidates in this group.')
@@ -167,16 +167,16 @@ def render():
             caps.update(session.get('caps',{}))
     st.caption(f'Saved RAMBO sample: {days[-1]} through {days[0]}.')
     min_dte = st.slider('Minimum calendar days to expiry', min_value=2, max_value=30, value=MIN_DTE)
-    st.caption('Three ask-side order groups must each clear the expiry buffer. Orders spanning a known earnings date are excluded. Opposing ask-side flow anywhere in the selected window disqualifies the ticker. Duplicate filter hits count once. Qualified Whispers require verified market cap up to $20B and earnings coverage through expiry.')
+    st.caption('Three ask-side order groups must each clear the expiry buffer. Orders spanning a known earnings date are excluded. Opposing ask-side flow anywhere in the selected window disqualifies the ticker. Duplicate filter hits count once. Qualifying tickers require verified market cap up to $20B and earnings coverage through expiry.')
     rows = leads(prints, caps, s.get('events',[]), day, today, min_dte, earnings_days=earnings_days, earnings_checked_through=meta.get('earnings_checked_through',{}))
     if not rows:
-        st.info('No fully verified Whispers in this window.')
+        st.info('No fully verified tickers in this window.')
     pending = leads(prints, caps, s.get('events',[]), day, today, min_dte, pending=True, earnings_days=earnings_days, earnings_checked_through=meta.get('earnings_checked_through',{}))
     top = rows[0] if rows else (pending[0] if pending else None)
     if top:
         ticker, orders, events = top
         direction = 'calls' if orders[0]['type'].lower().startswith('c') else 'puts'
-        status = 'Top Whisper' if rows else 'Top flow lead · verification pending'
+        status = 'Top flow pick' if rows else 'Top flow lead · verification pending'
         with st.container(border=True):
             st.subheader(f'{status}: {ticker}')
             st.write(f"**{len(orders)} grouped {direction}** across "
